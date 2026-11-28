@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:44:37.506Z",
+  "generatedAt": "2026-11-28T20:41:12.224Z",
   "films": {
-    "tmdb:1596296": {
-      "key": "tmdb:1596296",
-      "title": "The History of Concrete",
-      "year": 2026,
-      "director": "John Wilson",
-      "runtime": 101,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
-      "tmdbId": 1596296,
-      "popularity": 2.7675,
-      "releaseDate": "2026-09-18",
-      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
-    },
-    "tmdb:9886": {
-      "key": "tmdb:9886",
-      "title": "Johnny Mnemonic",
-      "year": 1995,
-      "director": "Robert Longo",
-      "runtime": 97,
-      "genre": "Science Fiction",
-      "poster": "https://image.tmdb.org/t/p/w500/iH8Jgi8qvb7pnBfI8fVGaUbyRna.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/7FRYVIF2hnh1IbPtqMgF5iygdjz.jpg",
-      "tmdbId": 9886,
-      "popularity": 5.8941,
-      "releaseDate": "1995-05-26",
-      "overview": "In a dystopian 2021, Johnny is a data trafficker who has an implant that allows him to securely store data too sensitive for regular computer networks. On one delivery run, he accepts a package that not only exceeds the implant's safety limits—and will kill him if the data is not removed in time—but also contains information far more important and valuable than he had ever imagined. On a race against time, he must avoid the assassins sent to kill him and remove the data before it, too, ends his life."
-    },
     "tmdb:4203": {
       "key": "tmdb:4203",
       "title": "Women on the Verge of a Nervous Breakdown",
@@ -84,6 +56,20 @@
       "popularity": 14.741,
       "releaseDate": "2000-09-29",
       "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
+    },
+    "tmdb:1596296": {
+      "key": "tmdb:1596296",
+      "title": "The History of Concrete",
+      "year": 2026,
+      "director": "John Wilson",
+      "runtime": 101,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
+      "tmdbId": 1596296,
+      "popularity": 2.7675,
+      "releaseDate": "2026-09-18",
+      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
     },
     "tmdb:31767": {
       "key": "tmdb:31767",
@@ -323,6 +309,20 @@
       "releaseDate": "1975-08-14",
       "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
     },
+    "tmdb:10776": {
+      "key": "tmdb:10776",
+      "title": "Little Shop of Horrors",
+      "year": 1986,
+      "director": "Frank Oz",
+      "runtime": 94,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/iKkbN17OmFosaW6asCNZTTsyvpu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/fsXEz8TgthCawuOe7JMZSGMjaSZ.jpg",
+      "tmdbId": 10776,
+      "popularity": 6.467,
+      "releaseDate": "1986-12-19",
+      "overview": "Seymour Krelborn is a nerdy orphan working at Mushnik's, a flower shop in urban Skid Row. He harbors a crush on fellow co-worker, Audrey Fulquard, and is berated by Mr. Mushnik daily. One day, Seymour finds a very mysterious unidentified plant which he calls Audrey II. The plant seems to have a craving for blood and soon begins to sing for its supper."
+    },
     "tmdb:582913": {
       "key": "tmdb:582913",
       "title": "The Room",
@@ -350,20 +350,6 @@
       "popularity": 2.3785,
       "releaseDate": "2024-01-26",
       "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
-    },
-    "tmdb:60645": {
-      "key": "tmdb:60645",
-      "title": "MC5: A True Testimonial",
-      "year": 2002,
-      "director": "David C. Thomas",
-      "runtime": 120,
-      "genre": "Music",
-      "poster": "https://image.tmdb.org/t/p/w500/6FF7jYhTExD8vZoPb8P9FKL3kL0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/evL0yQMTjzDT5TcdKTCCnZL3DYV.jpg",
-      "tmdbId": 60645,
-      "popularity": 0.773,
-      "releaseDate": "2002-02-02",
-      "overview": "This documentary, made over a period of eight years, tells the remarkable story of an extremely influential rock'n'roll band. Starting from their mid-60's garage band roots (sounding amazingly like the Sonics), the Motor City 5 deveoped into an icon for a brand of loud, crushing music reflecting their industrial roots. Even if you don't care for their music (and you're bound to like even a few of their songs), their story is fascinating. It combines 60's protest, youthful braggadocio, and a style of music that would help carry one to the likes of Iggy and the Stooges (not to mention certain aspects of punk rock). This film is clearly a labor of love, combining extraordinarily rare live shows, still shots, a nearly-continuous backdrop of MC5 tunes, penetrating interviews with the remaining members and their spouses, and even FBI surveillance shots. It's the ultimate testimonial to a band that only gains in stature as time goes on."
     },
     "tmdb:12429": {
       "key": "tmdb:12429",
@@ -643,20 +629,6 @@
       "popularity": 3.4791,
       "releaseDate": "1971-03-11",
       "overview": "People in the future live in a totalitarian society. A technician named THX 1138 lives a mundane life between work and taking a controlled consumption of drugs that the government uses to make puppets out of people. As THX is without drugs for the first time he has feelings for a woman and they start a secret relationship."
-    },
-    "tmdb:3082": {
-      "key": "tmdb:3082",
-      "title": "Modern Times",
-      "year": 1936,
-      "director": "Charlie Chaplin",
-      "runtime": 87,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/AthaPakkuCLROdKxtRbKWclkDBK.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/kSlO1pHpwQfPQdgVPr7dJiJNtJ8.jpg",
-      "tmdbId": 3082,
-      "popularity": 11.8657,
-      "releaseDate": "1936-02-05",
-      "overview": "A bumbling tramp desires to build a home with a young woman, yet is thwarted time and time again by his lack of experience and habit of being in the wrong place at the wrong time..."
     },
     "tmdb:43372": {
       "key": "tmdb:43372",
@@ -980,34 +952,6 @@
       "releaseDate": "1971-11-03",
       "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
     },
-    "tmdb:10404": {
-      "key": "tmdb:10404",
-      "title": "Raise the Red Lantern",
-      "year": 1991,
-      "director": "Zhang Yimou",
-      "runtime": 125,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/j6MGZpg55cTqlHHwahBtzI2qQg1.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/9UCHfC9tYojD4mMVBm0boyzYEQq.jpg",
-      "tmdbId": 10404,
-      "popularity": 7.1554,
-      "releaseDate": "1991-10-10",
-      "overview": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained."
-    },
-    "tmdb:27064": {
-      "key": "tmdb:27064",
-      "title": "Mishima: A Life in Four Chapters",
-      "year": 1985,
-      "director": "Paul Schrader",
-      "runtime": 121,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/4kIXsE4SwUjO0eUqpolsHNO5GLH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/PnwQJeWhmx9wh9wWM0a0YhLmE.jpg",
-      "tmdbId": 27064,
-      "popularity": 3.3085,
-      "releaseDate": "1985-09-20",
-      "overview": "A fictional account of the life of Japanese author Yukio Mishima, combining dramatizations of three of his novels and a depiction of the events of November 25th, 1970."
-    },
     "tmdb:49852": {
       "key": "tmdb:49852",
       "title": "The Nutcracker",
@@ -1039,85 +983,6 @@
   },
   "screenings": [
     {
-      "id": "bampfa:2026-11-27:15:30:tmdb:3082",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:3082",
-      "date": "2026-11-27",
-      "time": "15:30",
-      "url": "https://bampfa.org/event/modern-times",
-      "format": "DCP",
-      "note": "Special Screenings 2026",
-      "source": "bampfa"
-    },
-    {
-      "id": "roxie:2026-11-27:17:30:tmdb:1596296",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1596296",
-      "date": "2026-11-27",
-      "time": "17:30",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "source": "roxie"
-    },
-    {
-      "id": "bampfa:2026-11-27:17:30:tmdb:13963",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:13963",
-      "date": "2026-11-27",
-      "time": "17:30",
-      "url": "https://bampfa.org/event/last-waltz",
-      "format": "4K",
-      "note": "Martin Scorsese Pictures · 4K Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "rafael:2026-11-27:18:45:tmdb:10404",
-      "venueId": "rafael",
-      "filmKey": "tmdb:10404",
-      "date": "2026-11-27",
-      "time": "18:45",
-      "url": "https://cinema.cafilm.org/film/raise-the-red-lantern",
-      "format": "4K",
-      "source": "rafael"
-    },
-    {
-      "id": "balboa:2026-11-27:19:30:tmdb:13963",
-      "venueId": "balboa",
-      "filmKey": "tmdb:13963",
-      "date": "2026-11-27",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-last-waltz-november-27",
-      "note": "The Last Waltz",
-      "source": "balboa"
-    },
-    {
-      "id": "4star:2026-11-27:19:30:tmdb:60645",
-      "venueId": "4star",
-      "filmKey": "tmdb:60645",
-      "date": "2026-11-27",
-      "time": "19:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/mc5-chuck-prophet",
-      "note": "CHUCK PROPHET’S CINEMA DISCOTHEQUE presents:",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-11-27:20:40:tmdb:9886",
-      "venueId": "roxie",
-      "filmKey": "tmdb:9886",
-      "date": "2026-11-27",
-      "time": "20:40",
-      "url": "https://roxie.com/film/johnny-mnemonic-in-black-and-white/",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-11-27:21:15:tmdb:31767",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:31767",
-      "date": "2026-11-27",
-      "time": "21:15",
-      "url": "https://thenewparkway.com/movie/the-devils/",
-      "source": "newparkway"
-    },
-    {
       "id": "4star:2026-11-28:10:00:tmdb:12429",
       "venueId": "4star",
       "filmKey": "tmdb:12429",
@@ -1126,16 +991,6 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/ponyo-sat-2026",
       "note": "Spirited Away",
       "source": "4star"
-    },
-    {
-      "id": "rafael:2026-11-28:11:00:tmdb:27064",
-      "venueId": "rafael",
-      "filmKey": "tmdb:27064",
-      "date": "2026-11-28",
-      "time": "11:00",
-      "url": "https://cinema.cafilm.org/film/mishima-a-life-in-four-chapters",
-      "note": "Mvff Retrospective",
-      "source": "rafael"
     },
     {
       "id": "balboa:2026-11-28:16:00:tmdb:13963",
@@ -1167,16 +1022,6 @@
       "format": "4K",
       "note": "Special Screenings 2026 · 4K Digital Restoration",
       "source": "bampfa"
-    },
-    {
-      "id": "rafael:2026-11-28:18:45:tmdb:10404",
-      "venueId": "rafael",
-      "filmKey": "tmdb:10404",
-      "date": "2026-11-28",
-      "time": "18:45",
-      "url": "https://cinema.cafilm.org/film/raise-the-red-lantern",
-      "format": "4K",
-      "source": "rafael"
     },
     {
       "id": "4star:2026-11-28:20:00:tmdb:98096",
@@ -1302,6 +1147,17 @@
       "time": "17:40",
       "url": "https://roxie.com/film/the-history-of-concrete/",
       "source": "roxie"
+    },
+    {
+      "id": "balboa:2026-11-30:19:30:tmdb:10776",
+      "venueId": "balboa",
+      "filmKey": "tmdb:10776",
+      "date": "2026-11-30",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/little-shop-of-horrors-november-30",
+      "format": "35mm",
+      "note": "Presented on 35mm by",
+      "source": "balboa"
     },
     {
       "id": "newparkway:2026-11-30:20:55:tmdb:31767",
@@ -1563,6 +1419,15 @@
       "source": "bampfa"
     },
     {
+      "id": "roxie:2026-12-06:15:00:tmdb:1596296",
+      "venueId": "roxie",
+      "filmKey": "tmdb:1596296",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "url": "https://roxie.com/film/the-history-of-concrete/",
+      "source": "roxie"
+    },
+    {
       "id": "roxie:2026-12-06:15:00:tmdb:274710",
       "venueId": "roxie",
       "filmKey": "tmdb:274710",
@@ -1601,11 +1466,11 @@
       "source": "4star"
     },
     {
-      "id": "alamo:2026-12-07:16:00:tmdb:5825",
+      "id": "alamo:2026-12-07:15:40:tmdb:5825",
       "venueId": "alamo",
       "filmKey": "tmdb:5825",
       "date": "2026-12-07",
-      "time": "16:00",
+      "time": "15:40",
       "url": "https://drafthouse.com/sf/show/movie-party-national-lampoons-christmas-vacation?cinemaId=0801&sessionId=83895",
       "note": "Movie Parties · Celebrate the season like an honorary Griswold",
       "source": "alamo"
@@ -1931,6 +1796,16 @@
       "source": "bampfa"
     },
     {
+      "id": "4star:2026-12-17:20:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-shane-butler",
+      "note": "Shane Butler",
+      "source": "4star"
+    },
+    {
       "id": "newparkway:2026-12-17:21:00:tmdb:5683",
       "venueId": "newparkway",
       "filmKey": "tmdb:5683",
@@ -2121,27 +1996,15 @@
       "key": "fest:alamo:fantastic fest presents",
       "name": "Fantastic Fest Presents",
       "venueId": "alamo",
-      "startDate": "2026-11-27",
+      "startDate": "2026-11-28",
       "endDate": "2026-12-11",
-      "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84544",
-      "showtimes": 8,
+      "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84547",
+      "showtimes": 5,
       "sample": [
         "Red Snow",
         "Wild Horse Nine"
       ],
       "programme": [
-        {
-          "date": "2026-11-27",
-          "time": "14:00",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84544"
-        },
-        {
-          "date": "2026-11-28",
-          "time": "11:00",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84546"
-        },
         {
           "date": "2026-11-28",
           "time": "14:00",
@@ -2165,12 +2028,6 @@
           "time": "15:00",
           "title": "Wild Horse Nine",
           "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84551"
-        },
-        {
-          "date": "2026-12-01",
-          "time": "14:00",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84559"
         },
         {
           "date": "2026-12-11",
@@ -2197,6 +2054,26 @@
           "time": "15:00",
           "title": "Center Stage",
           "url": "https://bampfa.org/event/center-stage"
+        }
+      ]
+    },
+    {
+      "key": "fest:alamo:fantastic fest presents baby day",
+      "name": "Fantastic Fest Presents · Baby Day",
+      "venueId": "alamo",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84559",
+      "showtimes": 1,
+      "sample": [
+        "Wild Horse Nine"
+      ],
+      "programme": [
+        {
+          "date": "2026-12-01",
+          "time": "14:00",
+          "title": "Wild Horse Nine",
+          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84559"
         }
       ]
     },
