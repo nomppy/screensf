@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-11-28T20:41:12.224Z",
+  "generatedAt": "2026-11-29T21:02:04.410Z",
   "films": {
-    "tmdb:4203": {
-      "key": "tmdb:4203",
-      "title": "Women on the Verge of a Nervous Breakdown",
-      "year": 1988,
-      "director": "Pedro Almodóvar",
-      "runtime": 88,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/lOehCiqghODNrNBpI1JS76zl6Lx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/eRzwmzyz4sSq2QqjXWehWNkU0Us.jpg",
-      "tmdbId": 4203,
-      "popularity": 5.9956,
-      "releaseDate": "1988-03-25",
-      "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events."
-    },
-    "tmdb:30707": {
-      "key": "tmdb:30707",
-      "title": "Star 80",
-      "year": 1983,
-      "director": "Bob Fosse",
-      "runtime": 103,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/b2SkA02fXbZYnV1qjOIQprjXloF.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/oNppOS0bctF6668pYNy2Ltx3m9W.jpg",
-      "tmdbId": 30707,
-      "popularity": 1.1626,
-      "releaseDate": "1983-11-10",
-      "overview": "Paul Snider is a narcissistic, small time hustler who fancies himself a ladies man. His life changes when he meets Dorothy Stratten working behind the counter of a Dairy Queen. Under his guidance Dorothy grows to fame as a Playboy Playmate. But when Dorothy begins pursuing an acting career, the jealous Paul finds himself elbowed out of the picture by more famous men."
-    },
     "tmdb:5055": {
       "key": "tmdb:5055",
       "title": "Ashes and Diamonds",
@@ -70,6 +42,20 @@
       "popularity": 2.7675,
       "releaseDate": "2026-09-18",
       "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
+    },
+    "tmdb:4203": {
+      "key": "tmdb:4203",
+      "title": "Women on the Verge of a Nervous Breakdown",
+      "year": 1988,
+      "director": "Pedro Almodóvar",
+      "runtime": 88,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/lOehCiqghODNrNBpI1JS76zl6Lx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/eRzwmzyz4sSq2QqjXWehWNkU0Us.jpg",
+      "tmdbId": 4203,
+      "popularity": 5.9956,
+      "releaseDate": "1988-03-25",
+      "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events."
     },
     "tmdb:31767": {
       "key": "tmdb:31767",
@@ -281,33 +267,19 @@
       "releaseDate": "2002-11-08",
       "overview": "For Jimmy Smith, Jr., life is a daily fight just to keep hope alive. Feeding his dreams in Detroit's vibrant music scene, Jimmy wages an extraordinary personal struggle to find his own voice - and earn a place in a world where rhymes rule, legends are born and every moment… is another chance."
     },
-    "tmdb:13963": {
-      "key": "tmdb:13963",
-      "title": "The Last Waltz",
-      "year": 1978,
-      "director": "Martin Scorsese",
-      "runtime": 117,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/noOz8qEQKBJZ7aEk7VboOUsJyR2.jpg",
-      "tmdbId": 13963,
-      "popularity": 2.6165,
-      "releaseDate": "1978-04-26",
-      "overview": "Martin Scorsese's documentary intertwines footage from The Band's incredible farewell tour with probing backstage interviews and featured performances by Eric Clapton, Bob Dylan, Joni Mitchell, Van Morrison, and other rock legends."
-    },
-    "tmdb:36685": {
-      "key": "tmdb:36685",
-      "title": "The Rocky Horror Picture Show",
-      "year": 1975,
-      "director": "Jim Sharman",
-      "runtime": 100,
+    "tmdb:19404": {
+      "key": "tmdb:19404",
+      "title": "Dilwale Dulhania Le Jayenge",
+      "year": 1995,
+      "director": "Aditya Chopra",
+      "runtime": 190,
       "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
-      "tmdbId": 36685,
-      "popularity": 12.5251,
-      "releaseDate": "1975-08-14",
-      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
+      "poster": "https://image.tmdb.org/t/p/w500/lfRkUr7DYdHldAqi3PwdQGBRBPM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
+      "tmdbId": 19404,
+      "popularity": 8.0937,
+      "releaseDate": "1995-10-20",
+      "overview": "Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga."
     },
     "tmdb:10776": {
       "key": "tmdb:10776",
@@ -365,19 +337,6 @@
       "releaseDate": "2008-07-19",
       "overview": "When Sosuke, a young boy who lives on a clifftop overlooking the sea, rescues a stranded goldfish named Ponyo, he discovers more than he bargained for. Ponyo is a curious, energetic young creature who yearns to be human, but even as she causes chaos around the house, her father, a powerful sorcerer, schemes to return Ponyo to the sea."
     },
-    "tmdb:98096": {
-      "key": "tmdb:98096",
-      "title": "Live Music",
-      "year": 2009,
-      "director": "Yair Landau",
-      "runtime": 6,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
-      "tmdbId": 98096,
-      "popularity": 1.0169,
-      "releaseDate": "2009-11-20",
-      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
-    },
     "tmdb:1483": {
       "key": "tmdb:1483",
       "title": "Begotten",
@@ -391,6 +350,19 @@
       "popularity": 3.0094,
       "releaseDate": "1991-06-05",
       "overview": "Begotten is the creation myth brought to life, the story of no less than the violent death of God and the (re)birth of nature on a barren earth."
+    },
+    "tmdb:98096": {
+      "key": "tmdb:98096",
+      "title": "Live Music",
+      "year": 2009,
+      "director": "Yair Landau",
+      "runtime": 6,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
+      "tmdbId": 98096,
+      "popularity": 1.0169,
+      "releaseDate": "2009-11-20",
+      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
     },
     "tmdb:93465": {
       "key": "tmdb:93465",
@@ -629,20 +601,6 @@
       "popularity": 3.4791,
       "releaseDate": "1971-03-11",
       "overview": "People in the future live in a totalitarian society. A technician named THX 1138 lives a mundane life between work and taking a controlled consumption of drugs that the government uses to make puppets out of people. As THX is without drugs for the first time he has feelings for a woman and they start a secret relationship."
-    },
-    "tmdb:43372": {
-      "key": "tmdb:43372",
-      "title": "Bellissima",
-      "year": 1951,
-      "director": "Luchino Visconti",
-      "runtime": 115,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/Ao5l92i1QPYq3Na98cffLInFsGB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/c9WbbEdmIAmq9NYYZG2uoEAH8sH.jpg",
-      "tmdbId": 43372,
-      "popularity": 2.0261,
-      "releaseDate": "1952-01-04",
-      "overview": "Film director Blasetti is looking for a little girl for his new movie. Along with other mothers, Maddelena takes her daughter to Cinecittà, hoping she’ll be selected and become a star. She is ready to sacrifice anything for little Maria."
     },
     "tmdb:43231": {
       "key": "tmdb:43231",
@@ -910,6 +868,20 @@
       "releaseDate": "1985-07-26",
       "overview": "The eccentric and childish Pee-wee Herman embarks on a big adventure when his beloved bicycle is stolen. Armed with information from a fortune-teller and a relentless obsession with his prized possession, Pee-wee encounters a host of odd characters and bizarre situations as he treks across the country to recover his bike."
     },
+    "tmdb:36685": {
+      "key": "tmdb:36685",
+      "title": "The Rocky Horror Picture Show",
+      "year": 1975,
+      "director": "Jim Sharman",
+      "runtime": 100,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
+      "tmdbId": 36685,
+      "popularity": 12.5251,
+      "releaseDate": "1975-08-14",
+      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
+    },
     "tmdb:1091": {
       "key": "tmdb:1091",
       "title": "The Thing",
@@ -982,85 +954,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "4star:2026-11-28:10:00:tmdb:12429",
-      "venueId": "4star",
-      "filmKey": "tmdb:12429",
-      "date": "2026-11-28",
-      "time": "10:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/ponyo-sat-2026",
-      "note": "Spirited Away",
-      "source": "4star"
-    },
-    {
-      "id": "balboa:2026-11-28:16:00:tmdb:13963",
-      "venueId": "balboa",
-      "filmKey": "tmdb:13963",
-      "date": "2026-11-28",
-      "time": "16:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-last-waltz-november-28",
-      "note": "The Last Waltz",
-      "source": "balboa"
-    },
-    {
-      "id": "roxie:2026-11-28:18:00:tmdb:4203",
-      "venueId": "roxie",
-      "filmKey": "tmdb:4203",
-      "date": "2026-11-28",
-      "time": "18:00",
-      "url": "https://roxie.com/film/women-on-the-verge-of-a-nervous-breakdown/",
-      "format": "35mm",
-      "source": "roxie"
-    },
-    {
-      "id": "bampfa:2026-11-28:18:30:tmdb:43372",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:43372",
-      "date": "2026-11-28",
-      "time": "18:30",
-      "url": "https://bampfa.org/event/bellissima",
-      "format": "4K",
-      "note": "Special Screenings 2026 · 4K Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "4star:2026-11-28:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-stay-out",
-      "note": "Stay Out",
-      "source": "4star"
-    },
-    {
-      "id": "newparkway:2026-11-28:21:25:tmdb:31767",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:31767",
-      "date": "2026-11-28",
-      "time": "21:25",
-      "url": "https://thenewparkway.com/movie/the-devils/",
-      "source": "newparkway"
-    },
-    {
-      "id": "balboa:2026-11-28:23:00:tmdb:36685",
-      "venueId": "balboa",
-      "filmKey": "tmdb:36685",
-      "date": "2026-11-28",
-      "time": "23:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-rocky-horror-picture-show-november-28",
-      "note": "Barry Bostwick",
-      "source": "balboa"
-    },
-    {
-      "id": "roxie:2026-11-28:23:30:tmdb:30707",
-      "venueId": "roxie",
-      "filmKey": "tmdb:30707",
-      "date": "2026-11-28",
-      "time": "23:30",
-      "url": "https://roxie.com/film/almost-midnights-star-80/",
-      "source": "roxie"
-    },
     {
       "id": "4star:2026-11-29:10:00:tmdb:12429",
       "venueId": "4star",
@@ -1989,6 +1882,15 @@
       "time": "15:00",
       "url": "https://thenewparkway.com/movie/fiddler-on-the-roof/",
       "source": "newparkway"
+    },
+    {
+      "id": "roxie:2026-12-27:13:00:tmdb:19404",
+      "venueId": "roxie",
+      "filmKey": "tmdb:19404",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "url": "https://roxie.com/film/cinema-masala-dilwale-dulhania-le-jayenge/",
+      "source": "roxie"
     }
   ],
   "festivals": [
@@ -1996,27 +1898,15 @@
       "key": "fest:alamo:fantastic fest presents",
       "name": "Fantastic Fest Presents",
       "venueId": "alamo",
-      "startDate": "2026-11-28",
+      "startDate": "2026-11-29",
       "endDate": "2026-12-11",
-      "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84547",
-      "showtimes": 5,
+      "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84549",
+      "showtimes": 3,
       "sample": [
         "Red Snow",
         "Wild Horse Nine"
       ],
       "programme": [
-        {
-          "date": "2026-11-28",
-          "time": "14:00",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84547"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:00",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84548"
-        },
         {
           "date": "2026-11-29",
           "time": "21:40",
@@ -2034,26 +1924,6 @@
           "time": "21:45",
           "title": "Red Snow",
           "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240"
-        }
-      ]
-    },
-    {
-      "key": "fest:bampfa:hong kong cinema rarities and restorations 4k digital restoration",
-      "name": "Hong Kong Cinema: Rarities and Restorations · 4K Digital Restoration",
-      "venueId": "bampfa",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "url": "https://bampfa.org/event/center-stage",
-      "showtimes": 1,
-      "sample": [
-        "Center Stage"
-      ],
-      "programme": [
-        {
-          "date": "2026-11-28",
-          "time": "15:00",
-          "title": "Center Stage",
-          "url": "https://bampfa.org/event/center-stage"
         }
       ]
     },
