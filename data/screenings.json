@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-11-29T21:02:04.410Z",
+  "generatedAt": "2026-12-01T03:20:26.877Z",
   "films": {
-    "tmdb:5055": {
-      "key": "tmdb:5055",
-      "title": "Ashes and Diamonds",
-      "year": 1958,
-      "director": "Andrzej Wajda",
-      "runtime": 103,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/nE8aqRvVnRQEqskiarnFhdJdk8g.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
-      "tmdbId": 5055,
-      "popularity": 3.7937,
-      "releaseDate": "1958-10-03",
-      "overview": "A young academy soldier, Maciek Chelmicki, is ordered to shoot the secretary of the KW PPR. A coincidence causes him to kill someone else. Meeting face to face with his victim, he gets a shock. He faces the necessity of repeating the assassination.  He meets Krystyna, a girl working as a barmaid in the restaurant of the \"Monopol\" hotel. His affection for her makes him even more aware of the senselessness of killing at the end of the war. Loyalty to the oath he took, and thus the obligation to obey the order, tips the scales."
-    },
-    "tmdb:843": {
-      "key": "tmdb:843",
-      "title": "In the Mood for Love",
-      "year": 2000,
-      "director": "Wong Kar-Wai",
-      "runtime": 99,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
-      "tmdbId": 843,
-      "popularity": 14.741,
-      "releaseDate": "2000-09-29",
-      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
-    },
     "tmdb:1596296": {
       "key": "tmdb:1596296",
       "title": "The History of Concrete",
@@ -70,6 +42,20 @@
       "popularity": 5.9565,
       "releaseDate": "1971-07-16",
       "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
+    },
+    "tmdb:843": {
+      "key": "tmdb:843",
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "director": "Wong Kar-Wai",
+      "runtime": 99,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "tmdbId": 843,
+      "popularity": 14.741,
+      "releaseDate": "2000-09-29",
+      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
     },
     "tmdb:1597242": {
       "key": "tmdb:1597242",
@@ -323,33 +309,215 @@
       "releaseDate": "2024-01-26",
       "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
     },
-    "tmdb:12429": {
-      "key": "tmdb:12429",
-      "title": "Ponyo",
-      "year": 2008,
-      "director": "Hayao Miyazaki",
-      "runtime": 100,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/yp8vEZflGynlEylxEesbYasc06i.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/1QmEcK0w2Ub4Hm094fHbZT8vA7o.jpg",
-      "tmdbId": 12429,
-      "popularity": 15.0041,
-      "releaseDate": "2008-07-19",
-      "overview": "When Sosuke, a young boy who lives on a clifftop overlooking the sea, rescues a stranded goldfish named Ponyo, he discovers more than he bargained for. Ponyo is a curious, energetic young creature who yearns to be human, but even as she causes chaos around the house, her father, a powerful sorcerer, schemes to return Ponyo to the sea."
+    "tmdb:18462": {
+      "key": "tmdb:18462",
+      "title": "Night of the Comet",
+      "year": 1984,
+      "director": "Thom Eberhardt",
+      "runtime": 95,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/xNXnLXu73LotJ9APaJZZXflBelQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/wE1x0OinNZ7RxFOLfXRSHZ91gx8.jpg",
+      "tmdbId": 18462,
+      "popularity": 2.8146,
+      "releaseDate": "1984-11-16",
+      "overview": "After a comet wipes out most of life on Earth, two Valley Girls find themselves fighting against cannibal zombies and a sinister group of scientists."
     },
-    "tmdb:1483": {
-      "key": "tmdb:1483",
-      "title": "Begotten",
-      "year": 1989,
-      "director": "E. Elias Merhige",
-      "runtime": 72,
+    "tmdb:927": {
+      "key": "tmdb:927",
+      "title": "Gremlins",
+      "year": 1984,
+      "director": "Joe Dante",
+      "runtime": 106,
       "genre": "Fantasy",
-      "poster": "https://image.tmdb.org/t/p/w500/rvgYcVToOHe0gKWtF3mz6SvM4Aw.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/GtblqNxBX0fUbLVNhempSYwCWe.jpg",
-      "tmdbId": 1483,
-      "popularity": 3.0094,
-      "releaseDate": "1991-06-05",
-      "overview": "Begotten is the creation myth brought to life, the story of no less than the violent death of God and the (re)birth of nature on a barren earth."
+      "poster": "https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+      "tmdbId": 927,
+      "popularity": 13.7352,
+      "releaseDate": "1984-06-08",
+      "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town."
+    },
+    "tmdb:10719": {
+      "key": "tmdb:10719",
+      "title": "Elf",
+      "year": 2003,
+      "director": "Jon Favreau",
+      "runtime": 97,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "tmdbId": 10719,
+      "popularity": 10.8683,
+      "releaseDate": "2003-11-07",
+      "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
+    },
+    "tmdb:29005": {
+      "key": "tmdb:29005",
+      "title": "McCabe & Mrs. Miller",
+      "year": 1971,
+      "director": "Robert Altman",
+      "runtime": 120,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/oR839yRsFAiQHwJ78hdKZYjEBg8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/zaZVjkAwPsaBTsoyJMPWqnsPOM5.jpg",
+      "tmdbId": 29005,
+      "popularity": 3.0342,
+      "releaseDate": "1971-07-08",
+      "overview": "A gambler and a prostitute become thriving business partners in a remote Old West mining town until a large corporation arrives on the scene."
+    },
+    "tmdb:8321": {
+      "key": "tmdb:8321",
+      "title": "In Bruges",
+      "year": 2008,
+      "director": "Martin McDonagh",
+      "runtime": 108,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/dtGxDOcFssdUUTYBr6M6INXTI1e.jpg",
+      "tmdbId": 8321,
+      "popularity": 7.2322,
+      "releaseDate": "2008-02-08",
+      "overview": "Ray and Ken, two hit men, are in Bruges, Belgium, waiting for their next mission. While they are there they have time to think and discuss their previous assignment. When the mission is revealed to Ken, it is not what he expected."
+    },
+    "tmdb:9430": {
+      "key": "tmdb:9430",
+      "title": "Go",
+      "year": 1999,
+      "director": "Doug Liman",
+      "runtime": 102,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/6kY0imilYIH7yuxFEQJA7mTlq1H.jpg",
+      "tmdbId": 9430,
+      "popularity": 4.4542,
+      "releaseDate": "1999-04-09",
+      "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events."
+    },
+    "tmdb:345": {
+      "key": "tmdb:345",
+      "title": "Eyes Wide Shut",
+      "year": 1999,
+      "director": "Stanley Kubrick",
+      "runtime": 159,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+      "tmdbId": 345,
+      "popularity": 22.7868,
+      "releaseDate": "1999-07-16",
+      "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head."
+    },
+    "tmdb:287903": {
+      "key": "tmdb:287903",
+      "title": "Krampus",
+      "year": 2015,
+      "director": "Michael Dougherty",
+      "runtime": 98,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/sAolMRD9rFSTU7tssfFuLEJJa7w.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/h3X1YZXNeklLNKRVOS6DHGRosog.jpg",
+      "tmdbId": 287903,
+      "popularity": 10.1951,
+      "releaseDate": "2015-11-26",
+      "overview": "When his dysfunctional family clashes over the holidays, young Max is disillusioned and turns his back on Christmas.  Little does he know, this lack of festive spirit has unleashed the wrath of Krampus: a demonic force of ancient evil intent on punishing non-believers."
+    },
+    "tmdb:296100": {
+      "key": "tmdb:296100",
+      "title": "The Night Before",
+      "year": 2015,
+      "director": "Jonathan Levine",
+      "runtime": 101,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/rfeNBaiMBg0UQsBQFv1qsjTjZWn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/eSZSS4TJ5W67OQp77AEx3T00DYn.jpg",
+      "tmdbId": 296100,
+      "popularity": 4.4077,
+      "releaseDate": "2015-11-20",
+      "overview": "In New York City for their annual tradition of Christmas Eve debauchery, three lifelong best friends set out to find the Holy Grail of Christmas parties since their yearly reunion might be coming to an end."
+    },
+    "tmdb:16938": {
+      "key": "tmdb:16938",
+      "title": "Black Christmas",
+      "year": 1974,
+      "director": "Bob Clark",
+      "runtime": 98,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
+      "tmdbId": 16938,
+      "popularity": 4.3065,
+      "releaseDate": "1974-10-11",
+      "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls."
+    },
+    "tmdb:1585": {
+      "key": "tmdb:1585",
+      "title": "It's a Wonderful Life",
+      "year": 1946,
+      "director": "Frank Capra",
+      "runtime": 131,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "tmdbId": 1585,
+      "popularity": 15.0195,
+      "releaseDate": "1946-12-20",
+      "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
+    },
+    "tmdb:844": {
+      "key": "tmdb:844",
+      "title": "2046",
+      "year": 2004,
+      "director": "Wong Kar-wai",
+      "runtime": 128,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/jIN65qw0Giplo4CshzMrxz204Wn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8ASGDbVRdK0UX71fV7oknkquS7k.jpg",
+      "tmdbId": 844,
+      "popularity": 3.9812,
+      "releaseDate": "2004-09-29",
+      "overview": "Women enter and exit a science fiction author's life over the course of a few years after the author loses the woman he considers his one true love."
+    },
+    "tmdb:36685": {
+      "key": "tmdb:36685",
+      "title": "The Rocky Horror Picture Show",
+      "year": 1975,
+      "director": "Jim Sharman",
+      "runtime": 100,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
+      "tmdbId": 36685,
+      "popularity": 12.5251,
+      "releaseDate": "1975-08-14",
+      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
+    },
+    "tmdb:426": {
+      "key": "tmdb:426",
+      "title": "Vertigo",
+      "year": 1958,
+      "director": "Alfred Hitchcock",
+      "runtime": 128,
+      "genre": "Mystery",
+      "poster": "https://image.tmdb.org/t/p/w500/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+      "tmdbId": 426,
+      "popularity": 10.1723,
+      "releaseDate": "1958-05-28",
+      "overview": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her."
+    },
+    "tmdb:620350": {
+      "key": "tmdb:620350",
+      "title": "National Theatre Live: Fleabag",
+      "year": 2019,
+      "director": "Tony Grech-Smith, Vicky Jones",
+      "runtime": 81,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/oW2pgmj05KsXDNHRpQDm7YZWuEv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/h3StNE0j4jc1qFt88t7IR2w4wVm.jpg",
+      "tmdbId": 620350,
+      "popularity": 1.1816,
+      "releaseDate": "2019-09-12",
+      "overview": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose."
     },
     "tmdb:98096": {
       "key": "tmdb:98096",
@@ -377,6 +545,20 @@
       "popularity": 2.5026,
       "releaseDate": "1995-01-28",
       "overview": "Within a few years, petty crook Chiu rises to gang leader. But his professional ambitions are actually quite different: he wants to leave illegality behind and make a career for himself and his lover in Canada... as a chef. However, this craft must first be learned and Chiu's talent in the field of cooking leaves much to be desired."
+    },
+    "tmdb:449576": {
+      "key": "tmdb:449576",
+      "title": "An Evening",
+      "year": 2016,
+      "director": "Søren Green",
+      "runtime": 10,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/qVzoprf4klPy5MLU36NHNmojeja.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ze7qmlim7L6avnA8xCE0ERivpua.jpg",
+      "tmdbId": 449576,
+      "popularity": 0.7756,
+      "releaseDate": "2016-05-29",
+      "overview": "Having slept together for the first time, two teenage boys must make sense of their evolving relationship."
     },
     "tmdb:9571": {
       "key": "tmdb:9571",
@@ -462,20 +644,6 @@
       "releaseDate": "1992-06-19",
       "overview": "The monstrous Penguin, who dwells in the sewers beneath Gotham, joins up with corrupt mayoral candidate Max Shreck to topple the Batman once and for all. But when Shreck's timid assistant Selina Kyle finds out, and Shreck tries to kill her, she's transformed into the sexy Catwoman. She teams up with the Penguin and Shreck to destroy Batman, but sparks fly unexpectedly when she confronts the caped crusader."
     },
-    "tmdb:10719": {
-      "key": "tmdb:10719",
-      "title": "Elf",
-      "year": 2003,
-      "director": "Jon Favreau",
-      "runtime": 97,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "tmdbId": 10719,
-      "popularity": 10.8683,
-      "releaseDate": "2003-11-07",
-      "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
-    },
     "tmdb:5825": {
       "key": "tmdb:5825",
       "title": "National Lampoon's Christmas Vacation",
@@ -503,20 +671,6 @@
       "popularity": 11.2939,
       "releaseDate": "2004-11-10",
       "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
-    },
-    "tmdb:345": {
-      "key": "tmdb:345",
-      "title": "Eyes Wide Shut",
-      "year": 1999,
-      "director": "Stanley Kubrick",
-      "runtime": 159,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
-      "tmdbId": 345,
-      "popularity": 22.7868,
-      "releaseDate": "1999-07-16",
-      "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head."
     },
     "tmdb:331482": {
       "key": "tmdb:331482",
@@ -560,6 +714,20 @@
       "releaseDate": "1990-08-17",
       "overview": "On the fifteenth anniversary of the exorcism that claimed Father Damien Karras' life, Police Lieutenant Kinderman's world is once again shattered when a boy is found decapitated and savagely crucified."
     },
+    "tmdb:284": {
+      "key": "tmdb:284",
+      "title": "The Apartment",
+      "year": 1960,
+      "director": "Billy Wilder",
+      "runtime": 126,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+      "tmdbId": 284,
+      "popularity": 8.5628,
+      "releaseDate": "1960-06-21",
+      "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
+    },
     "tmdb:13398": {
       "key": "tmdb:13398",
       "title": "Tokyo Godfathers",
@@ -601,20 +769,6 @@
       "popularity": 3.4791,
       "releaseDate": "1971-03-11",
       "overview": "People in the future live in a totalitarian society. A technician named THX 1138 lives a mundane life between work and taking a controlled consumption of drugs that the government uses to make puppets out of people. As THX is without drugs for the first time he has feelings for a woman and they start a secret relationship."
-    },
-    "tmdb:43231": {
-      "key": "tmdb:43231",
-      "title": "White Nights",
-      "year": 1957,
-      "director": "Luchino Visconti",
-      "runtime": 101,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/sAFR7LbXnPSjZGpG1ihSAN7vrfR.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/fWkNhudvl6dtEHWSdQD6nl92GnD.jpg",
-      "tmdbId": 43231,
-      "popularity": 3.6748,
-      "releaseDate": "1957-11-14",
-      "overview": "A middle-aged man meets a young woman who is waiting on a canal bridge for her lover's return."
     },
     "tmdb:795815": {
       "key": "tmdb:795815",
@@ -826,20 +980,6 @@
       "releaseDate": "1985-02-20",
       "overview": "Low-level bureaucrat Sam Lowry escapes the monotony of his day-to-day life through a recurring daydream of himself as a virtuous hero saving a beautiful damsel. Investigating a case that led to the wrongful arrest and eventual death of an innocent man instead of wanted terrorist Harry Tuttle, he meets the woman from his daydream, and in trying to help her gets caught in a web of mistaken identities, mindless bureaucracy and lies."
     },
-    "tmdb:39410": {
-      "key": "tmdb:39410",
-      "title": "Mothra",
-      "year": 1961,
-      "director": "Ishirō Honda",
-      "runtime": 101,
-      "genre": "Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/87hiAyyGFHPuuJ3iXHK8xZSMcRP.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/fyYBmshYHUwjdVG7CaKCSMDOa7s.jpg",
-      "tmdbId": 39410,
-      "popularity": 2.7666,
-      "releaseDate": "1961-07-30",
-      "overview": "Shipwreck survivors found on the presumably uninhabited Infant Island leads to a scientific expedition that discovers a surviving native population along with the Shobijin, tiny twin fairy priestesses of the island's mythical deity called Mothra. After the fairies are kidnapped by an exploitative businessman named Clark Nelson, Mothra sets out to rescue them."
-    },
     "tmdb:15196": {
       "key": "tmdb:15196",
       "title": "Clue",
@@ -868,20 +1008,6 @@
       "releaseDate": "1985-07-26",
       "overview": "The eccentric and childish Pee-wee Herman embarks on a big adventure when his beloved bicycle is stolen. Armed with information from a fortune-teller and a relentless obsession with his prized possession, Pee-wee encounters a host of odd characters and bizarre situations as he treks across the country to recover his bike."
     },
-    "tmdb:36685": {
-      "key": "tmdb:36685",
-      "title": "The Rocky Horror Picture Show",
-      "year": 1975,
-      "director": "Jim Sharman",
-      "runtime": 100,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
-      "tmdbId": 36685,
-      "popularity": 12.5251,
-      "releaseDate": "1975-08-14",
-      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
-    },
     "tmdb:1091": {
       "key": "tmdb:1091",
       "title": "The Thing",
@@ -895,20 +1021,6 @@
       "popularity": 18.9272,
       "releaseDate": "1982-06-25",
       "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
-    },
-    "tmdb:1585": {
-      "key": "tmdb:1585",
-      "title": "It's a Wonderful Life",
-      "year": 1946,
-      "director": "Frank Capra",
-      "runtime": 131,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "tmdbId": 1585,
-      "popularity": 15.0195,
-      "releaseDate": "1946-12-20",
-      "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
     },
     "tmdb:14811": {
       "key": "tmdb:14811",
@@ -951,87 +1063,37 @@
       "popularity": 2.1549,
       "releaseDate": "1986-09-20",
       "overview": "A disc jockey, a pimp and an Italian tourist escape from jail in New Orleans."
+    },
+    "tmdb:24276": {
+      "key": "tmdb:24276",
+      "title": "Matewan",
+      "year": 1987,
+      "director": "John Sayles",
+      "runtime": 132,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/kdQ2MCsrsC39Ta9x05sWOb9wi5B.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/v0zxM7p4GlwJDfUUSK2YFimfL7F.jpg",
+      "tmdbId": 24276,
+      "popularity": 2.1715,
+      "releaseDate": "1987-08-28",
+      "overview": "Filmed in the coal country of West Virginia, \"Matewan\" celebrates labor organizing in the context of a 1920s work stoppage. Union organizer, Joe Kenehan, a scab named \"Few Clothes\" Johnson and a sympathetic mayor and police chief heroically fight the power represented by a coal company and Matewan's vested interests so that justice and workers' rights need not take a back seat to squalid working conditions, exploitation and the bottom line."
+    },
+    "tmdb:11216": {
+      "key": "tmdb:11216",
+      "title": "Cinema Paradiso",
+      "year": 1988,
+      "director": "Giuseppe Tornatore",
+      "runtime": 124,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+      "tmdbId": 11216,
+      "popularity": 12.5067,
+      "releaseDate": "1988-11-17",
+      "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist."
     }
   },
   "screenings": [
-    {
-      "id": "4star:2026-11-29:10:00:tmdb:12429",
-      "venueId": "4star",
-      "filmKey": "tmdb:12429",
-      "date": "2026-11-29",
-      "time": "10:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/ponyo-sun-2026",
-      "note": "Spirited Away",
-      "source": "4star"
-    },
-    {
-      "id": "bampfa:2026-11-29:14:30:tmdb:43231",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:43231",
-      "date": "2026-11-29",
-      "time": "14:30",
-      "url": "https://bampfa.org/event/white-nights",
-      "format": "4K",
-      "note": "Special Screenings 2026 · 4K Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "newparkway:2026-11-29:14:35:tmdb:39410",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:39410",
-      "date": "2026-11-29",
-      "time": "14:35",
-      "url": "https://thenewparkway.com/movie/mothra/",
-      "source": "newparkway"
-    },
-    {
-      "id": "roxie:2026-11-29:15:30:tmdb:5055",
-      "venueId": "roxie",
-      "filmKey": "tmdb:5055",
-      "date": "2026-11-29",
-      "time": "15:30",
-      "url": "https://roxie.com/film/ashes-and-diamonds-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
-      "id": "alamo:2026-11-29:16:00:tmdb:13398",
-      "venueId": "alamo",
-      "filmKey": "tmdb:13398",
-      "date": "2026-11-29",
-      "time": "16:00",
-      "url": "https://drafthouse.com/sf/show/tokyo-godfathers-dubbed?cinemaId=0801&sessionId=83896",
-      "note": "Dubbed",
-      "source": "alamo"
-    },
-    {
-      "id": "roxie:2026-11-29:18:00:tmdb:843",
-      "venueId": "roxie",
-      "filmKey": "tmdb:843",
-      "date": "2026-11-29",
-      "time": "18:00",
-      "url": "https://roxie.com/film/new-people-in-the-mood-for-love/",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-11-29:18:40:tmdb:1596296",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1596296",
-      "date": "2026-11-29",
-      "time": "18:40",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "source": "roxie"
-    },
-    {
-      "id": "4star:2026-11-29:20:00:tmdb:1483",
-      "venueId": "4star",
-      "filmKey": "tmdb:1483",
-      "date": "2026-11-29",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/begotten",
-      "note": "TRASH & TREASURES presents:",
-      "source": "4star"
-    },
     {
       "id": "roxie:2026-11-30:17:40:tmdb:1596296",
       "venueId": "roxie",
@@ -1060,6 +1122,15 @@
       "time": "20:55",
       "url": "https://thenewparkway.com/movie/the-devils/",
       "source": "newparkway"
+    },
+    {
+      "id": "vogue:2026-12-01:19:30:tmdb:426",
+      "venueId": "vogue",
+      "filmKey": "tmdb:426",
+      "date": "2026-12-01",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/vertigo-december-1",
+      "source": "vogue"
     },
     {
       "id": "castro:2026-12-01:19:30:tmdb:48288",
@@ -1369,6 +1440,16 @@
       "source": "alamo"
     },
     {
+      "id": "roxie:2026-12-08:20:35:tmdb:4203",
+      "venueId": "roxie",
+      "filmKey": "tmdb:4203",
+      "date": "2026-12-08",
+      "time": "20:35",
+      "url": "https://roxie.com/film/women-on-the-verge-of-a-nervous-breakdown/",
+      "format": "35mm",
+      "source": "roxie"
+    },
+    {
       "id": "alamo:2026-12-08:21:30:tmdb:1359",
       "venueId": "alamo",
       "filmKey": "tmdb:1359",
@@ -1458,6 +1539,16 @@
       "source": "roxie"
     },
     {
+      "id": "4star:2026-12-11:19:30:tmdb:449576",
+      "venueId": "4star",
+      "filmKey": "tmdb:449576",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/an-evening-with-jd-slater",
+      "note": "Dark Entries presents:",
+      "source": "4star"
+    },
+    {
       "id": "bampfa:2026-12-11:19:30:tmdb:198",
       "venueId": "bampfa",
       "filmKey": "tmdb:198",
@@ -1477,6 +1568,16 @@
       "url": "https://roxie.com/film/tron-4k-restoration/",
       "format": "4K",
       "source": "roxie"
+    },
+    {
+      "id": "rafael:2026-12-12:11:00:tmdb:24276",
+      "venueId": "rafael",
+      "filmKey": "tmdb:24276",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "url": "https://cinema.cafilm.org/film/matewan",
+      "note": "Mvff Retrospective",
+      "source": "rafael"
     },
     {
       "id": "4star:2026-12-12:14:30:tmdb:9571",
@@ -1718,6 +1819,16 @@
       "source": "newparkway"
     },
     {
+      "id": "balboa:2026-12-18:19:00:tmdb:18462",
+      "venueId": "balboa",
+      "filmKey": "tmdb:18462",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/night-of-the-comet-december-18",
+      "note": "Presented as part of",
+      "source": "balboa"
+    },
+    {
       "id": "bampfa:2026-12-18:19:00:tmdb:1859",
       "venueId": "bampfa",
       "filmKey": "tmdb:1859",
@@ -1727,6 +1838,15 @@
       "format": "DCP",
       "note": "A Touch of Lubitsch: The Hollywood Years",
       "source": "bampfa"
+    },
+    {
+      "id": "balboa:2026-12-18:19:30:tmdb:927",
+      "venueId": "balboa",
+      "filmKey": "tmdb:927",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/gremlins-december-18",
+      "source": "balboa"
     },
     {
       "id": "4star:2026-12-18:20:00:tmdb:98096",
@@ -1797,6 +1917,15 @@
       "source": "roxie"
     },
     {
+      "id": "balboa:2026-12-19:16:45:tmdb:10719",
+      "venueId": "balboa",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-19",
+      "time": "16:45",
+      "url": "https://www.balboamovies.com/calendar-of-events/elf-december-19",
+      "source": "balboa"
+    },
+    {
       "id": "roxie:2026-12-19:18:30:tmdb:850",
       "venueId": "roxie",
       "filmKey": "tmdb:850",
@@ -1817,6 +1946,25 @@
       "source": "bampfa"
     },
     {
+      "id": "balboa:2026-12-20:16:00:tmdb:29005",
+      "venueId": "balboa",
+      "filmKey": "tmdb:29005",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/mccabe-and-mrs-miller-december-20",
+      "note": "McCabe & Mrs. Miller",
+      "source": "balboa"
+    },
+    {
+      "id": "balboa:2026-12-20:16:30:tmdb:8321",
+      "venueId": "balboa",
+      "filmKey": "tmdb:8321",
+      "date": "2026-12-20",
+      "time": "16:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/in-bruges-december-20",
+      "source": "balboa"
+    },
+    {
       "id": "bampfa:2026-12-20:16:30:tmdb:68",
       "venueId": "bampfa",
       "filmKey": "tmdb:68",
@@ -1826,6 +1974,17 @@
       "format": "4K",
       "note": "RoboCoup: Cinema Envisions the Future · 4K Digital Restoration, Director’s Cut",
       "source": "bampfa"
+    },
+    {
+      "id": "balboa:2026-12-20:19:30:tmdb:9430",
+      "venueId": "balboa",
+      "filmKey": "tmdb:9430",
+      "date": "2026-12-20",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/go-december-20",
+      "format": "35mm",
+      "note": "Projected on 35mm by Camp Balboa and Screen Slate",
+      "source": "balboa"
     },
     {
       "id": "4star:2026-12-20:19:30:tmdb:17979",
@@ -1847,6 +2006,17 @@
       "source": "roxie"
     },
     {
+      "id": "balboa:2026-12-21:19:00:tmdb:345",
+      "venueId": "balboa",
+      "filmKey": "tmdb:345",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/eyes-wide-shut-december-21",
+      "format": "35mm",
+      "note": "Eyes Wide Shut",
+      "source": "balboa"
+    },
+    {
       "id": "alamo:2026-12-21:19:00:tmdb:763329",
       "venueId": "alamo",
       "filmKey": "tmdb:763329",
@@ -1855,6 +2025,15 @@
       "url": "https://drafthouse.com/sf/show/a24-x-alamo-cinema-club-mandatory-bundle-red-rocket?cinemaId=0801&sessionId=84134",
       "note": "Alamo Drafthouse x A24 Cinema Club · See Sean Baker's Texas tale with an exclusive glass + A24 menu",
       "source": "alamo"
+    },
+    {
+      "id": "balboa:2026-12-21:19:30:tmdb:287903",
+      "venueId": "balboa",
+      "filmKey": "tmdb:287903",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/krampus-december-21",
+      "source": "balboa"
     },
     {
       "id": "roxie:2026-12-21:20:50:tmdb:65",
@@ -1866,6 +2045,24 @@
       "source": "roxie"
     },
     {
+      "id": "balboa:2026-12-22:19:00:tmdb:296100",
+      "venueId": "balboa",
+      "filmKey": "tmdb:296100",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/the-night-before-december-22",
+      "source": "balboa"
+    },
+    {
+      "id": "balboa:2026-12-22:19:30:tmdb:16938",
+      "venueId": "balboa",
+      "filmKey": "tmdb:16938",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/black-christmas-december-22",
+      "source": "balboa"
+    },
+    {
       "id": "newparkway:2026-12-23:15:00:tmdb:1585",
       "venueId": "newparkway",
       "filmKey": "tmdb:1585",
@@ -1873,6 +2070,34 @@
       "time": "15:00",
       "url": "https://thenewparkway.com/movie/its-a-wonderful-life/",
       "source": "newparkway"
+    },
+    {
+      "id": "balboa:2026-12-23:19:00:tmdb:1585",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1585",
+      "date": "2026-12-23",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/its-a-wonderful-life-december-23-2026",
+      "source": "balboa"
+    },
+    {
+      "id": "balboa:2026-12-23:19:30:tmdb:844",
+      "venueId": "balboa",
+      "filmKey": "tmdb:844",
+      "date": "2026-12-23",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/2046-december-23",
+      "note": "In the Mood for Love",
+      "source": "balboa"
+    },
+    {
+      "id": "balboa:2026-12-24:19:00:tmdb:1585",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1585",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/its-a-wonderful-life-december-24-2026",
+      "source": "balboa"
     },
     {
       "id": "newparkway:2026-12-25:15:00:tmdb:14811",
@@ -1884,6 +2109,26 @@
       "source": "newparkway"
     },
     {
+      "id": "rafael:2026-12-26:11:00:tmdb:11216",
+      "venueId": "rafael",
+      "filmKey": "tmdb:11216",
+      "date": "2026-12-26",
+      "time": "11:00",
+      "url": "https://cinema.cafilm.org/film/cinema-paradiso",
+      "note": "Mvff Retrospective",
+      "source": "rafael"
+    },
+    {
+      "id": "balboa:2026-12-26:23:00:tmdb:36685",
+      "venueId": "balboa",
+      "filmKey": "tmdb:36685",
+      "date": "2026-12-26",
+      "time": "23:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/the-rocky-horror-picture-show-december-26",
+      "note": "Barry Bostwick",
+      "source": "balboa"
+    },
+    {
       "id": "roxie:2026-12-27:13:00:tmdb:19404",
       "venueId": "roxie",
       "filmKey": "tmdb:19404",
@@ -1891,42 +2136,28 @@
       "time": "13:00",
       "url": "https://roxie.com/film/cinema-masala-dilwale-dulhania-le-jayenge/",
       "source": "roxie"
+    },
+    {
+      "id": "vogue:2026-12-28:19:00:tmdb:620350",
+      "venueId": "vogue",
+      "filmKey": "tmdb:620350",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "url": "https://voguemovies.com/calendar-of-events/national-theatre-live-fleabag-december-28",
+      "note": "Phoebe Waller-Bridge",
+      "source": "vogue"
+    },
+    {
+      "id": "alamo:2026-12-28:19:00:tmdb:284",
+      "venueId": "alamo",
+      "filmKey": "tmdb:284",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/the-apartment?cinemaId=0801&sessionId=83920",
+      "source": "alamo"
     }
   ],
   "festivals": [
-    {
-      "key": "fest:alamo:fantastic fest presents",
-      "name": "Fantastic Fest Presents",
-      "venueId": "alamo",
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-11",
-      "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84549",
-      "showtimes": 3,
-      "sample": [
-        "Red Snow",
-        "Wild Horse Nine"
-      ],
-      "programme": [
-        {
-          "date": "2026-11-29",
-          "time": "21:40",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84549"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "15:00",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84551"
-        },
-        {
-          "date": "2026-12-11",
-          "time": "21:45",
-          "title": "Red Snow",
-          "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240"
-        }
-      ]
-    },
     {
       "key": "fest:alamo:fantastic fest presents baby day",
       "name": "Fantastic Fest Presents · Baby Day",
@@ -2275,6 +2506,26 @@
           "title": "The Arrival + Unarius Mixtape",
           "url": "https://drafthouse.com/sf/show/weird-wednesday-the-arrival-unarius-mixtape?cinemaId=0801&sessionId=83876",
           "note": "Weird Wednesday · A truly spectacular DIY sci-fi lodestone"
+        }
+      ]
+    },
+    {
+      "key": "fest:alamo:fantastic fest presents",
+      "name": "Fantastic Fest Presents",
+      "venueId": "alamo",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240",
+      "showtimes": 1,
+      "sample": [
+        "Red Snow"
+      ],
+      "programme": [
+        {
+          "date": "2026-12-11",
+          "time": "21:45",
+          "title": "Red Snow",
+          "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240"
         }
       ]
     },
