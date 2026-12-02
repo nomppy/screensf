@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-12-01T03:20:26.877Z",
+  "generatedAt": "2026-12-02T11:24:43.257Z",
   "films": {
-    "tmdb:1596296": {
-      "key": "tmdb:1596296",
-      "title": "The History of Concrete",
-      "year": 2026,
-      "director": "John Wilson",
-      "runtime": 101,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
-      "tmdbId": 1596296,
-      "popularity": 2.7675,
-      "releaseDate": "2026-09-18",
-      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
-    },
-    "tmdb:4203": {
-      "key": "tmdb:4203",
-      "title": "Women on the Verge of a Nervous Breakdown",
-      "year": 1988,
-      "director": "Pedro Almodóvar",
-      "runtime": 88,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/lOehCiqghODNrNBpI1JS76zl6Lx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/eRzwmzyz4sSq2QqjXWehWNkU0Us.jpg",
-      "tmdbId": 4203,
-      "popularity": 5.9956,
-      "releaseDate": "1988-03-25",
-      "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events."
-    },
     "tmdb:31767": {
       "key": "tmdb:31767",
       "title": "The Devils",
@@ -99,6 +71,20 @@
       "releaseDate": "1995-01-20",
       "overview": "In a near future, black people have been forced to live in the drug-infested Terrordome, a ghetto where they are continually subjected to the racist actions of the police. When a black boy is killed, it sets off an explosion of further violence."
     },
+    "tmdb:1596296": {
+      "key": "tmdb:1596296",
+      "title": "The History of Concrete",
+      "year": 2026,
+      "director": "John Wilson",
+      "runtime": 101,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
+      "tmdbId": 1596296,
+      "popularity": 2.7675,
+      "releaseDate": "2026-09-18",
+      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
+    },
     "tmdb:64": {
       "key": "tmdb:64",
       "title": "Talk to Her",
@@ -112,6 +98,20 @@
       "popularity": 3.431,
       "releaseDate": "2002-03-15",
       "overview": "Two men share an odd friendship while they care for two women who are both in deep comas."
+    },
+    "tmdb:4203": {
+      "key": "tmdb:4203",
+      "title": "Women on the Verge of a Nervous Breakdown",
+      "year": 1988,
+      "director": "Pedro Almodóvar",
+      "runtime": 88,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/lOehCiqghODNrNBpI1JS76zl6Lx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/eRzwmzyz4sSq2QqjXWehWNkU0Us.jpg",
+      "tmdbId": 4203,
+      "popularity": 5.9956,
+      "releaseDate": "1988-03-25",
+      "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events."
     },
     "tmdb:97": {
       "key": "tmdb:97",
@@ -253,6 +253,20 @@
       "releaseDate": "2002-11-08",
       "overview": "For Jimmy Smith, Jr., life is a daily fight just to keep hope alive. Feeding his dreams in Detroit's vibrant music scene, Jimmy wages an extraordinary personal struggle to find his own voice - and earn a place in a world where rhymes rule, legends are born and every moment… is another chance."
     },
+    "tmdb:10437": {
+      "key": "tmdb:10437",
+      "title": "The Muppet Christmas Carol",
+      "year": 1992,
+      "director": "Brian Henson",
+      "runtime": 86,
+      "genre": "Music",
+      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
+      "tmdbId": 10437,
+      "popularity": 6.9288,
+      "releaseDate": "1992-12-11",
+      "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future."
+    },
     "tmdb:19404": {
       "key": "tmdb:19404",
       "title": "Dilwale Dulhania Le Jayenge",
@@ -267,20 +281,6 @@
       "releaseDate": "1995-10-20",
       "overview": "Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga."
     },
-    "tmdb:10776": {
-      "key": "tmdb:10776",
-      "title": "Little Shop of Horrors",
-      "year": 1986,
-      "director": "Frank Oz",
-      "runtime": 94,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/iKkbN17OmFosaW6asCNZTTsyvpu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/fsXEz8TgthCawuOe7JMZSGMjaSZ.jpg",
-      "tmdbId": 10776,
-      "popularity": 6.467,
-      "releaseDate": "1986-12-19",
-      "overview": "Seymour Krelborn is a nerdy orphan working at Mushnik's, a flower shop in urban Skid Row. He harbors a crush on fellow co-worker, Audrey Fulquard, and is berated by Mr. Mushnik daily. One day, Seymour finds a very mysterious unidentified plant which he calls Audrey II. The plant seems to have a craving for blood and soon begins to sing for its supper."
-    },
     "tmdb:582913": {
       "key": "tmdb:582913",
       "title": "The Room",
@@ -294,6 +294,20 @@
       "popularity": 6.0879,
       "releaseDate": "2019-09-12",
       "overview": "Kate and Matt discover that a part of their house can grant wishes. In the wake of two miscarriages, what they want most is a child."
+    },
+    "tmdb:364": {
+      "key": "tmdb:364",
+      "title": "Batman Returns",
+      "year": 1992,
+      "director": "Tim Burton",
+      "runtime": 126,
+      "genre": "Action",
+      "poster": "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7x4SNxO5HWArighxxFeet5sn3il.jpg",
+      "tmdbId": 364,
+      "popularity": 10.5355,
+      "releaseDate": "1992-06-19",
+      "overview": "The monstrous Penguin, who dwells in the sewers beneath Gotham, joins up with corrupt mayoral candidate Max Shreck to topple the Batman once and for all. But when Shreck's timid assistant Selina Kyle finds out, and Shreck tries to kill her, she's transformed into the sexy Catwoman. She teams up with the Penguin and Shreck to destroy Batman, but sparks fly unexpectedly when she confronts the caped crusader."
     },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
@@ -491,20 +505,6 @@
       "releaseDate": "1975-08-14",
       "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
     },
-    "tmdb:426": {
-      "key": "tmdb:426",
-      "title": "Vertigo",
-      "year": 1958,
-      "director": "Alfred Hitchcock",
-      "runtime": 128,
-      "genre": "Mystery",
-      "poster": "https://image.tmdb.org/t/p/w500/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
-      "tmdbId": 426,
-      "popularity": 10.1723,
-      "releaseDate": "1958-05-28",
-      "overview": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her."
-    },
     "tmdb:620350": {
       "key": "tmdb:620350",
       "title": "National Theatre Live: Fleabag",
@@ -531,6 +531,20 @@
       "popularity": 1.0169,
       "releaseDate": "2009-11-20",
       "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
+    },
+    "tmdb:9598": {
+      "key": "tmdb:9598",
+      "title": "Babe",
+      "year": 1995,
+      "director": "Chris Noonan",
+      "runtime": 92,
+      "genre": "Fantasy",
+      "poster": "https://image.tmdb.org/t/p/w500/zKuQMtnbVTz9DsOnOJmlW71v4qH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/agkZziO4ZPAsVfKUrJD68lys08P.jpg",
+      "tmdbId": 9598,
+      "popularity": 4.8782,
+      "releaseDate": "1995-07-18",
+      "overview": "Babe is a little pig who doesn't quite know his place in the world. With a bunch of odd friends, like Ferdinand the duck who thinks he is a rooster and Fly the dog he calls mum, Babe realises that he has the makings to become the greatest sheep pig of all time, and Farmer Hoggett knows it. With the help of the sheep dogs, Babe learns that a pig can be anything that he wants to be."
     },
     "tmdb:93465": {
       "key": "tmdb:93465",
@@ -588,20 +602,6 @@
       "releaseDate": "2009-11-04",
       "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
     },
-    "tmdb:48288": {
-      "key": "tmdb:48288",
-      "title": "Small Town Gay Bar",
-      "year": 2006,
-      "director": "Malcolm Ingram",
-      "runtime": 76,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/pmtStF3fFKohqL1uteBkIDSd2no.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/x1bMKFnLyeBvDN3vW3AnicWzHXU.jpg",
-      "tmdbId": 48288,
-      "popularity": 1.2636,
-      "releaseDate": "2007-03-31",
-      "overview": "The story of community in the Deep South that is forced to deal with the struggles of ignorance, hypocrisy and oppression."
-    },
     "tmdb:44896": {
       "key": "tmdb:44896",
       "title": "Rango",
@@ -629,20 +629,6 @@
       "popularity": 2.9106,
       "releaseDate": "2021-12-10",
       "overview": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry."
-    },
-    "tmdb:364": {
-      "key": "tmdb:364",
-      "title": "Batman Returns",
-      "year": 1992,
-      "director": "Tim Burton",
-      "runtime": 126,
-      "genre": "Action",
-      "poster": "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/7x4SNxO5HWArighxxFeet5sn3il.jpg",
-      "tmdbId": 364,
-      "popularity": 10.5355,
-      "releaseDate": "1992-06-19",
-      "overview": "The monstrous Penguin, who dwells in the sewers beneath Gotham, joins up with corrupt mayoral candidate Max Shreck to topple the Batman once and for all. But when Shreck's timid assistant Selina Kyle finds out, and Shreck tries to kill her, she's transformed into the sexy Catwoman. She teams up with the Penguin and Shreck to destroy Batman, but sparks fly unexpectedly when she confronts the caped crusader."
     },
     "tmdb:5825": {
       "key": "tmdb:5825",
@@ -700,20 +686,6 @@
       "releaseDate": "2000-04-13",
       "overview": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies."
     },
-    "tmdb:11587": {
-      "key": "tmdb:11587",
-      "title": "The Exorcist III",
-      "year": 1990,
-      "director": "William Peter Blatty",
-      "runtime": 110,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/275gw2JA5YCk10o6n84rZdZBycM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2JnyyxTibd5ZdMKMePY7zSyedmi.jpg",
-      "tmdbId": 11587,
-      "popularity": 6.2521,
-      "releaseDate": "1990-08-17",
-      "overview": "On the fifteenth anniversary of the exorcism that claimed Father Damien Karras' life, Police Lieutenant Kinderman's world is once again shattered when a boy is found decapitated and savagely crucified."
-    },
     "tmdb:284": {
       "key": "tmdb:284",
       "title": "The Apartment",
@@ -769,6 +741,20 @@
       "popularity": 3.4791,
       "releaseDate": "1971-03-11",
       "overview": "People in the future live in a totalitarian society. A technician named THX 1138 lives a mundane life between work and taking a controlled consumption of drugs that the government uses to make puppets out of people. As THX is without drugs for the first time he has feelings for a woman and they start a secret relationship."
+    },
+    "tmdb:639": {
+      "key": "tmdb:639",
+      "title": "When Harry Met Sally...",
+      "year": 1989,
+      "director": "Rob Reiner",
+      "runtime": 96,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
+      "tmdbId": 639,
+      "popularity": 8.4948,
+      "releaseDate": "1989-07-12",
+      "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
     },
     "tmdb:795815": {
       "key": "tmdb:795815",
@@ -1095,75 +1081,6 @@
   },
   "screenings": [
     {
-      "id": "roxie:2026-11-30:17:40:tmdb:1596296",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1596296",
-      "date": "2026-11-30",
-      "time": "17:40",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "source": "roxie"
-    },
-    {
-      "id": "balboa:2026-11-30:19:30:tmdb:10776",
-      "venueId": "balboa",
-      "filmKey": "tmdb:10776",
-      "date": "2026-11-30",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/little-shop-of-horrors-november-30",
-      "format": "35mm",
-      "note": "Presented on 35mm by",
-      "source": "balboa"
-    },
-    {
-      "id": "newparkway:2026-11-30:20:55:tmdb:31767",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:31767",
-      "date": "2026-11-30",
-      "time": "20:55",
-      "url": "https://thenewparkway.com/movie/the-devils/",
-      "source": "newparkway"
-    },
-    {
-      "id": "vogue:2026-12-01:19:30:tmdb:426",
-      "venueId": "vogue",
-      "filmKey": "tmdb:426",
-      "date": "2026-12-01",
-      "time": "19:30",
-      "url": "https://voguemovies.com/calendar-of-events/vertigo-december-1",
-      "source": "vogue"
-    },
-    {
-      "id": "castro:2026-12-01:19:30:tmdb:48288",
-      "venueId": "castro",
-      "filmKey": "tmdb:48288",
-      "date": "2026-12-01",
-      "time": "19:30",
-      "url": "https://thecastro.com/events/small-town-gay-bar",
-      "note": "20th Anniversary",
-      "source": "castro"
-    },
-    {
-      "id": "roxie:2026-12-01:20:40:tmdb:4203",
-      "venueId": "roxie",
-      "filmKey": "tmdb:4203",
-      "date": "2026-12-01",
-      "time": "20:40",
-      "url": "https://roxie.com/film/women-on-the-verge-of-a-nervous-breakdown/",
-      "format": "35mm",
-      "source": "roxie"
-    },
-    {
-      "id": "alamo:2026-12-01:21:30:tmdb:11587",
-      "venueId": "alamo",
-      "filmKey": "tmdb:11587",
-      "date": "2026-12-01",
-      "time": "21:30",
-      "url": "https://drafthouse.com/sf/show/terror-tuesday-exorcist-iii?cinemaId=0801&sessionId=83891",
-      "format": "35mm",
-      "note": "Terror Tuesday · A criminally overlooked nerve-shredder from author William Peter Blatty.",
-      "source": "alamo"
-    },
-    {
       "id": "alamo:2026-12-02:18:00:tmdb:364",
       "venueId": "alamo",
       "filmKey": "tmdb:364",
@@ -1294,6 +1211,16 @@
       "source": "roxie"
     },
     {
+      "id": "4star:2026-12-05:10:00:tmdb:9598",
+      "venueId": "4star",
+      "filmKey": "tmdb:9598",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/babe-sat-2026",
+      "note": "plus SF Public Library Story-time; Popcorn Palace - FREE!",
+      "source": "4star"
+    },
+    {
       "id": "rafael:2026-12-05:11:00:tmdb:1554",
       "venueId": "rafael",
       "filmKey": "tmdb:1554",
@@ -1311,6 +1238,15 @@
       "time": "12:00",
       "url": "https://drafthouse.com/sf/show/movie-party-the-polar-express?cinemaId=0801&sessionId=83894",
       "note": "Movie Parties · All aboard for an interactive holiday adventure the whole family will love",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2026-12-05:15:15:tmdb:10719",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-05",
+      "time": "15:15",
+      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=84680",
       "source": "alamo"
     },
     {
@@ -1343,6 +1279,15 @@
       "source": "roxie"
     },
     {
+      "id": "newparkway:2026-12-05:21:50:tmdb:31767",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:31767",
+      "date": "2026-12-05",
+      "time": "21:50",
+      "url": "https://thenewparkway.com/movie/the-devils/",
+      "source": "newparkway"
+    },
+    {
       "id": "balboa:2026-12-05:23:00:tmdb:582913",
       "venueId": "balboa",
       "filmKey": "tmdb:582913",
@@ -1350,6 +1295,16 @@
       "time": "23:00",
       "url": "https://www.balboamovies.com/calendar-of-events/the-room-december-5",
       "source": "balboa"
+    },
+    {
+      "id": "4star:2026-12-06:10:00:tmdb:9598",
+      "venueId": "4star",
+      "filmKey": "tmdb:9598",
+      "date": "2026-12-06",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/babe-sun-2026",
+      "note": "plus SF Public Library Story-time; Popcorn Palace - FREE!",
+      "source": "4star"
     },
     {
       "id": "roxie:2026-12-06:13:00:tmdb:1597242",
@@ -1383,15 +1338,6 @@
       "source": "bampfa"
     },
     {
-      "id": "roxie:2026-12-06:15:00:tmdb:1596296",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1596296",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "source": "roxie"
-    },
-    {
       "id": "roxie:2026-12-06:15:00:tmdb:274710",
       "venueId": "roxie",
       "filmKey": "tmdb:274710",
@@ -1399,6 +1345,15 @@
       "time": "15:00",
       "url": "https://roxie.com/film/welcome-ii-the-terrordome-4k-restoration/",
       "format": "4K",
+      "source": "roxie"
+    },
+    {
+      "id": "roxie:2026-12-06:15:00:tmdb:1596296",
+      "venueId": "roxie",
+      "filmKey": "tmdb:1596296",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "url": "https://roxie.com/film/the-history-of-concrete/",
       "source": "roxie"
     },
     {
@@ -1430,6 +1385,16 @@
       "source": "4star"
     },
     {
+      "id": "newparkway:2026-12-06:21:30:tmdb:68",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:68",
+      "date": "2026-12-06",
+      "time": "21:30",
+      "url": "https://thenewparkway.com/movie/brazil-party-at-the-parkway/",
+      "note": "Party at the Parkway",
+      "source": "newparkway"
+    },
+    {
       "id": "alamo:2026-12-07:15:40:tmdb:5825",
       "venueId": "alamo",
       "filmKey": "tmdb:5825",
@@ -1448,6 +1413,15 @@
       "url": "https://roxie.com/film/women-on-the-verge-of-a-nervous-breakdown/",
       "format": "35mm",
       "source": "roxie"
+    },
+    {
+      "id": "newparkway:2026-12-08:20:45:tmdb:31767",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:31767",
+      "date": "2026-12-08",
+      "time": "20:45",
+      "url": "https://thenewparkway.com/movie/the-devils/",
+      "source": "newparkway"
     },
     {
       "id": "alamo:2026-12-08:21:30:tmdb:1359",
@@ -1500,6 +1474,17 @@
       "source": "bampfa"
     },
     {
+      "id": "balboa:2026-12-10:19:30:tmdb:364",
+      "venueId": "balboa",
+      "filmKey": "tmdb:364",
+      "date": "2026-12-10",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/batman-returns-december-10",
+      "format": "35mm",
+      "note": "Presented on 35mm by",
+      "source": "balboa"
+    },
+    {
       "id": "4star:2026-12-10:19:30:tmdb:93465",
       "venueId": "4star",
       "filmKey": "tmdb:93465",
@@ -1537,6 +1522,15 @@
       "url": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/",
       "format": "4K",
       "source": "roxie"
+    },
+    {
+      "id": "newparkway:2026-12-10:21:25:tmdb:31767",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:31767",
+      "date": "2026-12-10",
+      "time": "21:25",
+      "url": "https://thenewparkway.com/movie/the-devils/",
+      "source": "newparkway"
     },
     {
       "id": "4star:2026-12-11:19:30:tmdb:449576",
@@ -1737,6 +1731,17 @@
       "time": "19:30",
       "url": "https://www.balboamovies.com/calendar-of-events/hundreds-of-beavers-northwoods-christmas-edition-december-15",
       "source": "balboa"
+    },
+    {
+      "id": "alamo:2026-12-15:21:50:tmdb:16938",
+      "venueId": "alamo",
+      "filmKey": "tmdb:16938",
+      "date": "2026-12-15",
+      "time": "21:50",
+      "url": "https://drafthouse.com/sf/show/terror-tuesday-black-christmas?cinemaId=0801&sessionId=84783",
+      "format": "35mm",
+      "note": "Terror Tuesday · The 4K restoration of the immortal holiday classic",
+      "source": "alamo"
     },
     {
       "id": "bampfa:2026-12-16:19:00:tmdb:9646",
@@ -2045,6 +2050,15 @@
       "source": "roxie"
     },
     {
+      "id": "roxie:2026-12-22:18:00:tmdb:10437",
+      "venueId": "roxie",
+      "filmKey": "tmdb:10437",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "url": "https://roxie.com/film/the-muppet-christmas-carol/",
+      "source": "roxie"
+    },
+    {
       "id": "balboa:2026-12-22:19:00:tmdb:296100",
       "venueId": "balboa",
       "filmKey": "tmdb:296100",
@@ -2155,29 +2169,18 @@
       "time": "19:00",
       "url": "https://drafthouse.com/sf/show/the-apartment?cinemaId=0801&sessionId=83920",
       "source": "alamo"
+    },
+    {
+      "id": "alamo:2026-12-30:19:00:tmdb:639",
+      "venueId": "alamo",
+      "filmKey": "tmdb:639",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/when-harry-met-sally?cinemaId=0801&sessionId=83922",
+      "source": "alamo"
     }
   ],
   "festivals": [
-    {
-      "key": "fest:alamo:fantastic fest presents baby day",
-      "name": "Fantastic Fest Presents · Baby Day",
-      "venueId": "alamo",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84559",
-      "showtimes": 1,
-      "sample": [
-        "Wild Horse Nine"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-01",
-          "time": "14:00",
-          "title": "Wild Horse Nine",
-          "url": "https://drafthouse.com/sf/show/wild-horse-nine?cinemaId=0801&sessionId=84559"
-        }
-      ]
-    },
     {
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
