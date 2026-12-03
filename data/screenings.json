@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:24:43.257Z",
+  "generatedAt": "2026-12-03T15:23:33.298Z",
   "films": {
-    "tmdb:31767": {
-      "key": "tmdb:31767",
-      "title": "The Devils",
-      "year": 1971,
-      "director": "Ken Russell",
-      "runtime": 112,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
-      "tmdbId": 31767,
-      "popularity": 5.9565,
-      "releaseDate": "1971-07-16",
-      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
-    },
     "tmdb:843": {
       "key": "tmdb:843",
       "title": "In the Mood for Love",
@@ -112,6 +98,20 @@
       "popularity": 5.9956,
       "releaseDate": "1988-03-25",
       "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events."
+    },
+    "tmdb:31767": {
+      "key": "tmdb:31767",
+      "title": "The Devils",
+      "year": 1971,
+      "director": "Ken Russell",
+      "runtime": 112,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+      "tmdbId": 31767,
+      "popularity": 5.9565,
+      "releaseDate": "1971-07-16",
+      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
     },
     "tmdb:97": {
       "key": "tmdb:97",
@@ -294,6 +294,20 @@
       "popularity": 6.0879,
       "releaseDate": "2019-09-12",
       "overview": "Kate and Matt discover that a part of their house can grant wishes. In the wake of two miscarriages, what they want most is a child."
+    },
+    "tmdb:640": {
+      "key": "tmdb:640",
+      "title": "Catch Me If You Can",
+      "year": 2002,
+      "director": "Steven Spielberg",
+      "runtime": 141,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/eS3xZQ1C8lt6mm4K5lTmjbYn2HE.jpg",
+      "tmdbId": 640,
+      "popularity": 15.8949,
+      "releaseDate": "2002-12-16",
+      "overview": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit."
     },
     "tmdb:364": {
       "key": "tmdb:364",
@@ -505,6 +519,118 @@
       "releaseDate": "1975-08-14",
       "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
     },
+    "tmdb:639": {
+      "key": "tmdb:639",
+      "title": "When Harry Met Sally...",
+      "year": 1989,
+      "director": "Rob Reiner",
+      "runtime": 96,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
+      "tmdbId": 639,
+      "popularity": 8.4948,
+      "releaseDate": "1989-07-12",
+      "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
+    },
+    "tmdb:2433": {
+      "key": "tmdb:2433",
+      "title": "The Young Girls of Rochefort",
+      "year": 1967,
+      "director": "Jacques Demy",
+      "runtime": 126,
+      "genre": "Romance",
+      "poster": "https://image.tmdb.org/t/p/w500/jtxhyGaYhurH6KsjvP1jV3dDypz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8m7qOKlsdnxt4335vpFzpffuIVu.jpg",
+      "tmdbId": 2433,
+      "popularity": 3.7821,
+      "releaseDate": "1967-03-08",
+      "overview": "In the seaside town of Rochefort, twin sisters Delphine and Solange dream of love and artistic fulfillment beyond their quiet lives. As sailors, artists, musicians, and chance visitors pass through town during a weekend fair, a web of near-misses and romantic longing brings ideal partners tantalizingly close—without their realizing it."
+    },
+    "tmdb:5255": {
+      "key": "tmdb:5255",
+      "title": "The Polar Express",
+      "year": 2004,
+      "director": "Robert Zemeckis",
+      "runtime": 100,
+      "genre": "Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+      "tmdbId": 5255,
+      "popularity": 11.2939,
+      "releaseDate": "2004-11-10",
+      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
+    },
+    "tmdb:196867": {
+      "key": "tmdb:196867",
+      "title": "Annie",
+      "year": 2014,
+      "director": "Will Gluck",
+      "runtime": 118,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/aKAM9V0izx4VhsdyAdBvAB26UCZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/j3snmrxqxT60FrH1Z8i54fGnHZJ.jpg",
+      "tmdbId": 196867,
+      "popularity": 7.7077,
+      "releaseDate": "2014-12-18",
+      "overview": "Annie is a young, happy foster kid who's also tough enough to make her way on the streets of New York in 2014. Originally left by her parents as a baby with the promise that they'd be back for her someday, it's been a hard knock life ever since with her mean foster mom Miss Hannigan. But everything's about to change when the hard-nosed tycoon and New York mayoral candidate Will Stacks—advised by his brilliant VP and his shrewd and scheming campaign advisor—makes a thinly-veiled campaign move and takes her in. Stacks believes he's her guardian angel, but Annie's self-assured nature and bright, sun-will-come-out-tomorrow outlook on life just might mean it's the other way around."
+    },
+    "tmdb:11881": {
+      "key": "tmdb:11881",
+      "title": "Miracle on 34th Street",
+      "year": 1947,
+      "director": "George Seaton",
+      "runtime": 96,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
+      "tmdbId": 11881,
+      "popularity": 14.8816,
+      "releaseDate": "1947-06-04",
+      "overview": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
+    },
+    "tmdb:5825": {
+      "key": "tmdb:5825",
+      "title": "National Lampoon's Christmas Vacation",
+      "year": 1989,
+      "director": "Jeremiah S. Chechik",
+      "runtime": 97,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+      "tmdbId": 5825,
+      "popularity": 11.8729,
+      "releaseDate": "1989-11-30",
+      "overview": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon."
+    },
+    "tmdb:55465": {
+      "key": "tmdb:55465",
+      "title": "A Very Harold & Kumar Christmas",
+      "year": 2011,
+      "director": "Todd Strauss-Schulson",
+      "runtime": 90,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/cncxLilRHKayn8VKhzjAMHkbN4f.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/A5VmqOiOXHUqX8QMnXuYJdIOXeD.jpg",
+      "tmdbId": 55465,
+      "popularity": 4.5236,
+      "releaseDate": "2011-11-04",
+      "overview": "Six years have elapsed since Guantanamo Bay, leaving Harold and Kumar estranged from one another with very different families, friends and lives. But when Kumar arrives on Harold's doorstep during the holiday season with a mysterious package in hand, he inadvertently burns down Harold's father-in-law's beloved Christmas tree. To fix the problem, Harold and Kumar embark on a mission through New York City to find the perfect Christmas tree, once again stumbling into trouble at every single turn."
+    },
+    "tmdb:840430": {
+      "key": "tmdb:840430",
+      "title": "The Holdovers",
+      "year": 2023,
+      "director": "Alexander Payne",
+      "runtime": 133,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "tmdbId": 840430,
+      "popularity": 17.1628,
+      "releaseDate": "2023-10-27",
+      "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam."
+    },
     "tmdb:620350": {
       "key": "tmdb:620350",
       "title": "National Theatre Live: Fleabag",
@@ -630,33 +756,19 @@
       "releaseDate": "2021-12-10",
       "overview": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry."
     },
-    "tmdb:5825": {
-      "key": "tmdb:5825",
-      "title": "National Lampoon's Christmas Vacation",
-      "year": 1989,
-      "director": "Jeremiah S. Chechik",
-      "runtime": 97,
+    "tmdb:75": {
+      "key": "tmdb:75",
+      "title": "Mars Attacks!",
+      "year": 1996,
+      "director": "Tim Burton",
+      "runtime": 106,
       "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-      "tmdbId": 5825,
-      "popularity": 11.8729,
-      "releaseDate": "1989-11-30",
-      "overview": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon."
-    },
-    "tmdb:5255": {
-      "key": "tmdb:5255",
-      "title": "The Polar Express",
-      "year": 2004,
-      "director": "Robert Zemeckis",
-      "runtime": 100,
-      "genre": "Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "tmdbId": 5255,
-      "popularity": 11.2939,
-      "releaseDate": "2004-11-10",
-      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
+      "poster": "https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ELsTifJ2lu4vsMhoHeZ5EnncHw.jpg",
+      "tmdbId": 75,
+      "popularity": 9.3541,
+      "releaseDate": "1996-12-13",
+      "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
     },
     "tmdb:331482": {
       "key": "tmdb:331482",
@@ -727,48 +839,6 @@
       "popularity": 7.3919,
       "releaseDate": "2004-10-29",
       "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
-    },
-    "tmdb:636": {
-      "key": "tmdb:636",
-      "title": "THX 1138",
-      "year": 1971,
-      "director": "George Lucas",
-      "runtime": 86,
-      "genre": "Science Fiction",
-      "poster": "https://image.tmdb.org/t/p/w500/pPyEXW7h2SJRjTsHZqrIlXxOgW9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/fM9ODwfR7m8fI2g99M9WyhvqXtI.jpg",
-      "tmdbId": 636,
-      "popularity": 3.4791,
-      "releaseDate": "1971-03-11",
-      "overview": "People in the future live in a totalitarian society. A technician named THX 1138 lives a mundane life between work and taking a controlled consumption of drugs that the government uses to make puppets out of people. As THX is without drugs for the first time he has feelings for a woman and they start a secret relationship."
-    },
-    "tmdb:639": {
-      "key": "tmdb:639",
-      "title": "When Harry Met Sally...",
-      "year": 1989,
-      "director": "Rob Reiner",
-      "runtime": 96,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
-      "tmdbId": 639,
-      "popularity": 8.4948,
-      "releaseDate": "1989-07-12",
-      "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
-    },
-    "tmdb:795815": {
-      "key": "tmdb:795815",
-      "title": "What Do We See When We Look at the Sky?",
-      "year": 2021,
-      "director": "Alexandre Koberidze",
-      "runtime": 150,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/dQlQWIejF1NKbRDYzFDqGAb6wN5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/iVls8472HFJNBLAek0afJmDI1ve.jpg",
-      "tmdbId": 795815,
-      "popularity": 1.5614,
-      "releaseDate": "2021-11-12",
-      "overview": "In the Georgian riverside town of Kutaisi, summertime romance and World Cup fever are in the air. After a pair of chance encounters, pharmacist Lisa and soccer player Giorgi find their plans for a date undone when they both awaken magically transformed with no way to recognize each other."
     },
     "tmdb:1598": {
       "key": "tmdb:1598",
@@ -1022,20 +1092,6 @@
       "releaseDate": "1971-11-03",
       "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
     },
-    "tmdb:49852": {
-      "key": "tmdb:49852",
-      "title": "The Nutcracker",
-      "year": 2010,
-      "director": "Andrei Konchalovsky",
-      "runtime": 108,
-      "genre": "Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/8qpovUSOZiqFOpsHoByfKojI8iC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/y6ttkVRr6S3FCLxlohx9tyNdeIJ.jpg",
-      "tmdbId": 49852,
-      "popularity": 2.8044,
-      "releaseDate": "2010-11-24",
-      "overview": "On Christmas Eve in 1920s Vienna, a young girl named Mary and her brother are visited by their eccentric uncle Albert, who gifts a magical wooden nutcracker that comes to life and takes her to a fantasy world to fight the evil Rat King."
-    },
     "tmdb:1554": {
       "key": "tmdb:1554",
       "title": "Down by Law",
@@ -1049,6 +1105,20 @@
       "popularity": 2.1549,
       "releaseDate": "1986-09-20",
       "overview": "A disc jockey, a pimp and an Italian tourist escape from jail in New Orleans."
+    },
+    "tmdb:49852": {
+      "key": "tmdb:49852",
+      "title": "The Nutcracker",
+      "year": 2010,
+      "director": "Andrei Konchalovsky",
+      "runtime": 108,
+      "genre": "Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/8qpovUSOZiqFOpsHoByfKojI8iC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/y6ttkVRr6S3FCLxlohx9tyNdeIJ.jpg",
+      "tmdbId": 49852,
+      "popularity": 2.8044,
+      "releaseDate": "2010-11-24",
+      "overview": "On Christmas Eve in 1920s Vienna, a young girl named Mary and her brother are visited by their eccentric uncle Albert, who gifts a magical wooden nutcracker that comes to life and takes her to a fantasy world to fight the evil Rat King."
     },
     "tmdb:24276": {
       "key": "tmdb:24276",
@@ -1080,87 +1150,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "alamo:2026-12-02:18:00:tmdb:364",
-      "venueId": "alamo",
-      "filmKey": "tmdb:364",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "url": "https://drafthouse.com/sf/show/batman-returns?cinemaId=0801&sessionId=83892",
-      "source": "alamo"
-    },
-    {
-      "id": "rafael:2026-12-02:18:30:tmdb:49852",
-      "venueId": "rafael",
-      "filmKey": "tmdb:49852",
-      "date": "2026-12-02",
-      "time": "18:30",
-      "url": "https://cinema.cafilm.org/film/nutcracker",
-      "note": "Stage To Screen",
-      "source": "rafael"
-    },
-    {
-      "id": "bampfa:2026-12-02:19:00:tmdb:795815",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:795815",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "url": "https://bampfa.org/event/what-do-we-see-when-we-look-sky",
-      "format": "DCP",
-      "note": "Georgian Cinema Now: Alexandre Koberidze in Person",
-      "source": "bampfa"
-    },
-    {
-      "id": "castro:2026-12-02:19:30:tmdb:1597242",
-      "venueId": "castro",
-      "filmKey": "tmdb:1597242",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "url": "https://thecastro.com/events/cameron-winter-at-carnegie-hall-261202",
-      "note": "A Janus Films and Criterion Release",
-      "source": "castro"
-    },
-    {
-      "id": "4star:2026-12-02:19:30:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-spencer-zahn-vince-guaraldi",
-      "note": "Spencer Zahn, Zach Tenorio & Aaron Steele",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-02:20:35:tmdb:31767",
-      "venueId": "roxie",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-02",
-      "time": "20:35",
-      "url": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
-      "id": "alamo:2026-12-02:21:30:tmdb:636",
-      "venueId": "alamo",
-      "filmKey": "tmdb:636",
-      "date": "2026-12-02",
-      "time": "21:30",
-      "url": "https://drafthouse.com/sf/show/weird-wednesday-thx-1138?cinemaId=0801&sessionId=83893",
-      "format": "35mm",
-      "note": "Weird Wednesday · George Lucas' original cut, in 35mm.",
-      "source": "alamo"
-    },
-    {
-      "id": "castro:2026-12-02:21:45:tmdb:1597242",
-      "venueId": "castro",
-      "filmKey": "tmdb:1597242",
-      "date": "2026-12-02",
-      "time": "21:45",
-      "url": "https://thecastro.com/events/cameron-winter-at-carnegie-hall-261202-late",
-      "note": "Late Screening!A Janus Films and Criterion Release",
-      "source": "castro"
-    },
     {
       "id": "alamo:2026-12-03:16:00:tmdb:13398",
       "venueId": "alamo",
@@ -1403,6 +1392,27 @@
       "url": "https://drafthouse.com/sf/show/movie-party-national-lampoons-christmas-vacation?cinemaId=0801&sessionId=83895",
       "note": "Movie Parties · Celebrate the season like an honorary Griswold",
       "source": "alamo"
+    },
+    {
+      "id": "balboa:2026-12-08:19:30:tmdb:640",
+      "venueId": "balboa",
+      "filmKey": "tmdb:640",
+      "date": "2026-12-08",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/catch-me-if-you-can-december-8",
+      "format": "35mm",
+      "note": "Presented on 35mm by",
+      "source": "balboa"
+    },
+    {
+      "id": "vogue:2026-12-08:19:30:tmdb:2433",
+      "venueId": "vogue",
+      "filmKey": "tmdb:2433",
+      "date": "2026-12-08",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/the-young-girls-of-rochefort-december-8",
+      "note": "The Umbrellas of Cherbourg",
+      "source": "vogue"
     },
     {
       "id": "roxie:2026-12-08:20:35:tmdb:4203",
@@ -1724,6 +1734,17 @@
       "source": "alamo"
     },
     {
+      "id": "vogue:2026-12-15:16:30:tmdb:5255",
+      "venueId": "vogue",
+      "filmKey": "tmdb:5255",
+      "date": "2026-12-15",
+      "time": "16:30",
+      "url": "https://voguemovies.com/calendar-of-events/the-polar-express-december-15",
+      "format": "3D",
+      "note": "Projected in Dolby Digital 3D",
+      "source": "vogue"
+    },
+    {
       "id": "balboa:2026-12-15:19:30:tmdb:1019939",
       "venueId": "balboa",
       "filmKey": "tmdb:1019939",
@@ -1814,6 +1835,15 @@
       "source": "newparkway"
     },
     {
+      "id": "vogue:2026-12-18:16:00:tmdb:196867",
+      "venueId": "vogue",
+      "filmKey": "tmdb:196867",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "url": "https://voguemovies.com/calendar-of-events/annie-december-18",
+      "source": "vogue"
+    },
+    {
       "id": "newparkway:2026-12-18:18:00:tmdb:10719",
       "venueId": "newparkway",
       "filmKey": "tmdb:10719",
@@ -1832,6 +1862,15 @@
       "url": "https://www.balboamovies.com/calendar-of-events/night-of-the-comet-december-18",
       "note": "Presented as part of",
       "source": "balboa"
+    },
+    {
+      "id": "vogue:2026-12-18:19:00:tmdb:11881",
+      "venueId": "vogue",
+      "filmKey": "tmdb:11881",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "url": "https://voguemovies.com/calendar-of-events/miracle-on-34th-street-december-18",
+      "source": "vogue"
     },
     {
       "id": "bampfa:2026-12-18:19:00:tmdb:1859",
@@ -1864,6 +1903,15 @@
       "source": "4star"
     },
     {
+      "id": "newparkway:2026-12-18:20:15:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-18",
+      "time": "20:15",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
+    },
+    {
       "id": "roxie:2026-12-18:21:35:tmdb:31767",
       "venueId": "roxie",
       "filmKey": "tmdb:31767",
@@ -1880,6 +1928,15 @@
       "date": "2026-12-18",
       "time": "22:30",
       "url": "https://thenewparkway.com/movie/rocky-horror-picture-show/",
+      "source": "newparkway"
+    },
+    {
+      "id": "newparkway:2026-12-19:12:40:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-19",
+      "time": "12:40",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
       "source": "newparkway"
     },
     {
@@ -1922,6 +1979,15 @@
       "source": "roxie"
     },
     {
+      "id": "vogue:2026-12-19:16:30:tmdb:11881",
+      "venueId": "vogue",
+      "filmKey": "tmdb:11881",
+      "date": "2026-12-19",
+      "time": "16:30",
+      "url": "https://voguemovies.com/calendar-of-events/miracle-on-34th-street-december-19",
+      "source": "vogue"
+    },
+    {
       "id": "balboa:2026-12-19:16:45:tmdb:10719",
       "venueId": "balboa",
       "filmKey": "tmdb:10719",
@@ -1940,6 +2006,15 @@
       "source": "roxie"
     },
     {
+      "id": "vogue:2026-12-19:19:00:tmdb:196867",
+      "venueId": "vogue",
+      "filmKey": "tmdb:196867",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "url": "https://voguemovies.com/calendar-of-events/annie-december-19",
+      "source": "vogue"
+    },
+    {
       "id": "bampfa:2026-12-20:14:00:tmdb:20334",
       "venueId": "bampfa",
       "filmKey": "tmdb:20334",
@@ -1949,6 +2024,24 @@
       "format": "DCP",
       "note": "A Touch of Lubitsch: The Hollywood Years · Also screens on Thursday, February 11 (with an introduction).",
       "source": "bampfa"
+    },
+    {
+      "id": "vogue:2026-12-20:14:30:tmdb:5825",
+      "venueId": "vogue",
+      "filmKey": "tmdb:5825",
+      "date": "2026-12-20",
+      "time": "14:30",
+      "url": "https://voguemovies.com/calendar-of-events/national-lampoons-christmas-vacation-december-20",
+      "source": "vogue"
+    },
+    {
+      "id": "newparkway:2026-12-20:15:20:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-20",
+      "time": "15:20",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
     },
     {
       "id": "balboa:2026-12-20:16:00:tmdb:29005",
@@ -2050,6 +2143,15 @@
       "source": "roxie"
     },
     {
+      "id": "newparkway:2026-12-21:21:15:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-21",
+      "time": "21:15",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
+    },
+    {
       "id": "roxie:2026-12-22:18:00:tmdb:10437",
       "venueId": "roxie",
       "filmKey": "tmdb:10437",
@@ -2077,12 +2179,41 @@
       "source": "balboa"
     },
     {
+      "id": "vogue:2026-12-22:19:30:tmdb:55465",
+      "venueId": "vogue",
+      "filmKey": "tmdb:55465",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/a-very-harold-kumar-3d-christmas-december-22",
+      "format": "3D",
+      "note": "Projected in Digital 3D",
+      "source": "vogue"
+    },
+    {
       "id": "newparkway:2026-12-23:15:00:tmdb:1585",
       "venueId": "newparkway",
       "filmKey": "tmdb:1585",
       "date": "2026-12-23",
       "time": "15:00",
       "url": "https://thenewparkway.com/movie/its-a-wonderful-life/",
+      "source": "newparkway"
+    },
+    {
+      "id": "vogue:2026-12-23:16:30:tmdb:840430",
+      "venueId": "vogue",
+      "filmKey": "tmdb:840430",
+      "date": "2026-12-23",
+      "time": "16:30",
+      "url": "https://voguemovies.com/calendar-of-events/the-holdovers-december-23",
+      "source": "vogue"
+    },
+    {
+      "id": "newparkway:2026-12-23:18:30:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-23",
+      "time": "18:30",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
       "source": "newparkway"
     },
     {
@@ -2178,6 +2309,46 @@
       "time": "19:00",
       "url": "https://drafthouse.com/sf/show/when-harry-met-sally?cinemaId=0801&sessionId=83922",
       "source": "alamo"
+    },
+    {
+      "id": "alamo:2026-12-31:16:00:tmdb:75",
+      "venueId": "alamo",
+      "filmKey": "tmdb:75",
+      "date": "2026-12-31",
+      "time": "16:00",
+      "url": "https://drafthouse.com/sf/show/mars-attacks?cinemaId=0801&sessionId=83923",
+      "source": "alamo"
+    },
+    {
+      "id": "balboa:2026-12-31:17:30:tmdb:639",
+      "venueId": "balboa",
+      "filmKey": "tmdb:639",
+      "date": "2026-12-31",
+      "time": "17:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/when-harry-met-sally-december-31-2026",
+      "format": "35mm",
+      "note": "Presented on 35mm by",
+      "source": "balboa"
+    },
+    {
+      "id": "4star:2026-12-31:21:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-dead-set-805-nye",
+      "note": "Dead Set 805",
+      "source": "4star"
+    },
+    {
+      "id": "balboa:2026-12-31:23:30:tmdb:36685",
+      "venueId": "balboa",
+      "filmKey": "tmdb:36685",
+      "date": "2026-12-31",
+      "time": "23:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/the-rocky-horror-picture-show-nye-2026",
+      "note": "Barry Bostwick",
+      "source": "balboa"
     }
   ],
   "festivals": [
