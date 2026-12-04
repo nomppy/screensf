@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:23:33.298Z",
+  "generatedAt": "2026-12-04T21:18:15.659Z",
   "films": {
     "tmdb:843": {
       "key": "tmdb:843",
@@ -154,6 +154,20 @@
       "popularity": 0.8856,
       "releaseDate": "1977-02-25",
       "overview": "A young Polish filmmaker sets out to find out what happened to Mateusz Birkut, a bricklayer who became a propaganda hero in the 1950s but later fell out of favor and disappeared."
+    },
+    "tmdb:11948": {
+      "key": "tmdb:11948",
+      "title": "Merry Christmas, Mr. Lawrence",
+      "year": 1983,
+      "director": "Nagisa Ōshima",
+      "runtime": 124,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/sKeZzN7sXPLRe5rRlOuoXsh1qPA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/6NaWU3u3OwHMcEyNOLrXhFYr7Th.jpg",
+      "tmdbId": 11948,
+      "popularity": 4.5273,
+      "releaseDate": "1983-05-28",
+      "overview": "Island of Java, 1942, during World War II. British Major Jack Celliers arrives at a Japanese prison camp, run by the strict Captain Yonoi. Colonel John Lawrence, who has a profound knowledge of Japanese culture, and Sergeant Hara, brutal and simpleton, will witness the struggle of wills between two men from very different backgrounds who are tragically destined to clash."
     },
     "tmdb:16301": {
       "key": "tmdb:16301",
@@ -714,6 +728,48 @@
       "releaseDate": "1993-09-24",
       "overview": "The adventures of a group of Texas teens on their last day of school in 1976, centering on student Randall Floyd, who moves easily among stoners, jocks and geeks. Floyd is a star athlete, but he also likes smoking weed, which presents a conundrum when his football coach demands he sign a \"no drugs\" pledge."
     },
+    "tmdb:13187": {
+      "key": "tmdb:13187",
+      "title": "A Charlie Brown Christmas",
+      "year": 1965,
+      "director": "Bill Melendez",
+      "runtime": 25,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/6fDmxNVFGSYlVR01zbYSZ4M0lU0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
+      "tmdbId": 13187,
+      "popularity": 7.6536,
+      "releaseDate": "1965-12-09",
+      "overview": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas."
+    },
+    "tmdb:9587": {
+      "key": "tmdb:9587",
+      "title": "Little Women",
+      "year": 1994,
+      "director": "Gillian Armstrong",
+      "runtime": 115,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lmMVUuu2hHX6qrpcusiuSGU8HaC.jpg",
+      "tmdbId": 9587,
+      "popularity": 5.1664,
+      "releaseDate": "1994-12-21",
+      "overview": "Four sisters come of age in America in the aftermath of the Civil War."
+    },
+    "tmdb:909": {
+      "key": "tmdb:909",
+      "title": "Meet Me in St. Louis",
+      "year": 1944,
+      "director": "Vincente Minnelli",
+      "runtime": 114,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/ekVeUvG81pidsv2LMtWf5yYcNbq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/fQ93o3wVSIe0dXMLTVTBHoqWwew.jpg",
+      "tmdbId": 909,
+      "popularity": 3.5132,
+      "releaseDate": "1944-11-28",
+      "overview": "A year in the life of a turn-of-the-century middle class family, leading up to the opening of the 1904 St. Louis World's Fair."
+    },
     "tmdb:17979": {
       "key": "tmdb:17979",
       "title": "A Christmas Carol",
@@ -727,6 +783,19 @@
       "popularity": 17.398,
       "releaseDate": "2009-11-04",
       "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
+    },
+    "tmdb:1021107": {
+      "key": "tmdb:1021107",
+      "title": "Rex",
+      "year": 2008,
+      "director": "Christopher L. Miller",
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/8ZUtLNKyFRrYSf0vQqNX1rBrxsq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iVP6tJkPqTQ8aJiI8GRKYtPnONL.jpg",
+      "tmdbId": 1021107,
+      "popularity": 0.558,
+      "releaseDate": "2008-06-06",
+      "overview": "Chase attempts to save his farm from being stolen by the corrupt sheriff that framed and murdered his father 20 years earlier. In the process, Chase begins mixing meth in the farm's basement and becomes involved in a love triangle between his best friend and his girlfriend"
     },
     "tmdb:44896": {
       "key": "tmdb:44896",
@@ -770,20 +839,6 @@
       "releaseDate": "1996-12-13",
       "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
     },
-    "tmdb:331482": {
-      "key": "tmdb:331482",
-      "title": "Little Women",
-      "year": 2019,
-      "director": "Greta Gerwig",
-      "runtime": 135,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/lqxxwTRk0l7CubY6JkJdhnwJEkn.jpg",
-      "tmdbId": 331482,
-      "popularity": 14.6569,
-      "releaseDate": "2019-12-25",
-      "overview": "Four sisters come of age in America in the aftermath of the Civil War."
-    },
     "tmdb:1359": {
       "key": "tmdb:1359",
       "title": "American Psycho",
@@ -811,20 +866,6 @@
       "popularity": 8.5628,
       "releaseDate": "1960-06-21",
       "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
-    },
-    "tmdb:13398": {
-      "key": "tmdb:13398",
-      "title": "Tokyo Godfathers",
-      "year": 2003,
-      "director": "Satoshi Kon",
-      "runtime": 92,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
-      "tmdbId": 13398,
-      "popularity": 5.5472,
-      "releaseDate": "2003-12-05",
-      "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents."
     },
     "tmdb:10740": {
       "key": "tmdb:10740",
@@ -1050,6 +1091,20 @@
       "releaseDate": "1985-12-13",
       "overview": "Clue finds six colorful dinner guests gathered at the mansion of their host, Mr. Boddy -- who turns up dead after his secret is exposed: He was blackmailing all of them. With the killer among them, the guests and Boddy's chatty butler must suss out the culprit before the body count rises."
     },
+    "tmdb:810": {
+      "key": "tmdb:810",
+      "title": "Shrek the Third",
+      "year": 2007,
+      "director": "Chris Miller",
+      "runtime": 93,
+      "genre": "Fantasy",
+      "poster": "https://image.tmdb.org/t/p/w500/n4SexGGQzI26E269tfpa80MZaGV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/wvXxKpFGXvQJRB0nvvfURhRD3C0.jpg",
+      "tmdbId": 810,
+      "popularity": 12.0528,
+      "releaseDate": "2007-05-17",
+      "overview": "After the King of Far Far Away dies, Shrek and Fiona are to succede. However, Shrek wants to return to his cozy swamp and live in peace and quiet, so when he finds out there is another heir to the throne, he and Donkey set off to bring him back to rule the kingdom."
+    },
     "tmdb:5683": {
       "key": "tmdb:5683",
       "title": "Pee-wee's Big Adventure",
@@ -1150,25 +1205,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "alamo:2026-12-03:16:00:tmdb:13398",
-      "venueId": "alamo",
-      "filmKey": "tmdb:13398",
-      "date": "2026-12-03",
-      "time": "16:00",
-      "url": "https://drafthouse.com/sf/show/tokyo-godfathers-subtitled?cinemaId=0801&sessionId=83897",
-      "note": "Subtitled",
-      "source": "alamo"
-    },
-    {
-      "id": "newparkway:2026-12-03:21:30:tmdb:31767",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-03",
-      "time": "21:30",
-      "url": "https://thenewparkway.com/movie/the-devils/",
-      "source": "newparkway"
-    },
     {
       "id": "bampfa:2026-12-04:19:00:tmdb:1598",
       "venueId": "bampfa",
@@ -1674,9 +1710,18 @@
       "source": "roxie"
     },
     {
-      "id": "alamo:2026-12-13:15:30:tmdb:331482",
+      "id": "roxie:2026-12-13:15:20:tmdb:11948",
+      "venueId": "roxie",
+      "filmKey": "tmdb:11948",
+      "date": "2026-12-13",
+      "time": "15:20",
+      "url": "https://roxie.com/film/new-people-merry-christmas-mr-lawrence/",
+      "source": "roxie"
+    },
+    {
+      "id": "alamo:2026-12-13:15:30:tmdb:9587",
       "venueId": "alamo",
-      "filmKey": "tmdb:331482",
+      "filmKey": "tmdb:9587",
       "date": "2026-12-13",
       "time": "15:30",
       "url": "https://drafthouse.com/sf/show/sad-girl-cinema-club-little-women-2019?cinemaId=0801&sessionId=83874",
@@ -1805,6 +1850,15 @@
       "source": "alamo"
     },
     {
+      "id": "roxie:2026-12-17:18:00:tmdb:11948",
+      "venueId": "roxie",
+      "filmKey": "tmdb:11948",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "url": "https://roxie.com/film/new-people-merry-christmas-mr-lawrence/",
+      "source": "roxie"
+    },
+    {
       "id": "bampfa:2026-12-17:19:00:tmdb:62",
       "venueId": "bampfa",
       "filmKey": "tmdb:62",
@@ -1814,6 +1868,15 @@
       "format": "4K",
       "note": "RoboCoup: Cinema Envisions the Future · 4K Digital Restoration",
       "source": "bampfa"
+    },
+    {
+      "id": "newparkway:2026-12-17:19:00:tmdb:810",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:810",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "url": "https://thenewparkway.com/movie/shrek-the-third/",
+      "source": "newparkway"
     },
     {
       "id": "4star:2026-12-17:20:00:tmdb:98096",
@@ -1931,6 +1994,15 @@
       "source": "newparkway"
     },
     {
+      "id": "4star:2026-12-19:12:15:tmdb:10437",
+      "venueId": "4star",
+      "filmKey": "tmdb:10437",
+      "date": "2026-12-19",
+      "time": "12:15",
+      "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-sat",
+      "source": "4star"
+    },
+    {
       "id": "newparkway:2026-12-19:12:40:tmdb:1019939",
       "venueId": "newparkway",
       "filmKey": "tmdb:1019939",
@@ -1938,6 +2010,16 @@
       "time": "12:40",
       "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
       "source": "newparkway"
+    },
+    {
+      "id": "4star:2026-12-19:14:30:tmdb:13187",
+      "venueId": "4star",
+      "filmKey": "tmdb:13187",
+      "date": "2026-12-19",
+      "time": "14:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/charlie-christmas-sat",
+      "note": "That’s what Christmas is all about, Charlie Brown!",
+      "source": "4star"
     },
     {
       "id": "bampfa:2026-12-19:15:00:tmdb:72785",
@@ -1979,6 +2061,15 @@
       "source": "roxie"
     },
     {
+      "id": "4star:2026-12-19:15:45:tmdb:9587",
+      "venueId": "4star",
+      "filmKey": "tmdb:9587",
+      "date": "2026-12-19",
+      "time": "15:45",
+      "url": "https://www.4-star-movies.com/calendar-of-events/little-women-1994-sat",
+      "source": "4star"
+    },
+    {
       "id": "vogue:2026-12-19:16:30:tmdb:11881",
       "venueId": "vogue",
       "filmKey": "tmdb:11881",
@@ -2015,6 +2106,24 @@
       "source": "vogue"
     },
     {
+      "id": "4star:2026-12-19:19:45:tmdb:909",
+      "venueId": "4star",
+      "filmKey": "tmdb:909",
+      "date": "2026-12-19",
+      "time": "19:45",
+      "url": "https://www.4-star-movies.com/calendar-of-events/meet-me-st-louis-2026-sat",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2026-12-20:12:15:tmdb:909",
+      "venueId": "4star",
+      "filmKey": "tmdb:909",
+      "date": "2026-12-20",
+      "time": "12:15",
+      "url": "https://www.4-star-movies.com/calendar-of-events/meet-me-st-louis-2026-sun",
+      "source": "4star"
+    },
+    {
       "id": "bampfa:2026-12-20:14:00:tmdb:20334",
       "venueId": "bampfa",
       "filmKey": "tmdb:20334",
@@ -2035,6 +2144,16 @@
       "source": "vogue"
     },
     {
+      "id": "4star:2026-12-20:14:45:tmdb:13187",
+      "venueId": "4star",
+      "filmKey": "tmdb:13187",
+      "date": "2026-12-20",
+      "time": "14:45",
+      "url": "https://www.4-star-movies.com/calendar-of-events/charlie-christmas-sun",
+      "note": "That’s what Christmas is all about, Charlie Brown!",
+      "source": "4star"
+    },
+    {
       "id": "newparkway:2026-12-20:15:20:tmdb:1019939",
       "venueId": "newparkway",
       "filmKey": "tmdb:1019939",
@@ -2042,6 +2161,15 @@
       "time": "15:20",
       "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
       "source": "newparkway"
+    },
+    {
+      "id": "4star:2026-12-20:16:00:tmdb:10437",
+      "venueId": "4star",
+      "filmKey": "tmdb:10437",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-sun",
+      "source": "4star"
     },
     {
       "id": "balboa:2026-12-20:16:00:tmdb:29005",
@@ -2095,6 +2223,15 @@
       "source": "4star"
     },
     {
+      "id": "4star:2026-12-21:17:15:tmdb:10437",
+      "venueId": "4star",
+      "filmKey": "tmdb:10437",
+      "date": "2026-12-21",
+      "time": "17:15",
+      "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-mon",
+      "source": "4star"
+    },
+    {
       "id": "roxie:2026-12-21:18:00:tmdb:258480",
       "venueId": "roxie",
       "filmKey": "tmdb:258480",
@@ -2132,6 +2269,15 @@
       "time": "19:30",
       "url": "https://www.balboamovies.com/calendar-of-events/krampus-december-21",
       "source": "balboa"
+    },
+    {
+      "id": "4star:2026-12-21:19:30:tmdb:9587",
+      "venueId": "4star",
+      "filmKey": "tmdb:9587",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/little-women-1994-mon",
+      "source": "4star"
     },
     {
       "id": "roxie:2026-12-21:20:50:tmdb:65",
@@ -2190,6 +2336,15 @@
       "source": "vogue"
     },
     {
+      "id": "4star:2026-12-22:20:00:tmdb:10437",
+      "venueId": "4star",
+      "filmKey": "tmdb:10437",
+      "date": "2026-12-22",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-tue",
+      "source": "4star"
+    },
+    {
       "id": "newparkway:2026-12-23:15:00:tmdb:1585",
       "venueId": "newparkway",
       "filmKey": "tmdb:1585",
@@ -2234,6 +2389,26 @@
       "url": "https://www.balboamovies.com/calendar-of-events/2046-december-23",
       "note": "In the Mood for Love",
       "source": "balboa"
+    },
+    {
+      "id": "4star:2026-12-23:20:00:tmdb:1021107",
+      "venueId": "4star",
+      "filmKey": "tmdb:1021107",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/rex",
+      "note": "Jurassic Park",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2026-12-24:16:15:tmdb:13187",
+      "venueId": "4star",
+      "filmKey": "tmdb:13187",
+      "date": "2026-12-24",
+      "time": "16:15",
+      "url": "https://www.4-star-movies.com/calendar-of-events/charlie-christmas-thu",
+      "note": "That’s what Christmas is all about, Charlie Brown!",
+      "source": "4star"
     },
     {
       "id": "balboa:2026-12-24:19:00:tmdb:1585",
@@ -2661,6 +2836,26 @@
           "time": "18:30",
           "title": "Castration Movie ⅗ Year of the Hyaena (Co-presented by FRAMELINE)",
           "url": "https://www.4-star-movies.com/calendar-of-events/castration-3-5"
+        }
+      ]
+    },
+    {
+      "key": "fest:rafael:contenders season in conversation with frameline executive director allegra madsen",
+      "name": "Contenders Season — In Conversation with Frameline Executive Director, Allegra Madsen",
+      "venueId": "rafael",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "url": "https://cinema.cafilm.org/film/contenders-season-shorts-3",
+      "showtimes": 1,
+      "sample": [
+        "CONTENDERS SEASON SHORTS 3"
+      ],
+      "programme": [
+        {
+          "date": "2026-12-07",
+          "time": "19:00",
+          "title": "CONTENDERS SEASON SHORTS 3",
+          "url": "https://cinema.cafilm.org/film/contenders-season-shorts-3"
         }
       ]
     },
