@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:18:15.659Z",
+  "generatedAt": "2026-12-05T21:01:21.896Z",
   "films": {
-    "tmdb:843": {
-      "key": "tmdb:843",
-      "title": "In the Mood for Love",
-      "year": 2000,
-      "director": "Wong Kar-Wai",
-      "runtime": 99,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
-      "tmdbId": 843,
-      "popularity": 14.741,
-      "releaseDate": "2000-09-29",
-      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
-    },
     "tmdb:1597242": {
       "key": "tmdb:1597242",
       "title": "Cameron Winter at Carnegie Hall",
@@ -98,6 +84,20 @@
       "popularity": 5.9956,
       "releaseDate": "1988-03-25",
       "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events."
+    },
+    "tmdb:843": {
+      "key": "tmdb:843",
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "director": "Wong Kar-Wai",
+      "runtime": 99,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "tmdbId": 843,
+      "popularity": 14.741,
+      "releaseDate": "2000-09-29",
+      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
     },
     "tmdb:31767": {
       "key": "tmdb:31767",
@@ -350,6 +350,20 @@
       "popularity": 2.3785,
       "releaseDate": "2024-01-26",
       "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
+    },
+    "tmdb:82639": {
+      "key": "tmdb:82639",
+      "title": "Diana Vreeland: The Eye Has to Travel",
+      "year": 2011,
+      "director": "Lisa Immordino Vreeland",
+      "runtime": 86,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/6Dy44pmM7WER0TNMfR4jcPHNCKd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9AC51QUyFL4XOEMeQjOYWGpy488.jpg",
+      "tmdbId": 82639,
+      "popularity": 1.3943,
+      "releaseDate": "2012-09-21",
+      "overview": "This intimate and loving portrait of the legendary arbiter of fashion, art and culture illustrates the many stages of Vreeland's remarkable life. Born in Paris in 1903, she was to become New York's \"Empress of Fashion\" and a celebrated Vogue editor."
     },
     "tmdb:18462": {
       "key": "tmdb:18462",
@@ -659,19 +673,6 @@
       "releaseDate": "2019-09-12",
       "overview": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose."
     },
-    "tmdb:98096": {
-      "key": "tmdb:98096",
-      "title": "Live Music",
-      "year": 2009,
-      "director": "Yair Landau",
-      "runtime": 6,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
-      "tmdbId": 98096,
-      "popularity": 1.0169,
-      "releaseDate": "2009-11-20",
-      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
-    },
     "tmdb:9598": {
       "key": "tmdb:9598",
       "title": "Babe",
@@ -685,6 +686,19 @@
       "popularity": 4.8782,
       "releaseDate": "1995-07-18",
       "overview": "Babe is a little pig who doesn't quite know his place in the world. With a bunch of odd friends, like Ferdinand the duck who thinks he is a rooster and Fly the dog he calls mum, Babe realises that he has the makings to become the greatest sheep pig of all time, and Farmer Hoggett knows it. With the help of the sheep dogs, Babe learns that a pig can be anything that he wants to be."
+    },
+    "tmdb:98096": {
+      "key": "tmdb:98096",
+      "title": "Live Music",
+      "year": 2009,
+      "director": "Yair Landau",
+      "runtime": 6,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
+      "tmdbId": 98096,
+      "popularity": 1.0169,
+      "releaseDate": "2009-11-20",
+      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
     },
     "tmdb:93465": {
       "key": "tmdb:93465",
@@ -797,6 +811,61 @@
       "releaseDate": "2008-06-06",
       "overview": "Chase attempts to save his farm from being stolen by the corrupt sheriff that framed and murdered his father 20 years earlier. In the process, Chase begins mixing meth in the farm's basement and becomes involved in a love triangle between his best friend and his girlfriend"
     },
+    "tmdb:1091": {
+      "key": "tmdb:1091",
+      "title": "The Thing",
+      "year": 1982,
+      "director": "John Carpenter",
+      "runtime": 109,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
+      "tmdbId": 1091,
+      "popularity": 18.9272,
+      "releaseDate": "1982-06-25",
+      "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+    },
+    "tmdb:907": {
+      "key": "tmdb:907",
+      "title": "Doctor Zhivago",
+      "year": 1965,
+      "director": "David Lean",
+      "runtime": 200,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/r0Iv2BiCFYDnzc6uU1q3AJ56igT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/wUaDgHfW7fViru7IubWa6Nronq9.jpg",
+      "tmdbId": 907,
+      "popularity": 5.0051,
+      "releaseDate": "1965-12-22",
+      "overview": "The life of a Russian physician and poet who, although married to another, falls in love with a political activist's wife and experiences hardship during World War I and then the October Revolution."
+    },
+    "tmdb:275": {
+      "key": "tmdb:275",
+      "title": "Fargo",
+      "year": 1996,
+      "director": "Joel Coen",
+      "runtime": 98,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/747dgDfL5d8esobk7h4odaOFhUq.jpg",
+      "tmdbId": 275,
+      "popularity": 12.0474,
+      "releaseDate": "1996-03-08",
+      "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control."
+    },
+    "tmdb:756267": {
+      "key": "tmdb:756267",
+      "title": "Snowed In",
+      "year": 2018,
+      "runtime": 79,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/oQkmMVbgeZZSYBDWMDpkzgPxYOi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/6e3ZHtFebRT5srbO7ULkXoGGXEM.jpg",
+      "tmdbId": 756267,
+      "popularity": 0.2762,
+      "releaseDate": "2018-12-03",
+      "overview": "Seven snowboarders trek deep into the Cascade Mountains and become desperately lost as they are hunted by a school shooter."
+    },
     "tmdb:44896": {
       "key": "tmdb:44896",
       "title": "Rango",
@@ -880,20 +949,6 @@
       "popularity": 7.3919,
       "releaseDate": "2004-10-29",
       "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
-    },
-    "tmdb:1598": {
-      "key": "tmdb:1598",
-      "title": "Cape Fear",
-      "year": 1991,
-      "director": "Martin Scorsese",
-      "runtime": 128,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/meJZAAuVcjic2ipvbOPz5UlE4P9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ntgpger7OwFNlEldxuvvFHDKzjW.jpg",
-      "tmdbId": 1598,
-      "popularity": 7.2807,
-      "releaseDate": "1991-11-13",
-      "overview": "Sam Bowden is a small-town corporate attorney. Max Cady is a tattooed, cigar-smoking, Bible-quoting, psychotic rapist. What do they have in common? 14 years ago, Sam was a public defender assigned to Max Cady's rape trial, and he made a serious error: he hid a document from his illiterate client that could have gotten him acquitted. Now, the cagey Cady has been released, and he intends to teach Sam Bowden and his family a thing or two about loss."
     },
     "tmdb:11051": {
       "key": "tmdb:11051",
@@ -1119,20 +1174,6 @@
       "releaseDate": "1985-07-26",
       "overview": "The eccentric and childish Pee-wee Herman embarks on a big adventure when his beloved bicycle is stolen. Armed with information from a fortune-teller and a relentless obsession with his prized possession, Pee-wee encounters a host of odd characters and bizarre situations as he treks across the country to recover his bike."
     },
-    "tmdb:1091": {
-      "key": "tmdb:1091",
-      "title": "The Thing",
-      "year": 1982,
-      "director": "John Carpenter",
-      "runtime": 109,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
-      "tmdbId": 1091,
-      "popularity": 18.9272,
-      "releaseDate": "1982-06-25",
-      "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
-    },
     "tmdb:14811": {
       "key": "tmdb:14811",
       "title": "Fiddler on the Roof",
@@ -1146,20 +1187,6 @@
       "popularity": 3.6124,
       "releaseDate": "1971-11-03",
       "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
-    },
-    "tmdb:1554": {
-      "key": "tmdb:1554",
-      "title": "Down by Law",
-      "year": 1986,
-      "director": "Jim Jarmusch",
-      "runtime": 106,
-      "genre": "Crime",
-      "poster": "https://image.tmdb.org/t/p/w500/4IyxoUQ7BB5kcSd7gASe2dTyWu7.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8kVPLOzuZ1G9EBYxcOrzaHbxCeC.jpg",
-      "tmdbId": 1554,
-      "popularity": 2.1549,
-      "releaseDate": "1986-09-20",
-      "overview": "A disc jockey, a pimp and an Italian tourist escape from jail in New Orleans."
     },
     "tmdb:49852": {
       "key": "tmdb:49852",
@@ -1206,36 +1233,6 @@
   },
   "screenings": [
     {
-      "id": "bampfa:2026-12-04:19:00:tmdb:1598",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:1598",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "url": "https://bampfa.org/event/cape-fear",
-      "format": "35mm",
-      "note": "Martin Scorsese Pictures",
-      "source": "bampfa"
-    },
-    {
-      "id": "4star:2026-12-04:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-crooked-jades-2026",
-      "note": "The Crooked Jades",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-04:20:45:tmdb:843",
-      "venueId": "roxie",
-      "filmKey": "tmdb:843",
-      "date": "2026-12-04",
-      "time": "20:45",
-      "url": "https://roxie.com/film/new-people-in-the-mood-for-love/",
-      "source": "roxie"
-    },
-    {
       "id": "4star:2026-12-05:10:00:tmdb:9598",
       "venueId": "4star",
       "filmKey": "tmdb:9598",
@@ -1244,26 +1241,6 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/babe-sat-2026",
       "note": "plus SF Public Library Story-time; Popcorn Palace - FREE!",
       "source": "4star"
-    },
-    {
-      "id": "rafael:2026-12-05:11:00:tmdb:1554",
-      "venueId": "rafael",
-      "filmKey": "tmdb:1554",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "url": "https://cinema.cafilm.org/film/down-by-law",
-      "note": "Mvff Retrospective",
-      "source": "rafael"
-    },
-    {
-      "id": "alamo:2026-12-05:12:00:tmdb:5255",
-      "venueId": "alamo",
-      "filmKey": "tmdb:5255",
-      "date": "2026-12-05",
-      "time": "12:00",
-      "url": "https://drafthouse.com/sf/show/movie-party-the-polar-express?cinemaId=0801&sessionId=83894",
-      "note": "Movie Parties · All aboard for an interactive holiday adventure the whole family will love",
-      "source": "alamo"
     },
     {
       "id": "alamo:2026-12-05:15:15:tmdb:10719",
@@ -1769,6 +1746,15 @@
       "source": "4star"
     },
     {
+      "id": "roxie:2026-12-13:20:10:tmdb:1596296",
+      "venueId": "roxie",
+      "filmKey": "tmdb:1596296",
+      "date": "2026-12-13",
+      "time": "20:10",
+      "url": "https://roxie.com/film/the-history-of-concrete/",
+      "source": "roxie"
+    },
+    {
       "id": "alamo:2026-12-14:19:00:tmdb:345",
       "venueId": "alamo",
       "filmKey": "tmdb:345",
@@ -1819,6 +1805,16 @@
       "format": "4K",
       "note": "Everlasting Moments: The Cinema of Jan Troell · 4K Digital Restoration",
       "source": "bampfa"
+    },
+    {
+      "id": "balboa:2026-12-16:19:30:tmdb:82639",
+      "venueId": "balboa",
+      "filmKey": "tmdb:82639",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/diana-vreeland-december-16",
+      "note": "Presented by Gallery 3630",
+      "source": "balboa"
     },
     {
       "id": "4star:2026-12-16:20:00:tmdb:98096",
@@ -2010,6 +2006,15 @@
       "time": "12:40",
       "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
       "source": "newparkway"
+    },
+    {
+      "id": "roxie:2026-12-19:13:10:tmdb:627110",
+      "venueId": "roxie",
+      "filmKey": "tmdb:627110",
+      "date": "2026-12-19",
+      "time": "13:10",
+      "url": "https://roxie.com/film/new-people-rex-a-dinosaurs-story/",
+      "source": "roxie"
     },
     {
       "id": "4star:2026-12-19:14:30:tmdb:13187",
@@ -2397,7 +2402,7 @@
       "date": "2026-12-23",
       "time": "20:00",
       "url": "https://www.4-star-movies.com/calendar-of-events/rex",
-      "note": "Jurassic Park",
+      "note": "TRASH & TREASURES presents:",
       "source": "4star"
     },
     {
@@ -2439,6 +2444,26 @@
       "source": "rafael"
     },
     {
+      "id": "4star:2026-12-26:12:30:tmdb:1091",
+      "venueId": "4star",
+      "filmKey": "tmdb:1091",
+      "date": "2026-12-26",
+      "time": "12:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/the-thing-sat",
+      "note": "Shown as part of our SNOWED IN series, highlighting just a few of our favorite frigid flicks!",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2026-12-26:15:15:tmdb:907",
+      "venueId": "4star",
+      "filmKey": "tmdb:907",
+      "date": "2026-12-26",
+      "time": "15:15",
+      "url": "https://www.4-star-movies.com/calendar-of-events/doctor-zhivago-sat",
+      "note": "A Love Caught in the Fire of Revolution",
+      "source": "4star"
+    },
+    {
       "id": "balboa:2026-12-26:23:00:tmdb:36685",
       "venueId": "balboa",
       "filmKey": "tmdb:36685",
@@ -2449,6 +2474,16 @@
       "source": "balboa"
     },
     {
+      "id": "4star:2026-12-27:12:15:tmdb:1091",
+      "venueId": "4star",
+      "filmKey": "tmdb:1091",
+      "date": "2026-12-27",
+      "time": "12:15",
+      "url": "https://www.4-star-movies.com/calendar-of-events/the-thing-sun",
+      "note": "Shown as part of our SNOWED IN series, highlighting just a few of our favorite frigid flicks!",
+      "source": "4star"
+    },
+    {
       "id": "roxie:2026-12-27:13:00:tmdb:19404",
       "venueId": "roxie",
       "filmKey": "tmdb:19404",
@@ -2456,6 +2491,26 @@
       "time": "13:00",
       "url": "https://roxie.com/film/cinema-masala-dilwale-dulhania-le-jayenge/",
       "source": "roxie"
+    },
+    {
+      "id": "4star:2026-12-27:14:45:tmdb:275",
+      "venueId": "4star",
+      "filmKey": "tmdb:275",
+      "date": "2026-12-27",
+      "time": "14:45",
+      "url": "https://www.4-star-movies.com/calendar-of-events/fargo-sun",
+      "note": "A homespun murder story.",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2026-12-28:16:30:tmdb:275",
+      "venueId": "4star",
+      "filmKey": "tmdb:275",
+      "date": "2026-12-28",
+      "time": "16:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/fargo-mon",
+      "note": "A homespun murder story.",
+      "source": "4star"
     },
     {
       "id": "vogue:2026-12-28:19:00:tmdb:620350",
@@ -2468,6 +2523,16 @@
       "source": "vogue"
     },
     {
+      "id": "4star:2026-12-28:19:00:tmdb:907",
+      "venueId": "4star",
+      "filmKey": "tmdb:907",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/doctor-zhivago-mon",
+      "note": "A Love Caught in the Fire of Revolution",
+      "source": "4star"
+    },
+    {
       "id": "alamo:2026-12-28:19:00:tmdb:284",
       "venueId": "alamo",
       "filmKey": "tmdb:284",
@@ -2477,6 +2542,16 @@
       "source": "alamo"
     },
     {
+      "id": "4star:2026-12-30:17:00:tmdb:275",
+      "venueId": "4star",
+      "filmKey": "tmdb:275",
+      "date": "2026-12-30",
+      "time": "17:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/fargo-wed",
+      "note": "A homespun murder story.",
+      "source": "4star"
+    },
+    {
       "id": "alamo:2026-12-30:19:00:tmdb:639",
       "venueId": "alamo",
       "filmKey": "tmdb:639",
@@ -2484,6 +2559,16 @@
       "time": "19:00",
       "url": "https://drafthouse.com/sf/show/when-harry-met-sally?cinemaId=0801&sessionId=83922",
       "source": "alamo"
+    },
+    {
+      "id": "4star:2026-12-30:19:30:tmdb:756267",
+      "venueId": "4star",
+      "filmKey": "tmdb:756267",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/dead-mountaineers-hotel",
+      "note": "TRASH & TREASURES presents:",
+      "source": "4star"
     },
     {
       "id": "alamo:2026-12-31:16:00:tmdb:75",
@@ -2531,38 +2616,17 @@
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-04",
+      "startDate": "2026-12-05",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-deep-dish",
-      "showtimes": 30,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-2",
+      "showtimes": 27,
       "sample": [
-        "Deep Dish + 2 Short Films",
-        "The Crawling + 3 Short Films",
-        "Shorts Film Collection One",
-        "Shorts Film Collection Two ~."
+        "Shorts Film Collection Two ~.",
+        "Short Film Collection Three",
+        "The Texas Chainsaw Massacre 2",
+        "Short Film Collection Four (Strictly Local)"
       ],
       "programme": [
-        {
-          "date": "2026-12-04",
-          "time": "18:00",
-          "title": "Deep Dish + 2 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-deep-dish",
-          "note": "+ 2 Short Films"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "20:45",
-          "title": "The Crawling + 3 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-crawling",
-          "note": "+ 3 Short Films"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "10:15",
-          "title": "Shorts Film Collection One",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-1",
-          "note": "Artichoke (14 Minutes)"
-        },
         {
           "date": "2026-12-05",
           "time": "12:30",
@@ -2720,9 +2784,9 @@
         {
           "date": "2026-12-15",
           "time": "21:00",
-          "title": "The Day the Earth Stood Still — 75th Anniversary Film Presentation",
+          "title": "The Day the Earth Stood Still — 75th Anniversary",
           "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-day-the-earth-stood-still",
-          "note": "The Day the Earth Stood Still (1951)"
+          "note": "Celebrating 75 years of one of the greatest science fiction films ever made!"
         },
         {
           "date": "2026-12-16",
