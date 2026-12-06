@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:01:21.896Z",
+  "generatedAt": "2026-12-06T21:00:55.940Z",
   "films": {
     "tmdb:1597242": {
       "key": "tmdb:1597242",
@@ -14,20 +14,6 @@
       "popularity": 2.5046,
       "releaseDate": "2026-11-20",
       "overview": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall."
-    },
-    "tmdb:11830": {
-      "key": "tmdb:11830",
-      "title": "Tampopo",
-      "year": 1985,
-      "director": "Jūzō Itami",
-      "runtime": 115,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
-      "tmdbId": 11830,
-      "popularity": 3.4461,
-      "releaseDate": "1985-11-23",
-      "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
     },
     "tmdb:274710": {
       "key": "tmdb:274710",
@@ -56,6 +42,20 @@
       "popularity": 2.7675,
       "releaseDate": "2026-09-18",
       "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
+    },
+    "tmdb:11830": {
+      "key": "tmdb:11830",
+      "title": "Tampopo",
+      "year": 1985,
+      "director": "Jūzō Itami",
+      "runtime": 115,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
+      "tmdbId": 11830,
+      "popularity": 3.4461,
+      "releaseDate": "1985-11-23",
+      "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
     },
     "tmdb:64": {
       "key": "tmdb:64",
@@ -294,20 +294,6 @@
       "popularity": 8.0937,
       "releaseDate": "1995-10-20",
       "overview": "Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga."
-    },
-    "tmdb:582913": {
-      "key": "tmdb:582913",
-      "title": "The Room",
-      "year": 2019,
-      "director": "Christian Volckman",
-      "runtime": 99,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/bWyQwZziHh1DK9F59eqahZD8Upc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/snbRXbkzEpc35mFDlwUg41cN8aw.jpg",
-      "tmdbId": 582913,
-      "popularity": 6.0879,
-      "releaseDate": "2019-09-12",
-      "overview": "Kate and Matt discover that a part of their house can grant wishes. In the wake of two miscarriages, what they want most is a child."
     },
     "tmdb:640": {
       "key": "tmdb:640",
@@ -1188,20 +1174,6 @@
       "releaseDate": "1971-11-03",
       "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
     },
-    "tmdb:49852": {
-      "key": "tmdb:49852",
-      "title": "The Nutcracker",
-      "year": 2010,
-      "director": "Andrei Konchalovsky",
-      "runtime": 108,
-      "genre": "Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/8qpovUSOZiqFOpsHoByfKojI8iC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/y6ttkVRr6S3FCLxlohx9tyNdeIJ.jpg",
-      "tmdbId": 49852,
-      "popularity": 2.8044,
-      "releaseDate": "2010-11-24",
-      "overview": "On Christmas Eve in 1920s Vienna, a young girl named Mary and her brother are visited by their eccentric uncle Albert, who gifts a magical wooden nutcracker that comes to life and takes her to a fantasy world to fight the evil Rat King."
-    },
     "tmdb:24276": {
       "key": "tmdb:24276",
       "title": "Matewan",
@@ -1233,72 +1205,6 @@
   },
   "screenings": [
     {
-      "id": "4star:2026-12-05:10:00:tmdb:9598",
-      "venueId": "4star",
-      "filmKey": "tmdb:9598",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/babe-sat-2026",
-      "note": "plus SF Public Library Story-time; Popcorn Palace - FREE!",
-      "source": "4star"
-    },
-    {
-      "id": "alamo:2026-12-05:15:15:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-05",
-      "time": "15:15",
-      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=84680",
-      "source": "alamo"
-    },
-    {
-      "id": "roxie:2026-12-05:16:00:tmdb:1597242",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1597242",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "url": "https://roxie.com/film/cameron-winter-at-carnegie-hall-35mm/",
-      "format": "35mm",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-05:18:45:tmdb:11830",
-      "venueId": "roxie",
-      "filmKey": "tmdb:11830",
-      "date": "2026-12-05",
-      "time": "18:45",
-      "url": "https://roxie.com/film/new-people-tampopo/",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-05:21:15:tmdb:1597242",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1597242",
-      "date": "2026-12-05",
-      "time": "21:15",
-      "url": "https://roxie.com/film/cameron-winter-at-carnegie-hall-35mm/",
-      "format": "35mm",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-05:21:50:tmdb:31767",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-05",
-      "time": "21:50",
-      "url": "https://thenewparkway.com/movie/the-devils/",
-      "source": "newparkway"
-    },
-    {
-      "id": "balboa:2026-12-05:23:00:tmdb:582913",
-      "venueId": "balboa",
-      "filmKey": "tmdb:582913",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-room-december-5",
-      "source": "balboa"
-    },
-    {
       "id": "4star:2026-12-06:10:00:tmdb:9598",
       "venueId": "4star",
       "filmKey": "tmdb:9598",
@@ -1317,16 +1223,6 @@
       "url": "https://roxie.com/film/cameron-winter-at-carnegie-hall-35mm/",
       "format": "35mm",
       "source": "roxie"
-    },
-    {
-      "id": "rafael:2026-12-06:13:00:tmdb:49852",
-      "venueId": "rafael",
-      "filmKey": "tmdb:49852",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "url": "https://cinema.cafilm.org/film/nutcracker",
-      "note": "Stage To Screen",
-      "source": "rafael"
     },
     {
       "id": "bampfa:2026-12-06:14:30:tmdb:11051",
@@ -2616,45 +2512,17 @@
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-05",
+      "startDate": "2026-12-06",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-2",
-      "showtimes": 27,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-5",
+      "showtimes": 23,
       "sample": [
-        "Shorts Film Collection Two ~.",
-        "Short Film Collection Three",
-        "The Texas Chainsaw Massacre 2",
-        "Short Film Collection Four (Strictly Local)"
+        "Short Film Collection 5 (Dark Rainbow)",
+        "Life at Sandy's + 4 Short Films",
+        "Starslyderz",
+        "The Shining Forwards and Backwards + 2 Short Films"
       ],
       "programme": [
-        {
-          "date": "2026-12-05",
-          "time": "12:30",
-          "title": "Shorts Film Collection Two ~.",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-2",
-          "note": "The Candle (9 Minutes)"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "15:00",
-          "title": "Short Film Collection Three",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-fest-shorts-collection-3",
-          "note": "Ferry (9 Minutes)"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "21:45",
-          "title": "The Texas Chainsaw Massacre 2",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-texas-chainsaw-massacre-2",
-          "note": "THE SAW IS BACK!"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "10:00",
-          "title": "Short Film Collection Four (Strictly Local)",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-4",
-          "note": "THE CHILDREN (20 Minutes)"
-        },
         {
           "date": "2026-12-06",
           "time": "12:30",
@@ -2822,29 +2690,17 @@
       "key": "fest:balboa:another hole in the head 2026",
       "name": "Another Hole in the Head 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-05",
+      "startDate": "2026-12-06",
       "endDate": "2026-12-13",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-mary-kwon-mary-kwon",
-      "showtimes": 8,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-remy-bo-rise-of-belladonna",
+      "showtimes": 6,
       "sample": [
-        "AHITH FEST 2026: Mary Kwon Mary Kwon",
-        "AHITH FEST 2026: Devil's Disciple: The Night Stalker",
         "AHITH FEST 2026: Remy & Bo: Rise of Belladonna",
-        "AHITH FEST 2026: Twice Midnight"
+        "AHITH FEST 2026: Twice Midnight",
+        "AHITH FEST 2026: The Ritual of Hausao",
+        "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)"
       ],
       "programme": [
-        {
-          "date": "2026-12-05",
-          "time": "17:15",
-          "title": "AHITH FEST 2026: Mary Kwon Mary Kwon",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-mary-kwon-mary-kwon"
-        },
-        {
-          "date": "2026-12-05",
-          "time": "19:25",
-          "title": "AHITH FEST 2026: Devil's Disciple: The Night Stalker",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-Devil's Disciple: The Night Stalker"
-        },
         {
           "date": "2026-12-06",
           "time": "15:00",
@@ -2884,28 +2740,8 @@
       ]
     },
     {
-      "key": "fest:4star:co presented by frameline",
-      "name": "Co-presented by FRAMELINE",
-      "venueId": "4star",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "url": "https://www.4-star-movies.com/calendar-of-events/castration-3-5",
-      "showtimes": 1,
-      "sample": [
-        "Castration Movie ⅗ Year of the Hyaena (Co-presented by FRAMELINE)"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-05",
-          "time": "18:30",
-          "title": "Castration Movie ⅗ Year of the Hyaena (Co-presented by FRAMELINE)",
-          "url": "https://www.4-star-movies.com/calendar-of-events/castration-3-5"
-        }
-      ]
-    },
-    {
-      "key": "fest:rafael:contenders season in conversation with frameline executive director allegra madsen",
-      "name": "Contenders Season — In Conversation with Frameline Executive Director, Allegra Madsen",
+      "key": "fest:rafael:contenders season filmmakers in conversation with frameline executive director allegra madsen",
+      "name": "Contenders Season — Filmmakers in Conversation with Frameline Executive Director, Allegra Madsen",
       "venueId": "rafael",
       "startDate": "2026-12-07",
       "endDate": "2026-12-07",
