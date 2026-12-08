@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:42:05.596Z",
+  "generatedAt": "2026-12-08T23:51:24.144Z",
   "films": {
     "tmdb:4203": {
       "key": "tmdb:4203",
@@ -266,6 +266,20 @@
       "popularity": 8.0937,
       "releaseDate": "1995-10-20",
       "overview": "Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga."
+    },
+    "tmdb:109886": {
+      "key": "tmdb:109886",
+      "title": "Man's Castle",
+      "year": 1933,
+      "director": "Frank Borzage",
+      "runtime": 75,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/v1FnexSyXDvR7V5ugPXGXve7B8c.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5PazExcpzsdCKfLcul6QPDkokOM.jpg",
+      "tmdbId": 109886,
+      "popularity": 0.9756,
+      "releaseDate": "1933-11-20",
+      "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
     },
     "tmdb:640": {
       "key": "tmdb:640",
@@ -837,6 +851,19 @@
       "popularity": 2.9106,
       "releaseDate": "2021-12-10",
       "overview": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry."
+    },
+    "tmdb:1410939": {
+      "key": "tmdb:1410939",
+      "title": "Dire Duplicity",
+      "year": 2026,
+      "director": "Neil Breen",
+      "runtime": 93,
+      "genre": "Mystery",
+      "poster": "https://image.tmdb.org/t/p/w500/jN5J4x2KzA9v8qtt2TnTTqCh5BY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/4mlkSfmJgB8Br1H3YQlWGedlv6O.jpg",
+      "tmdbId": 1410939,
+      "popularity": 2.4597,
+      "overview": "A tormented secret agent with emotional and psychological problems attempts to stop an international cyber attack. This dark emotional mystery intensifies as he is betrayed by those he trusts and loves."
     },
     "tmdb:75": {
       "key": "tmdb:75",
@@ -1457,11 +1484,11 @@
       "source": "alamo"
     },
     {
-      "id": "newparkway:2026-12-13:17:00:tmdb:15196",
+      "id": "newparkway:2026-12-13:16:45:tmdb:15196",
       "venueId": "newparkway",
       "filmKey": "tmdb:15196",
       "date": "2026-12-13",
-      "time": "17:00",
+      "time": "16:45",
       "url": "https://thenewparkway.com/movie/clue/",
       "source": "newparkway"
     },
@@ -1626,12 +1653,13 @@
       "source": "bampfa"
     },
     {
-      "id": "newparkway:2026-12-17:19:00:tmdb:810",
+      "id": "newparkway:2026-12-17:19:15:tmdb:810",
       "venueId": "newparkway",
       "filmKey": "tmdb:810",
       "date": "2026-12-17",
-      "time": "19:00",
+      "time": "19:15",
       "url": "https://thenewparkway.com/movie/shrek-the-third/",
+      "note": "Popcorn Picture Party",
       "source": "newparkway"
     },
     {
@@ -1654,11 +1682,11 @@
       "source": "roxie"
     },
     {
-      "id": "newparkway:2026-12-17:21:00:tmdb:5683",
+      "id": "newparkway:2026-12-17:21:30:tmdb:5683",
       "venueId": "newparkway",
       "filmKey": "tmdb:5683",
       "date": "2026-12-17",
-      "time": "21:00",
+      "time": "21:30",
       "url": "https://thenewparkway.com/movie/pee-wees-big-adventure/",
       "source": "newparkway"
     },
@@ -2396,72 +2424,42 @@
       "url": "https://www.balboamovies.com/calendar-of-events/the-rocky-horror-picture-show-nye-2026",
       "note": "Barry Bostwick",
       "source": "balboa"
+    },
+    {
+      "id": "alamo:2027-01-02:18:45:tmdb:1410939",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1410939",
+      "date": "2027-01-02",
+      "time": "18:45",
+      "url": "https://drafthouse.com/sf/show/dire-duplicity?cinemaId=0801&sessionId=84983",
+      "source": "alamo"
+    },
+    {
+      "id": "roxie:2027-01-05:18:00:tmdb:109886",
+      "venueId": "roxie",
+      "filmKey": "tmdb:109886",
+      "date": "2027-01-05",
+      "time": "18:00",
+      "url": "https://roxie.com/film/mans-castle-1933/",
+      "source": "roxie"
     }
   ],
   "festivals": [
     {
-      "key": "fest:balboa:another hole in the head 2026",
-      "name": "Another Hole in the Head 2026",
-      "venueId": "balboa",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-13",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-ritual-of-hausao",
-      "showtimes": 4,
-      "sample": [
-        "AHITH FEST 2026: The Ritual of Hausao",
-        "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
-        "AHITH FEST 2026: The Haunting of Pennhurst",
-        "AHITH FEST 2026: The King of Black Goo"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-07",
-          "time": "18:00",
-          "title": "AHITH FEST 2026: The Ritual of Hausao",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-ritual-of-hausao"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "18:45",
-          "title": "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:00",
-          "title": "AHITH FEST 2026: The Haunting of Pennhurst",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-haunting-of-pennhurst"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "20:00",
-          "title": "AHITH FEST 2026: The King of Black Goo",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-king-of-black-goo"
-        }
-      ]
-    },
-    {
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-07",
+      "startDate": "2026-12-08",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-starslyderz",
-      "showtimes": 21,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-The Shining Forwards and Backwards",
+      "showtimes": 20,
       "sample": [
-        "Starslyderz",
         "The Shining Forwards and Backwards + 2 Short Films",
         "Mad Max: Fury Road (BLACK & CHROME) + 2 Short Films",
-        "Unsavory Elements + 2 Short Films"
+        "Unsavory Elements + 2 Short Films",
+        "Ripple in a Pond of Blood + 1 Short Film"
       ],
       "programme": [
-        {
-          "date": "2026-12-07",
-          "time": "20:00",
-          "title": "Starslyderz",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-starslyderz",
-          "note": "20 years later, STARSLYDERZ comes home!"
-        },
         {
           "date": "2026-12-08",
           "time": "19:00",
@@ -2605,26 +2603,6 @@
       ]
     },
     {
-      "key": "fest:rafael:contenders season filmmakers in conversation with frameline executive director allegra madsen",
-      "name": "Contenders Season — Filmmakers in Conversation with Frameline Executive Director, Allegra Madsen",
-      "venueId": "rafael",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "url": "https://cinema.cafilm.org/film/contenders-season-shorts-3",
-      "showtimes": 1,
-      "sample": [
-        "CONTENDERS SEASON SHORTS 3"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-07",
-          "time": "19:00",
-          "title": "CONTENDERS SEASON SHORTS 3",
-          "url": "https://cinema.cafilm.org/film/contenders-season-shorts-3"
-        }
-      ]
-    },
-    {
       "key": "fest:alamo:arrival unarius mixtape",
       "name": "The Arrival + Unarius Mixtape",
       "venueId": "alamo",
@@ -2650,9 +2628,10 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-16",
       "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240",
-      "showtimes": 2,
+      "showtimes": 4,
       "sample": [
-        "Red Snow"
+        "Red Snow",
+        "The Spiral"
       ],
       "programme": [
         {
@@ -2662,10 +2641,56 @@
           "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240"
         },
         {
+          "date": "2026-12-12",
+          "time": "18:30",
+          "title": "The Spiral",
+          "url": "https://drafthouse.com/sf/show/the-spiral?cinemaId=0801&sessionId=84653"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "15:45",
+          "title": "The Spiral",
+          "url": "https://drafthouse.com/sf/show/the-spiral?cinemaId=0801&sessionId=84654"
+        },
+        {
           "date": "2026-12-16",
           "time": "11:15",
           "title": "Red Snow",
           "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84958"
+        }
+      ]
+    },
+    {
+      "key": "fest:balboa:another hole in the head 2026",
+      "name": "Another Hole in the Head 2026",
+      "venueId": "balboa",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein",
+      "showtimes": 3,
+      "sample": [
+        "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
+        "AHITH FEST 2026: The Haunting of Pennhurst",
+        "AHITH FEST 2026: The King of Black Goo"
+      ],
+      "programme": [
+        {
+          "date": "2026-12-12",
+          "time": "18:45",
+          "title": "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
+          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "15:00",
+          "title": "AHITH FEST 2026: The Haunting of Pennhurst",
+          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-haunting-of-pennhurst"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "20:00",
+          "title": "AHITH FEST 2026: The King of Black Goo",
+          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-king-of-black-goo"
         }
       ]
     },
