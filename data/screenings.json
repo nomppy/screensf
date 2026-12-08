@@ -1,76 +1,6 @@
 {
-  "generatedAt": "2026-12-06T21:00:55.940Z",
+  "generatedAt": "2026-12-08T02:42:05.596Z",
   "films": {
-    "tmdb:1597242": {
-      "key": "tmdb:1597242",
-      "title": "Cameron Winter at Carnegie Hall",
-      "year": 2026,
-      "director": "Paul Thomas Anderson",
-      "runtime": 75,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/sQt2KQWkpGb79UKlCJNJ2BKobjo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/7wwJh55u7y5YoUJaABy5o47d14z.jpg",
-      "tmdbId": 1597242,
-      "popularity": 2.5046,
-      "releaseDate": "2026-11-20",
-      "overview": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall."
-    },
-    "tmdb:274710": {
-      "key": "tmdb:274710",
-      "title": "Welcome II the Terrordome",
-      "year": 1995,
-      "director": "Ngozi Onwurah",
-      "runtime": 94,
-      "genre": "Science Fiction",
-      "poster": "https://image.tmdb.org/t/p/w500/zNuhvBA8c3UhOQjYFDzI3R0ykmc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/nQK3VjcISUIipwYbzZPywc93GI6.jpg",
-      "tmdbId": 274710,
-      "popularity": 1.0744,
-      "releaseDate": "1995-01-20",
-      "overview": "In a near future, black people have been forced to live in the drug-infested Terrordome, a ghetto where they are continually subjected to the racist actions of the police. When a black boy is killed, it sets off an explosion of further violence."
-    },
-    "tmdb:1596296": {
-      "key": "tmdb:1596296",
-      "title": "The History of Concrete",
-      "year": 2026,
-      "director": "John Wilson",
-      "runtime": 101,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
-      "tmdbId": 1596296,
-      "popularity": 2.7675,
-      "releaseDate": "2026-09-18",
-      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
-    },
-    "tmdb:11830": {
-      "key": "tmdb:11830",
-      "title": "Tampopo",
-      "year": 1985,
-      "director": "Jūzō Itami",
-      "runtime": 115,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
-      "tmdbId": 11830,
-      "popularity": 3.4461,
-      "releaseDate": "1985-11-23",
-      "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
-    },
-    "tmdb:64": {
-      "key": "tmdb:64",
-      "title": "Talk to Her",
-      "year": 2002,
-      "director": "Pedro Almodóvar",
-      "runtime": 112,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/fWDbQlOWOqjR5jZm98KjGyYmUOw.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/rknvDtxOe1uqLX0EFWLHIQxRXcJ.jpg",
-      "tmdbId": 64,
-      "popularity": 3.431,
-      "releaseDate": "2002-03-15",
-      "overview": "Two men share an odd friendship while they care for two women who are both in deep comas."
-    },
     "tmdb:4203": {
       "key": "tmdb:4203",
       "title": "Women on the Verge of a Nervous Breakdown",
@@ -98,6 +28,20 @@
       "popularity": 14.741,
       "releaseDate": "2000-09-29",
       "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
+    },
+    "tmdb:11830": {
+      "key": "tmdb:11830",
+      "title": "Tampopo",
+      "year": 1985,
+      "director": "Jūzō Itami",
+      "runtime": 115,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
+      "tmdbId": 11830,
+      "popularity": 3.4461,
+      "releaseDate": "1985-11-23",
+      "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
     },
     "tmdb:31767": {
       "key": "tmdb:31767",
@@ -183,6 +127,20 @@
       "releaseDate": "2003-01-19",
       "overview": "A years-in-the-making documentary on the legendary punk band the Ramones. Through a mixture of archival footage, archival and new interviews with all members of the band's various lineups, and new interviews with a number of their contemporaries, the film traces the peaks and valleys the band experienced over the course of its 20-plus year career before disbanding in 1995."
     },
+    "tmdb:1596296": {
+      "key": "tmdb:1596296",
+      "title": "The History of Concrete",
+      "year": 2026,
+      "director": "John Wilson",
+      "runtime": 101,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
+      "tmdbId": 1596296,
+      "popularity": 2.7675,
+      "releaseDate": "2026-09-18",
+      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
+    },
     "tmdb:253114": {
       "key": "tmdb:253114",
       "title": "Alien Sex Party",
@@ -196,6 +154,20 @@
       "popularity": 0.4436,
       "releaseDate": "2003-09-23",
       "overview": "A comic frenzy filled with sex, music, science fiction, and all combinations thereof... as well as a dildo-festooned Moby. In an adult video store on Christmas Eve, we join Joe (an owner terrified of his own merchandise), Adam (an employee spouting indignation about everything), and Tina (whose unabashed promiscuity lends itself well to the locale)."
+    },
+    "tmdb:13398": {
+      "key": "tmdb:13398",
+      "title": "Tokyo Godfathers",
+      "year": 2003,
+      "director": "Satoshi Kon",
+      "runtime": 92,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
+      "tmdbId": 13398,
+      "popularity": 5.5472,
+      "releaseDate": "2003-12-05",
+      "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents."
     },
     "tmdb:511": {
       "key": "tmdb:511",
@@ -659,33 +631,6 @@
       "releaseDate": "2019-09-12",
       "overview": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose."
     },
-    "tmdb:9598": {
-      "key": "tmdb:9598",
-      "title": "Babe",
-      "year": 1995,
-      "director": "Chris Noonan",
-      "runtime": 92,
-      "genre": "Fantasy",
-      "poster": "https://image.tmdb.org/t/p/w500/zKuQMtnbVTz9DsOnOJmlW71v4qH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/agkZziO4ZPAsVfKUrJD68lys08P.jpg",
-      "tmdbId": 9598,
-      "popularity": 4.8782,
-      "releaseDate": "1995-07-18",
-      "overview": "Babe is a little pig who doesn't quite know his place in the world. With a bunch of odd friends, like Ferdinand the duck who thinks he is a rooster and Fly the dog he calls mum, Babe realises that he has the makings to become the greatest sheep pig of all time, and Farmer Hoggett knows it. With the help of the sheep dogs, Babe learns that a pig can be anything that he wants to be."
-    },
-    "tmdb:98096": {
-      "key": "tmdb:98096",
-      "title": "Live Music",
-      "year": 2009,
-      "director": "Yair Landau",
-      "runtime": 6,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
-      "tmdbId": 98096,
-      "popularity": 1.0169,
-      "releaseDate": "2009-11-20",
-      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
-    },
     "tmdb:93465": {
       "key": "tmdb:93465",
       "title": "The Chinese Feast",
@@ -727,6 +672,19 @@
       "popularity": 4.5623,
       "releaseDate": "1993-09-24",
       "overview": "The adventures of a group of Texas teens on their last day of school in 1976, centering on student Randall Floyd, who moves easily among stoners, jocks and geeks. Floyd is a star athlete, but he also likes smoking weed, which presents a conundrum when his football coach demands he sign a \"no drugs\" pledge."
+    },
+    "tmdb:98096": {
+      "key": "tmdb:98096",
+      "title": "Live Music",
+      "year": 2009,
+      "director": "Yair Landau",
+      "runtime": 6,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
+      "tmdbId": 98096,
+      "popularity": 1.0169,
+      "releaseDate": "2009-11-20",
+      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
     },
     "tmdb:13187": {
       "key": "tmdb:13187",
@@ -935,20 +893,6 @@
       "popularity": 7.3919,
       "releaseDate": "2004-10-29",
       "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
-    },
-    "tmdb:11051": {
-      "key": "tmdb:11051",
-      "title": "The Last Temptation of Christ",
-      "year": 1988,
-      "director": "Martin Scorsese",
-      "runtime": 164,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/7L4qwrC1mipZXJfU5oRgQWChLv1.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/rBqdcQeM1h05YjF9rFtPWnNaDO2.jpg",
-      "tmdbId": 11051,
-      "popularity": 3.7719,
-      "releaseDate": "1988-05-28",
-      "overview": "Jesus, a humble Judean carpenter beginning to see that he is the son of God, is drawn into revolutionary action against the Roman occupiers by Judas -- despite his protestations that love, not violence, is the path to salvation. The burden of being the savior of mankind torments Jesus throughout his life, leading him to doubt."
     },
     "tmdb:71050": {
       "key": "tmdb:71050",
@@ -1205,104 +1149,6 @@
   },
   "screenings": [
     {
-      "id": "4star:2026-12-06:10:00:tmdb:9598",
-      "venueId": "4star",
-      "filmKey": "tmdb:9598",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/babe-sun-2026",
-      "note": "plus SF Public Library Story-time; Popcorn Palace - FREE!",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-06:13:00:tmdb:1597242",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1597242",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "url": "https://roxie.com/film/cameron-winter-at-carnegie-hall-35mm/",
-      "format": "35mm",
-      "source": "roxie"
-    },
-    {
-      "id": "bampfa:2026-12-06:14:30:tmdb:11051",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:11051",
-      "date": "2026-12-06",
-      "time": "14:30",
-      "url": "https://bampfa.org/event/last-temptation-christ",
-      "format": "35mm",
-      "note": "Martin Scorsese Pictures",
-      "source": "bampfa"
-    },
-    {
-      "id": "roxie:2026-12-06:15:00:tmdb:274710",
-      "venueId": "roxie",
-      "filmKey": "tmdb:274710",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "url": "https://roxie.com/film/welcome-ii-the-terrordome-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-06:15:00:tmdb:1596296",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1596296",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-06:16:00:tmdb:11830",
-      "venueId": "roxie",
-      "filmKey": "tmdb:11830",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "url": "https://roxie.com/film/new-people-tampopo/",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-06:17:15:tmdb:64",
-      "venueId": "roxie",
-      "filmKey": "tmdb:64",
-      "date": "2026-12-06",
-      "time": "17:15",
-      "url": "https://roxie.com/film/talk-to-her/",
-      "source": "roxie"
-    },
-    {
-      "id": "4star:2026-12-06:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-stephen-steinbrink",
-      "note": "Stephen Steinbrink(Record Release Show)",
-      "source": "4star"
-    },
-    {
-      "id": "newparkway:2026-12-06:21:30:tmdb:68",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:68",
-      "date": "2026-12-06",
-      "time": "21:30",
-      "url": "https://thenewparkway.com/movie/brazil-party-at-the-parkway/",
-      "note": "Party at the Parkway",
-      "source": "newparkway"
-    },
-    {
-      "id": "alamo:2026-12-07:15:40:tmdb:5825",
-      "venueId": "alamo",
-      "filmKey": "tmdb:5825",
-      "date": "2026-12-07",
-      "time": "15:40",
-      "url": "https://drafthouse.com/sf/show/movie-party-national-lampoons-christmas-vacation?cinemaId=0801&sessionId=83895",
-      "note": "Movie Parties · Celebrate the season like an honorary Griswold",
-      "source": "alamo"
-    },
-    {
       "id": "balboa:2026-12-08:19:30:tmdb:640",
       "venueId": "balboa",
       "filmKey": "tmdb:640",
@@ -1493,6 +1339,15 @@
       "source": "rafael"
     },
     {
+      "id": "alamo:2026-12-12:13:00:tmdb:10719",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-12",
+      "time": "13:00",
+      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=84972",
+      "source": "alamo"
+    },
+    {
       "id": "4star:2026-12-12:14:30:tmdb:9571",
       "venueId": "4star",
       "filmKey": "tmdb:9571",
@@ -1630,6 +1485,15 @@
       "url": "https://roxie.com/film/end-of-the-century-the-story-of-the-ramones-4k-restoration/",
       "format": "4K",
       "source": "roxie"
+    },
+    {
+      "id": "alamo:2026-12-13:18:00:tmdb:10719",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=84970",
+      "source": "alamo"
     },
     {
       "id": "4star:2026-12-13:20:00:tmdb:98096",
@@ -1781,6 +1645,15 @@
       "source": "4star"
     },
     {
+      "id": "roxie:2026-12-17:20:35:tmdb:843",
+      "venueId": "roxie",
+      "filmKey": "tmdb:843",
+      "date": "2026-12-17",
+      "time": "20:35",
+      "url": "https://roxie.com/film/new-people-in-the-mood-for-love/",
+      "source": "roxie"
+    },
+    {
       "id": "newparkway:2026-12-17:21:00:tmdb:5683",
       "venueId": "newparkway",
       "filmKey": "tmdb:5683",
@@ -1807,6 +1680,15 @@
       "url": "https://thenewparkway.com/movie/elf-pasta-at-the-parkway/",
       "note": "Pasta at the Parkway",
       "source": "newparkway"
+    },
+    {
+      "id": "roxie:2026-12-18:18:20:tmdb:13398",
+      "venueId": "roxie",
+      "filmKey": "tmdb:13398",
+      "date": "2026-12-18",
+      "time": "18:20",
+      "url": "https://roxie.com/film/new-people-tokyo-godfathers/",
+      "source": "roxie"
     },
     {
       "id": "balboa:2026-12-18:19:00:tmdb:18462",
@@ -2023,6 +1905,15 @@
       "time": "12:15",
       "url": "https://www.4-star-movies.com/calendar-of-events/meet-me-st-louis-2026-sun",
       "source": "4star"
+    },
+    {
+      "id": "roxie:2026-12-20:13:45:tmdb:13398",
+      "venueId": "roxie",
+      "filmKey": "tmdb:13398",
+      "date": "2026-12-20",
+      "time": "13:45",
+      "url": "https://roxie.com/film/new-people-tokyo-godfathers/",
+      "source": "roxie"
     },
     {
       "id": "bampfa:2026-12-20:14:00:tmdb:20334",
@@ -2509,34 +2400,61 @@
   ],
   "festivals": [
     {
-      "key": "fest:balboa:ahith fest 2026",
-      "name": "AHITH FEST 2026",
+      "key": "fest:balboa:another hole in the head 2026",
+      "name": "Another Hole in the Head 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-5",
-      "showtimes": 23,
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-13",
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-ritual-of-hausao",
+      "showtimes": 4,
       "sample": [
-        "Short Film Collection 5 (Dark Rainbow)",
-        "Life at Sandy's + 4 Short Films",
-        "Starslyderz",
-        "The Shining Forwards and Backwards + 2 Short Films"
+        "AHITH FEST 2026: The Ritual of Hausao",
+        "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
+        "AHITH FEST 2026: The Haunting of Pennhurst",
+        "AHITH FEST 2026: The King of Black Goo"
       ],
       "programme": [
         {
-          "date": "2026-12-06",
-          "time": "12:30",
-          "title": "Short Film Collection 5 (Dark Rainbow)",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-shorts-collection-5",
-          "note": "Bad Dad (12 Minutes)"
+          "date": "2026-12-07",
+          "time": "18:00",
+          "title": "AHITH FEST 2026: The Ritual of Hausao",
+          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-ritual-of-hausao"
         },
         {
-          "date": "2026-12-06",
-          "time": "19:45",
-          "title": "Life at Sandy's + 4 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-life-at-sandys",
-          "note": "+ 4 Short Films"
+          "date": "2026-12-12",
+          "time": "18:45",
+          "title": "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
+          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein"
         },
+        {
+          "date": "2026-12-13",
+          "time": "15:00",
+          "title": "AHITH FEST 2026: The Haunting of Pennhurst",
+          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-haunting-of-pennhurst"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "20:00",
+          "title": "AHITH FEST 2026: The King of Black Goo",
+          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-king-of-black-goo"
+        }
+      ]
+    },
+    {
+      "key": "fest:balboa:ahith fest 2026",
+      "name": "AHITH FEST 2026",
+      "venueId": "balboa",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-17",
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-starslyderz",
+      "showtimes": 21,
+      "sample": [
+        "Starslyderz",
+        "The Shining Forwards and Backwards + 2 Short Films",
+        "Mad Max: Fury Road (BLACK & CHROME) + 2 Short Films",
+        "Unsavory Elements + 2 Short Films"
+      ],
+      "programme": [
         {
           "date": "2026-12-07",
           "time": "20:00",
@@ -2687,59 +2605,6 @@
       ]
     },
     {
-      "key": "fest:balboa:another hole in the head 2026",
-      "name": "Another Hole in the Head 2026",
-      "venueId": "balboa",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-13",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-remy-bo-rise-of-belladonna",
-      "showtimes": 6,
-      "sample": [
-        "AHITH FEST 2026: Remy & Bo: Rise of Belladonna",
-        "AHITH FEST 2026: Twice Midnight",
-        "AHITH FEST 2026: The Ritual of Hausao",
-        "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-06",
-          "time": "15:00",
-          "title": "AHITH FEST 2026: Remy & Bo: Rise of Belladonna",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-remy-bo-rise-of-belladonna"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "17:15",
-          "title": "AHITH FEST 2026: Twice Midnight",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-Twice Midnight"
-        },
-        {
-          "date": "2026-12-07",
-          "time": "18:00",
-          "title": "AHITH FEST 2026: The Ritual of Hausao",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-ritual-of-hausao"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "18:45",
-          "title": "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "15:00",
-          "title": "AHITH FEST 2026: The Haunting of Pennhurst",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-haunting-of-pennhurst"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "20:00",
-          "title": "AHITH FEST 2026: The King of Black Goo",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-king-of-black-goo"
-        }
-      ]
-    },
-    {
       "key": "fest:rafael:contenders season filmmakers in conversation with frameline executive director allegra madsen",
       "name": "Contenders Season — Filmmakers in Conversation with Frameline Executive Director, Allegra Madsen",
       "venueId": "rafael",
@@ -2783,9 +2648,9 @@
       "name": "Fantastic Fest Presents",
       "venueId": "alamo",
       "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
+      "endDate": "2026-12-16",
       "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240",
-      "showtimes": 1,
+      "showtimes": 2,
       "sample": [
         "Red Snow"
       ],
@@ -2795,6 +2660,12 @@
           "time": "21:45",
           "title": "Red Snow",
           "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84240"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "11:15",
+          "title": "Red Snow",
+          "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84958"
         }
       ]
     },
