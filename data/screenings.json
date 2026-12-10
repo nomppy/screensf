@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:51:24.144Z",
+  "generatedAt": "2026-12-10T03:49:14.757Z",
   "films": {
-    "tmdb:4203": {
-      "key": "tmdb:4203",
-      "title": "Women on the Verge of a Nervous Breakdown",
-      "year": 1988,
-      "director": "Pedro Almodóvar",
-      "runtime": 88,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/lOehCiqghODNrNBpI1JS76zl6Lx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/eRzwmzyz4sSq2QqjXWehWNkU0Us.jpg",
-      "tmdbId": 4203,
-      "popularity": 5.9956,
-      "releaseDate": "1988-03-25",
-      "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events."
-    },
     "tmdb:843": {
       "key": "tmdb:843",
       "title": "In the Mood for Love",
@@ -253,6 +239,20 @@
       "releaseDate": "1992-12-11",
       "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future."
     },
+    "tmdb:9300": {
+      "key": "tmdb:9300",
+      "title": "Orlando",
+      "year": 1992,
+      "director": "Sally Potter",
+      "runtime": 94,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/AoMYwa8yRvXcbRKdD5s8VwIN3NA.jpg",
+      "tmdbId": 9300,
+      "popularity": 2.7011,
+      "releaseDate": "1992-12-11",
+      "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request."
+    },
     "tmdb:19404": {
       "key": "tmdb:19404",
       "title": "Dilwale Dulhania Le Jayenge",
@@ -280,20 +280,6 @@
       "popularity": 0.9756,
       "releaseDate": "1933-11-20",
       "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
-    },
-    "tmdb:640": {
-      "key": "tmdb:640",
-      "title": "Catch Me If You Can",
-      "year": 2002,
-      "director": "Steven Spielberg",
-      "runtime": 141,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/eS3xZQ1C8lt6mm4K5lTmjbYn2HE.jpg",
-      "tmdbId": 640,
-      "popularity": 15.8949,
-      "releaseDate": "2002-12-16",
-      "overview": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit."
     },
     "tmdb:364": {
       "key": "tmdb:364",
@@ -532,20 +518,6 @@
       "popularity": 8.4948,
       "releaseDate": "1989-07-12",
       "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
-    },
-    "tmdb:2433": {
-      "key": "tmdb:2433",
-      "title": "The Young Girls of Rochefort",
-      "year": 1967,
-      "director": "Jacques Demy",
-      "runtime": 126,
-      "genre": "Romance",
-      "poster": "https://image.tmdb.org/t/p/w500/jtxhyGaYhurH6KsjvP1jV3dDypz.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8m7qOKlsdnxt4335vpFzpffuIVu.jpg",
-      "tmdbId": 2433,
-      "popularity": 3.7821,
-      "releaseDate": "1967-03-08",
-      "overview": "In the seaside town of Rochefort, twin sisters Delphine and Solange dream of love and artistic fulfillment beyond their quiet lives. As sailors, artists, musicians, and chance visitors pass through town during a weekend fair, a web of near-misses and romantic longing brings ideal partners tantalizingly close—without their realizing it."
     },
     "tmdb:5255": {
       "key": "tmdb:5255",
@@ -879,19 +851,33 @@
       "releaseDate": "1996-12-13",
       "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
     },
-    "tmdb:1359": {
-      "key": "tmdb:1359",
-      "title": "American Psycho",
-      "year": 2000,
-      "director": "Mary Harron",
-      "runtime": 102,
-      "genre": "Thriller",
-      "poster": "https://image.tmdb.org/t/p/w500/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/5oaMV2q0qzxkIW2ukU3lldLu5q2.jpg",
-      "tmdbId": 1359,
-      "popularity": 14.3627,
-      "releaseDate": "2000-04-13",
-      "overview": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies."
+    "tmdb:14746": {
+      "key": "tmdb:14746",
+      "title": "Streets of Fire",
+      "year": 1984,
+      "director": "Walter Hill",
+      "runtime": 93,
+      "genre": "Action",
+      "poster": "https://image.tmdb.org/t/p/w500/tmYHBKCZkbmiUfhfOQKgfh0jvXK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7rE6SyTySkcpnHSuBMkOOTivOxg.jpg",
+      "tmdbId": 14746,
+      "popularity": 3.0169,
+      "releaseDate": "1984-06-01",
+      "overview": "Raven Shaddock and his gang of merciless biker friends kidnap rock singer Ellen Aim. Ellen's former lover, soldier-for-hire Tom Cody, happens to be passing through town on a visit. In an attempt to save his star act, Ellen's manager hires Tom to rescue her. Along with a former soldier, they battle through dangerous cityscapes, determined to get Ellen back."
+    },
+    "tmdb:13570": {
+      "key": "tmdb:13570",
+      "title": "Tourist Trap",
+      "year": 1979,
+      "director": "David Schmoeller",
+      "runtime": 89,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/c19pSkUfNElrmVn0iYtiJys5dK8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/zOfIcQhwElCp0tLX0dU02wJq3Nj.jpg",
+      "tmdbId": 13570,
+      "popularity": 2.4236,
+      "releaseDate": "1979-03-14",
+      "overview": "After their car breaks down, a group of young travelers find themselves stranded at a roadside museum run by the enigmatic Mr. Slausen and populated by his collection of life-like wax mannequins."
     },
     "tmdb:284": {
       "key": "tmdb:284",
@@ -906,6 +892,34 @@
       "popularity": 8.5628,
       "releaseDate": "1960-06-21",
       "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
+    },
+    "tmdb:11474": {
+      "key": "tmdb:11474",
+      "title": "The Warriors",
+      "year": 1979,
+      "director": "Walter Hill",
+      "runtime": 94,
+      "genre": "Action",
+      "poster": "https://image.tmdb.org/t/p/w500/d6YZpBq4BhQr1K985J3CuL1cA8J.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7GDAldgmycOxNfEcycEX9IvVvIk.jpg",
+      "tmdbId": 11474,
+      "popularity": 6.6219,
+      "releaseDate": "1979-02-01",
+      "overview": "Prominent gang leader Cyrus calls a meeting of New York's gangs to set aside their turf wars and take over the city. At the meeting, a rival leader kills Cyrus, but a Coney Island gang called the Warriors is wrongly blamed for Cyrus' death. Before you know it, the cops and every gangbanger in town is hot on the Warriors' trail."
+    },
+    "tmdb:11699": {
+      "key": "tmdb:11699",
+      "title": "The Bad Lieutenant - Port of Call: New Orleans",
+      "year": 2009,
+      "director": "Werner Herzog",
+      "runtime": 122,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/zRULXsd0rb1lVfnSyQkYPi2nLcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/abF5X1C7KMJEJnbB7KidfHOIszj.jpg",
+      "tmdbId": 11699,
+      "popularity": 7.2556,
+      "releaseDate": "2009-09-11",
+      "overview": "Terrence McDonagh is a New Orleans Police sergeant, who receives a medal and a promotion to lieutenant for heroism during Hurricane Katrina. Due to his heroic act, McDonagh injures his back and becomes addicted to prescription pain medication. He then finds himself involved with a drug dealer who is suspected of murdering a family of African immigrants."
     },
     "tmdb:10740": {
       "key": "tmdb:10740",
@@ -1176,66 +1190,6 @@
   },
   "screenings": [
     {
-      "id": "balboa:2026-12-08:19:30:tmdb:640",
-      "venueId": "balboa",
-      "filmKey": "tmdb:640",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/catch-me-if-you-can-december-8",
-      "format": "35mm",
-      "note": "Presented on 35mm by",
-      "source": "balboa"
-    },
-    {
-      "id": "vogue:2026-12-08:19:30:tmdb:2433",
-      "venueId": "vogue",
-      "filmKey": "tmdb:2433",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "url": "https://voguemovies.com/calendar-of-events/the-young-girls-of-rochefort-december-8",
-      "note": "The Umbrellas of Cherbourg",
-      "source": "vogue"
-    },
-    {
-      "id": "roxie:2026-12-08:20:35:tmdb:4203",
-      "venueId": "roxie",
-      "filmKey": "tmdb:4203",
-      "date": "2026-12-08",
-      "time": "20:35",
-      "url": "https://roxie.com/film/women-on-the-verge-of-a-nervous-breakdown/",
-      "format": "35mm",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-08:20:45:tmdb:31767",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-08",
-      "time": "20:45",
-      "url": "https://thenewparkway.com/movie/the-devils/",
-      "source": "newparkway"
-    },
-    {
-      "id": "alamo:2026-12-08:21:30:tmdb:1359",
-      "venueId": "alamo",
-      "filmKey": "tmdb:1359",
-      "date": "2026-12-08",
-      "time": "21:30",
-      "url": "https://drafthouse.com/sf/show/terror-tuesday-american-psycho-the-king-of-the-full-moon-night?cinemaId=0801&sessionId=83907",
-      "note": "Terror Tuesday · + THE KING OF THE FULL MOON NIGHT · Now if you'll excuse me, I have to return some videotapes",
-      "source": "alamo"
-    },
-    {
-      "id": "alamo:2026-12-09:18:00:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-09",
-      "time": "18:00",
-      "url": "https://drafthouse.com/sf/show/movie-party-elf-movie-party-sing-along?cinemaId=0801&sessionId=83875",
-      "note": "Movie Parties · Sing-Along Movie Party · A cheerful celebration with themed games & singing loud for all to hear",
-      "source": "alamo"
-    },
-    {
       "id": "bampfa:2026-12-09:19:00:tmdb:71050",
       "venueId": "bampfa",
       "filmKey": "tmdb:71050",
@@ -1431,7 +1385,7 @@
       "date": "2026-12-13",
       "time": "12:30",
       "url": "https://drafthouse.com/sf/show/movie-party-elf-movie-party-sing-along?cinemaId=0801&sessionId=83873",
-      "note": "Movie Parties · Sing-Along Movie Party · A cheerful celebration with themed games & singing loud for all to hear",
+      "note": "Movie Parties · Sing-Along Movie Party · Sing loud for all to hear at our ELF Sing-Along Movie Party.",
       "source": "alamo"
     },
     {
@@ -1777,6 +1731,15 @@
       "source": "newparkway"
     },
     {
+      "id": "roxie:2026-12-18:20:30:tmdb:11830",
+      "venueId": "roxie",
+      "filmKey": "tmdb:11830",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "url": "https://roxie.com/film/new-people-tampopo/",
+      "source": "roxie"
+    },
+    {
       "id": "roxie:2026-12-18:21:35:tmdb:31767",
       "venueId": "roxie",
       "filmKey": "tmdb:31767",
@@ -1899,6 +1862,16 @@
       "source": "balboa"
     },
     {
+      "id": "roxie:2026-12-19:18:10:tmdb:16301",
+      "venueId": "roxie",
+      "filmKey": "tmdb:16301",
+      "date": "2026-12-19",
+      "time": "18:10",
+      "url": "https://roxie.com/film/end-of-the-century-the-story-of-the-ramones-4k-restoration/",
+      "format": "4K",
+      "source": "roxie"
+    },
+    {
       "id": "roxie:2026-12-19:18:30:tmdb:850",
       "venueId": "roxie",
       "filmKey": "tmdb:850",
@@ -1981,6 +1954,15 @@
       "time": "15:20",
       "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
       "source": "newparkway"
+    },
+    {
+      "id": "roxie:2026-12-20:16:00:tmdb:13398",
+      "venueId": "roxie",
+      "filmKey": "tmdb:13398",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "url": "https://roxie.com/film/new-people-tokyo-godfathers/",
+      "source": "roxie"
     },
     {
       "id": "4star:2026-12-20:16:00:tmdb:10437",
@@ -2249,6 +2231,16 @@
       "source": "newparkway"
     },
     {
+      "id": "roxie:2026-12-25:18:20:tmdb:9300",
+      "venueId": "roxie",
+      "filmKey": "tmdb:9300",
+      "date": "2026-12-25",
+      "time": "18:20",
+      "url": "https://roxie.com/film/orlando-35mm/",
+      "format": "35mm",
+      "source": "roxie"
+    },
+    {
       "id": "rafael:2026-12-26:11:00:tmdb:11216",
       "venueId": "rafael",
       "filmKey": "tmdb:11216",
@@ -2357,6 +2349,15 @@
       "source": "alamo"
     },
     {
+      "id": "newparkway:2026-12-29:19:00:tmdb:9430",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:9430",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "url": "https://thenewparkway.com/movie/go/",
+      "source": "newparkway"
+    },
+    {
       "id": "4star:2026-12-30:17:00:tmdb:275",
       "venueId": "4star",
       "filmKey": "tmdb:275",
@@ -2426,12 +2427,39 @@
       "source": "balboa"
     },
     {
+      "id": "alamo:2027-01-01:21:45:tmdb:11474",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11474",
+      "date": "2027-01-01",
+      "time": "21:45",
+      "url": "https://drafthouse.com/sf/show/the-warriors?cinemaId=0801&sessionId=84982",
+      "source": "alamo"
+    },
+    {
       "id": "alamo:2027-01-02:18:45:tmdb:1410939",
       "venueId": "alamo",
       "filmKey": "tmdb:1410939",
       "date": "2027-01-02",
       "time": "18:45",
       "url": "https://drafthouse.com/sf/show/dire-duplicity?cinemaId=0801&sessionId=84983",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-02:21:30:tmdb:14746",
+      "venueId": "alamo",
+      "filmKey": "tmdb:14746",
+      "date": "2027-01-02",
+      "time": "21:30",
+      "url": "https://drafthouse.com/sf/show/streets-of-fire?cinemaId=0801&sessionId=85013",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-04:18:45:tmdb:11474",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11474",
+      "date": "2027-01-04",
+      "time": "18:45",
+      "url": "https://drafthouse.com/sf/show/the-warriors?cinemaId=0801&sessionId=85019",
       "source": "alamo"
     },
     {
@@ -2442,6 +2470,36 @@
       "time": "18:00",
       "url": "https://roxie.com/film/mans-castle-1933/",
       "source": "roxie"
+    },
+    {
+      "id": "alamo:2027-01-05:21:30:tmdb:13570",
+      "venueId": "alamo",
+      "filmKey": "tmdb:13570",
+      "date": "2027-01-05",
+      "time": "21:30",
+      "url": "https://drafthouse.com/sf/show/terror-tuesday-tourist-trap?cinemaId=0801&sessionId=85020",
+      "note": "Terror Tuesday",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-06:18:45:tmdb:14746",
+      "venueId": "alamo",
+      "filmKey": "tmdb:14746",
+      "date": "2027-01-06",
+      "time": "18:45",
+      "url": "https://drafthouse.com/sf/show/streets-of-fire?cinemaId=0801&sessionId=85022",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-06:21:15:tmdb:11699",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11699",
+      "date": "2027-01-06",
+      "time": "21:15",
+      "url": "https://drafthouse.com/sf/show/weird-wednesday-bad-lieutenant-port-of-call-new-orleans?cinemaId=0801&sessionId=85021",
+      "format": "35mm",
+      "note": "Weird Wednesday · Nic Cage and Herzog, sitting in a tree…",
+      "source": "alamo"
     }
   ],
   "festivals": [
@@ -2449,24 +2507,17 @@
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-08",
+      "startDate": "2026-12-09",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-The Shining Forwards and Backwards",
-      "showtimes": 20,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-mad-max-fury-road",
+      "showtimes": 19,
       "sample": [
-        "The Shining Forwards and Backwards + 2 Short Films",
         "Mad Max: Fury Road (BLACK & CHROME) + 2 Short Films",
         "Unsavory Elements + 2 Short Films",
-        "Ripple in a Pond of Blood + 1 Short Film"
+        "Ripple in a Pond of Blood + 1 Short Film",
+        "Variations on Violence + 1 Short Film"
       ],
       "programme": [
-        {
-          "date": "2026-12-08",
-          "time": "19:00",
-          "title": "The Shining Forwards and Backwards + 2 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-The Shining Forwards and Backwards",
-          "note": "You've seen The Shining. You've never seen it like this."
-        },
         {
           "date": "2026-12-09",
           "time": "19:00",
