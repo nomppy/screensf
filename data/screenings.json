@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:49:14.757Z",
+  "generatedAt": "2026-12-11T06:16:10.005Z",
   "films": {
     "tmdb:843": {
       "key": "tmdb:843",
@@ -252,6 +252,20 @@
       "popularity": 2.7011,
       "releaseDate": "1992-12-11",
       "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request."
+    },
+    "tmdb:9028": {
+      "key": "tmdb:9028",
+      "title": "The Great Silence",
+      "year": 1968,
+      "director": "Sergio Corbucci",
+      "runtime": 107,
+      "genre": "Western",
+      "poster": "https://image.tmdb.org/t/p/w500/3kpxS7SZMyYSXvhDnmxQXOOxiTM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/85B6S6eV5uF0AyaEQ79BcyLirty.jpg",
+      "tmdbId": 9028,
+      "popularity": 2.7606,
+      "releaseDate": "1968-11-22",
+      "overview": "A mute gunslinger fights in the defense of a group of outlaws and a vengeful young widow, against a group of ruthless bounty hunters."
     },
     "tmdb:19404": {
       "key": "tmdb:19404",
@@ -617,20 +631,6 @@
       "releaseDate": "2019-09-12",
       "overview": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose."
     },
-    "tmdb:93465": {
-      "key": "tmdb:93465",
-      "title": "The Chinese Feast",
-      "year": 1995,
-      "director": "Tsui Hark",
-      "runtime": 100,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/hbal71oj7AlzQSlvUeAMXHFM1rz.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/sDEeZGAE7N44XPJa1fi4yYLTaHb.jpg",
-      "tmdbId": 93465,
-      "popularity": 2.5026,
-      "releaseDate": "1995-01-28",
-      "overview": "Within a few years, petty crook Chiu rises to gang leader. But his professional ambitions are actually quite different: he wants to leave illegality behind and make a career for himself and his lover in Canada... as a chef. However, this craft must first be learned and Chiu's talent in the field of cooking leaves much to be desired."
-    },
     "tmdb:449576": {
       "key": "tmdb:449576",
       "title": "An Evening",
@@ -810,6 +810,20 @@
       "releaseDate": "2011-03-02",
       "overview": "When Rango, a lost family pet, accidentally winds up in the gritty, gun-slinging Western town of Dirt, the theater-loving lizard suddenly finds himself the newly appointed sheriff. Welcomed as the last hope the town has been waiting for, Rango is forced to play his new role to the hilt and uncover the truth behind a looming water crisis—before his act catches up with him."
     },
+    "tmdb:13567": {
+      "key": "tmdb:13567",
+      "title": "Sleepaway Camp",
+      "year": 1983,
+      "director": "Robert Hiltzik",
+      "runtime": 85,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/icRAuGsmXl62Ns0qrTuo9uiP6U1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/nQbvPYjj3U3pz8alPpHIdvVIoHx.jpg",
+      "tmdbId": 13567,
+      "popularity": 3.3566,
+      "releaseDate": "1983-11-18",
+      "overview": "Years after a terrible boating accident, Angela is sent to Camp Arawak where a series of bizarre and violent \"accidents\" begin to claim the lives of various campers."
+    },
     "tmdb:763329": {
       "key": "tmdb:763329",
       "title": "Red Rocket",
@@ -823,6 +837,20 @@
       "popularity": 2.9106,
       "releaseDate": "2021-12-10",
       "overview": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry."
+    },
+    "tmdb:1599181": {
+      "key": "tmdb:1599181",
+      "title": "Chronovisor",
+      "year": 2026,
+      "director": "Kevin Walker, Jack Auen",
+      "runtime": 99,
+      "genre": "Mystery",
+      "poster": "https://image.tmdb.org/t/p/w500/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/fpv7UeON9GgkOIjCHQV2LdY3J99.jpg",
+      "tmdbId": 1599181,
+      "popularity": 2.7616,
+      "releaseDate": "2026-09-04",
+      "overview": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks. An academic-noir, armchair mystery in the lineage of Jorge Luis Borges and Umberto Eco."
     },
     "tmdb:1410939": {
       "key": "tmdb:1410939",
@@ -934,20 +962,6 @@
       "popularity": 7.3919,
       "releaseDate": "2004-10-29",
       "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
-    },
-    "tmdb:71050": {
-      "key": "tmdb:71050",
-      "title": "The First Swallow",
-      "year": 1975,
-      "director": "Nana Mchedlidze",
-      "runtime": 75,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/y5vxxu9gcPD9njV1189iKhjIYY2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/dEe6QIVXqahZ9aoxwb3kCipUvlF.jpg",
-      "tmdbId": 71050,
-      "popularity": 0.4509,
-      "releaseDate": "1975-10-01",
-      "overview": "A film about the first football team to be formed in Georgia, based in Poti at the beginning of XX century."
     },
     "tmdb:443033": {
       "key": "tmdb:443033",
@@ -1190,16 +1204,6 @@
   },
   "screenings": [
     {
-      "id": "bampfa:2026-12-09:19:00:tmdb:71050",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:71050",
-      "date": "2026-12-09",
-      "time": "19:00",
-      "url": "https://bampfa.org/event/first-swallow",
-      "note": "Georgian Cinema Now: Alexandre Koberidze in Person",
-      "source": "bampfa"
-    },
-    {
       "id": "roxie:2026-12-10:18:10:tmdb:843",
       "venueId": "roxie",
       "filmKey": "tmdb:843",
@@ -1229,16 +1233,6 @@
       "format": "35mm",
       "note": "Presented on 35mm by",
       "source": "balboa"
-    },
-    {
-      "id": "4star:2026-12-10:19:30:tmdb:93465",
-      "venueId": "4star",
-      "filmKey": "tmdb:93465",
-      "date": "2026-12-10",
-      "time": "19:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/chinese-feast-hi-nrg-g78ps",
-      "note": "HI NRG presents:",
-      "source": "4star"
     },
     {
       "id": "castro:2026-12-10:19:30:tmdb:44896",
@@ -1862,16 +1856,6 @@
       "source": "balboa"
     },
     {
-      "id": "roxie:2026-12-19:18:10:tmdb:16301",
-      "venueId": "roxie",
-      "filmKey": "tmdb:16301",
-      "date": "2026-12-19",
-      "time": "18:10",
-      "url": "https://roxie.com/film/end-of-the-century-the-story-of-the-ramones-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
       "id": "roxie:2026-12-19:18:30:tmdb:850",
       "venueId": "roxie",
       "filmKey": "tmdb:850",
@@ -2180,6 +2164,7 @@
       "date": "2026-12-23",
       "time": "19:00",
       "url": "https://www.balboamovies.com/calendar-of-events/its-a-wonderful-life-december-23-2026",
+      "note": "Arrive early for an hour long gramophone DJ set hosted by Robert Mailer Anderson and free holiday cocktails.",
       "source": "balboa"
     },
     {
@@ -2269,6 +2254,15 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/doctor-zhivago-sat",
       "note": "A Love Caught in the Fire of Revolution",
       "source": "4star"
+    },
+    {
+      "id": "roxie:2026-12-26:22:30:tmdb:9028",
+      "venueId": "roxie",
+      "filmKey": "tmdb:9028",
+      "date": "2026-12-26",
+      "time": "22:30",
+      "url": "https://roxie.com/film/almost-midnights-the-great-silence/",
+      "source": "roxie"
     },
     {
       "id": "balboa:2026-12-26:23:00:tmdb:36685",
@@ -2500,31 +2494,42 @@
       "format": "35mm",
       "note": "Weird Wednesday · Nic Cage and Herzog, sitting in a tree…",
       "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-07:19:00:tmdb:1599181",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1599181",
+      "date": "2027-01-07",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/chronovisor?cinemaId=0801&sessionId=85023",
+      "source": "alamo"
+    },
+    {
+      "id": "castro:2027-01-07:19:30:tmdb:13567",
+      "venueId": "castro",
+      "filmKey": "tmdb:13567",
+      "date": "2027-01-07",
+      "time": "19:30",
+      "url": "https://thecastro.com/events/sleepaway-camp-270107",
+      "source": "castro"
     }
   ],
   "festivals": [
     {
       "key": "fest:balboa:ahith fest 2026",
-      "name": "AHITH FEST 2026",
+      "name": "AHITH Fest 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-mad-max-fury-road",
-      "showtimes": 19,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-unsavory-elements",
+      "showtimes": 18,
       "sample": [
-        "Mad Max: Fury Road (BLACK & CHROME) + 2 Short Films",
         "Unsavory Elements + 2 Short Films",
         "Ripple in a Pond of Blood + 1 Short Film",
-        "Variations on Violence + 1 Short Film"
+        "Variations on Violence + 1 Short Film",
+        "Homebody + 1 Short Film"
       ],
       "programme": [
-        {
-          "date": "2026-12-09",
-          "time": "19:00",
-          "title": "Mad Max: Fury Road (BLACK & CHROME) + 2 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-mad-max-fury-road",
-          "note": "+ 2 Short Films"
-        },
         {
           "date": "2026-12-10",
           "time": "18:45",
@@ -2650,25 +2655,6 @@
           "title": "The Texas Chain Saw Massacre – Presented by Warped VHS + 1 Short Film",
           "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-texas-chain-saw-massacre",
           "note": "Before streaming. Before digital. Before horror became polished. There was VHS — and there was Leatherface."
-        }
-      ]
-    },
-    {
-      "key": "fest:alamo:arrival unarius mixtape",
-      "name": "The Arrival + Unarius Mixtape",
-      "venueId": "alamo",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "url": "https://drafthouse.com/sf/show/weird-wednesday-the-arrival-unarius-mixtape?cinemaId=0801&sessionId=83876",
-      "showtimes": 1,
-      "sample": [],
-      "programme": [
-        {
-          "date": "2026-12-09",
-          "time": "21:00",
-          "title": "The Arrival + Unarius Mixtape",
-          "url": "https://drafthouse.com/sf/show/weird-wednesday-the-arrival-unarius-mixtape?cinemaId=0801&sessionId=83876",
-          "note": "Weird Wednesday · A truly spectacular DIY sci-fi lodestone"
         }
       ]
     },
