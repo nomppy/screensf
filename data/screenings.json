@@ -1,48 +1,6 @@
 {
-  "generatedAt": "2026-12-11T06:16:10.005Z",
+  "generatedAt": "2026-12-12T06:15:39.457Z",
   "films": {
-    "tmdb:843": {
-      "key": "tmdb:843",
-      "title": "In the Mood for Love",
-      "year": 2000,
-      "director": "Wong Kar-Wai",
-      "runtime": 99,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
-      "tmdbId": 843,
-      "popularity": 14.741,
-      "releaseDate": "2000-09-29",
-      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
-    },
-    "tmdb:11830": {
-      "key": "tmdb:11830",
-      "title": "Tampopo",
-      "year": 1985,
-      "director": "Jūzō Itami",
-      "runtime": 115,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
-      "tmdbId": 11830,
-      "popularity": 3.4461,
-      "releaseDate": "1985-11-23",
-      "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
-    },
-    "tmdb:31767": {
-      "key": "tmdb:31767",
-      "title": "The Devils",
-      "year": 1971,
-      "director": "Ken Russell",
-      "runtime": 112,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
-      "tmdbId": 31767,
-      "popularity": 5.9565,
-      "releaseDate": "1971-07-16",
-      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
-    },
     "tmdb:97": {
       "key": "tmdb:97",
       "title": "Tron",
@@ -141,6 +99,20 @@
       "releaseDate": "2003-09-23",
       "overview": "A comic frenzy filled with sex, music, science fiction, and all combinations thereof... as well as a dildo-festooned Moby. In an adult video store on Christmas Eve, we join Joe (an owner terrified of his own merchandise), Adam (an employee spouting indignation about everything), and Tina (whose unabashed promiscuity lends itself well to the locale)."
     },
+    "tmdb:843": {
+      "key": "tmdb:843",
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "director": "Wong Kar-Wai",
+      "runtime": 99,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "tmdbId": 843,
+      "popularity": 14.741,
+      "releaseDate": "2000-09-29",
+      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
+    },
     "tmdb:13398": {
       "key": "tmdb:13398",
       "title": "Tokyo Godfathers",
@@ -154,6 +126,34 @@
       "popularity": 5.5472,
       "releaseDate": "2003-12-05",
       "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents."
+    },
+    "tmdb:11830": {
+      "key": "tmdb:11830",
+      "title": "Tampopo",
+      "year": 1985,
+      "director": "Jūzō Itami",
+      "runtime": 115,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
+      "tmdbId": 11830,
+      "popularity": 3.4461,
+      "releaseDate": "1985-11-23",
+      "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
+    },
+    "tmdb:31767": {
+      "key": "tmdb:31767",
+      "title": "The Devils",
+      "year": 1971,
+      "director": "Ken Russell",
+      "runtime": 112,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+      "tmdbId": 31767,
+      "popularity": 5.9565,
+      "releaseDate": "1971-07-16",
+      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
     },
     "tmdb:511": {
       "key": "tmdb:511",
@@ -294,20 +294,6 @@
       "popularity": 0.9756,
       "releaseDate": "1933-11-20",
       "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
-    },
-    "tmdb:364": {
-      "key": "tmdb:364",
-      "title": "Batman Returns",
-      "year": 1992,
-      "director": "Tim Burton",
-      "runtime": 126,
-      "genre": "Action",
-      "poster": "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/7x4SNxO5HWArighxxFeet5sn3il.jpg",
-      "tmdbId": 364,
-      "popularity": 10.5355,
-      "releaseDate": "1992-06-19",
-      "overview": "The monstrous Penguin, who dwells in the sewers beneath Gotham, joins up with corrupt mayoral candidate Max Shreck to topple the Batman once and for all. But when Shreck's timid assistant Selina Kyle finds out, and Shreck tries to kill her, she's transformed into the sexy Catwoman. She teams up with the Penguin and Shreck to destroy Batman, but sparks fly unexpectedly when she confronts the caped crusader."
     },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
@@ -796,19 +782,19 @@
       "releaseDate": "2018-12-03",
       "overview": "Seven snowboarders trek deep into the Cascade Mountains and become desperately lost as they are hunted by a school shooter."
     },
-    "tmdb:44896": {
-      "key": "tmdb:44896",
-      "title": "Rango",
-      "year": 2011,
-      "director": "Gore Verbinski",
-      "runtime": 107,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/A5MP1guV8pbruieG0tnpPIbaJtt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/mOtKQlXdL5J4lwqcSFlkZmgmFeZ.jpg",
-      "tmdbId": 44896,
-      "popularity": 9.7462,
-      "releaseDate": "2011-03-02",
-      "overview": "When Rango, a lost family pet, accidentally winds up in the gritty, gun-slinging Western town of Dirt, the theater-loving lizard suddenly finds himself the newly appointed sheriff. Welcomed as the last hope the town has been waiting for, Rango is forced to play his new role to the hilt and uncover the truth behind a looming water crisis—before his act catches up with him."
+    "tmdb:62": {
+      "key": "tmdb:62",
+      "title": "2001: A Space Odyssey",
+      "year": 1968,
+      "director": "Stanley Kubrick",
+      "runtime": 149,
+      "genre": "Science Fiction",
+      "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "tmdbId": 62,
+      "popularity": 19.1632,
+      "releaseDate": "1968-04-02",
+      "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
     },
     "tmdb:13567": {
       "key": "tmdb:13567",
@@ -963,20 +949,6 @@
       "releaseDate": "2004-10-29",
       "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
     },
-    "tmdb:443033": {
-      "key": "tmdb:443033",
-      "title": "Let the Summer Never Come Again",
-      "year": 2017,
-      "director": "Alexandre Koberidze",
-      "runtime": 202,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/2zvb7FDyk5gjFYYBo1gv2bXEB7k.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/mnAywbvOo7wESrTZV2zGQFh8xf4.jpg",
-      "tmdbId": 443033,
-      "popularity": 0.3386,
-      "releaseDate": "2017-02-15",
-      "overview": "A young man leaves his village to go into the city to audition to enter a dance company. He then is involved in illegal activities such as boxing and sleeping with men for money. Unwillingly, he falls in love with a man and suddenly is accepted in and starts dancing in the company. But his life will turn upside down when his lover goes to war and he returns to his village."
-    },
     "tmdb:198": {
       "key": "tmdb:198",
       "title": "To Be or Not to Be",
@@ -1046,20 +1018,6 @@
       "popularity": 0.9218,
       "releaseDate": "1966-12-26",
       "overview": "A working class teenager comes of age in 1910s rural Sweden, moving through a series of jobs and romances that gradually shape his future."
-    },
-    "tmdb:62": {
-      "key": "tmdb:62",
-      "title": "2001: A Space Odyssey",
-      "year": 1968,
-      "director": "Stanley Kubrick",
-      "runtime": 149,
-      "genre": "Science Fiction",
-      "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "tmdbId": 62,
-      "popularity": 19.1632,
-      "releaseDate": "1968-04-02",
-      "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
     },
     "tmdb:1859": {
       "key": "tmdb:1859",
@@ -1173,6 +1131,20 @@
       "releaseDate": "1971-11-03",
       "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
     },
+    "tmdb:20770": {
+      "key": "tmdb:20770",
+      "title": "But I'm a Cheerleader",
+      "year": 1999,
+      "director": "Jamie Babbit",
+      "runtime": 85,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/88hFUrbqSdcSx7P1nDXVRXpkMoh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/f4ZgIaMpOWd6rewhCfoIIMqWquh.jpg",
+      "tmdbId": 20770,
+      "popularity": 5.2831,
+      "releaseDate": "2000-07-07",
+      "overview": "Megan is an all-American girl. A cheerleader. She has a boyfriend. But Megan doesn't like kissing her boyfriend very much. And she's pretty touchy with her cheerleader friends. Her conservative parents worry that she must be a lesbian and send her off to \"sexual redirection\" school, where she must, with other lesbians and gays learn how to be straight."
+    },
     "tmdb:24276": {
       "key": "tmdb:24276",
       "title": "Matewan",
@@ -1203,75 +1175,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "roxie:2026-12-10:18:10:tmdb:843",
-      "venueId": "roxie",
-      "filmKey": "tmdb:843",
-      "date": "2026-12-10",
-      "time": "18:10",
-      "url": "https://roxie.com/film/new-people-in-the-mood-for-love/",
-      "source": "roxie"
-    },
-    {
-      "id": "bampfa:2026-12-10:18:30:tmdb:443033",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:443033",
-      "date": "2026-12-10",
-      "time": "18:30",
-      "url": "https://bampfa.org/event/let-summer-never-come-again",
-      "format": "DCP",
-      "note": "Georgian Cinema Now: Alexandre Koberidze in Person",
-      "source": "bampfa"
-    },
-    {
-      "id": "balboa:2026-12-10:19:30:tmdb:364",
-      "venueId": "balboa",
-      "filmKey": "tmdb:364",
-      "date": "2026-12-10",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/batman-returns-december-10",
-      "format": "35mm",
-      "note": "Presented on 35mm by",
-      "source": "balboa"
-    },
-    {
-      "id": "castro:2026-12-10:19:30:tmdb:44896",
-      "venueId": "castro",
-      "filmKey": "tmdb:44896",
-      "date": "2026-12-10",
-      "time": "19:30",
-      "url": "https://thecastro.com/events/rango-261210",
-      "note": "MOViES FOR MANiACS and Another Planet Entertainment present",
-      "source": "castro"
-    },
-    {
-      "id": "roxie:2026-12-10:20:20:tmdb:11830",
-      "venueId": "roxie",
-      "filmKey": "tmdb:11830",
-      "date": "2026-12-10",
-      "time": "20:20",
-      "url": "https://roxie.com/film/new-people-tampopo/",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-10:21:00:tmdb:31767",
-      "venueId": "roxie",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-10",
-      "time": "21:00",
-      "url": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-10:21:25:tmdb:31767",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-10",
-      "time": "21:25",
-      "url": "https://thenewparkway.com/movie/the-devils/",
-      "source": "newparkway"
-    },
     {
       "id": "4star:2026-12-11:19:30:tmdb:449576",
       "venueId": "4star",
@@ -2466,6 +2369,16 @@
       "source": "roxie"
     },
     {
+      "id": "newparkway:2027-01-05:18:30:tmdb:20770",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:20770",
+      "date": "2027-01-05",
+      "time": "18:30",
+      "url": "https://thenewparkway.com/movie/but-im-a-cheerleader-weird-queer-movie-night/",
+      "note": "Weird Queer Movie Night",
+      "source": "newparkway"
+    },
+    {
       "id": "alamo:2027-01-05:21:30:tmdb:13570",
       "venueId": "alamo",
       "filmKey": "tmdb:13570",
@@ -2512,31 +2425,33 @@
       "time": "19:30",
       "url": "https://thecastro.com/events/sleepaway-camp-270107",
       "source": "castro"
+    },
+    {
+      "id": "castro:2027-01-08:20:00:tmdb:62",
+      "venueId": "castro",
+      "filmKey": "tmdb:62",
+      "date": "2027-01-08",
+      "time": "20:00",
+      "url": "https://thecastro.com/events/2001-a-space-odyssey-270108",
+      "source": "castro"
     }
   ],
   "festivals": [
     {
       "key": "fest:balboa:ahith fest 2026",
-      "name": "AHITH Fest 2026",
+      "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-11",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-unsavory-elements",
-      "showtimes": 18,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-ripple-in-a-pond-of-blood",
+      "showtimes": 17,
       "sample": [
-        "Unsavory Elements + 2 Short Films",
         "Ripple in a Pond of Blood + 1 Short Film",
         "Variations on Violence + 1 Short Film",
-        "Homebody + 1 Short Film"
+        "Homebody + 1 Short Film",
+        "Short Film Collection Six"
       ],
       "programme": [
-        {
-          "date": "2026-12-10",
-          "time": "18:45",
-          "title": "Unsavory Elements + 2 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-unsavory-elements",
-          "note": "+ 2 Short Films"
-        },
         {
           "date": "2026-12-11",
           "time": "18:15",
