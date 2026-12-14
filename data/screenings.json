@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:00:16.583Z",
+  "generatedAt": "2026-12-14T04:03:41.994Z",
   "films": {
     "tmdb:627110": {
       "key": "tmdb:627110",
@@ -949,33 +949,6 @@
       "releaseDate": "2004-10-29",
       "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
     },
-    "tmdb:445620": {
-      "key": "tmdb:445620",
-      "title": "Gallery",
-      "year": 1971,
-      "director": "Ken Rudolph",
-      "runtime": 7,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/efK0uFgsyJiczKu0btGABdAC4VC.jpg",
-      "tmdbId": 445620,
-      "popularity": 0.2553,
-      "releaseDate": "1971-01-01",
-      "overview": "A film mosaic of 2000 rapid-fire images that highlights of the best in Western art, with music by Wendy Carlos."
-    },
-    "tmdb:17077": {
-      "key": "tmdb:17077",
-      "title": "Everlasting Moments",
-      "year": 2008,
-      "director": "Jan Troell",
-      "runtime": 131,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/2gdlWWktx5s5x1KEIBK9IOD083N.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/btlEOyb3XB9lVYkJmv0RNnWtVrS.jpg",
-      "tmdbId": 17077,
-      "popularity": 1.0861,
-      "releaseDate": "2008-09-24",
-      "overview": "In a time of social change and unrest, war and poverty, a young working class woman, Maria, wins a camera in a lottery. The decision to keep it alters her whole life."
-    },
     "tmdb:10436": {
       "key": "tmdb:10436",
       "title": "The Age of Innocence",
@@ -1102,6 +1075,34 @@
       "releaseDate": "1929-11-19",
       "overview": "The queen of mythical Sylvania marries a courtier, who finds his new life unsatisfying"
     },
+    "tmdb:40732": {
+      "key": "tmdb:40732",
+      "title": "The Emigrants",
+      "year": 1971,
+      "director": "Jan Troell",
+      "runtime": 191,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/7k8FjLqqfZIgsVzo8jT8v58mbma.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/1DtGBns1occ4yaUmPwyTqiMdRmr.jpg",
+      "tmdbId": 40732,
+      "popularity": 1.3781,
+      "releaseDate": "1971-03-08",
+      "overview": "Karl and Kristina Nilsson work on a farm in a cold and desolate area of 19th century rural Sweden. Growing privations, combined with increasing social and religious persecution, motivate the Nilssons and many of their neighbors to strike out for the United States. Following a treacherous ocean crossing and an equally grueling land passage, the emigrants find themselves in seemingly idyllic Minnesota."
+    },
+    "tmdb:19": {
+      "key": "tmdb:19",
+      "title": "Metropolis",
+      "year": 1927,
+      "director": "Fritz Lang",
+      "runtime": 148,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+      "tmdbId": 19,
+      "popularity": 7.275,
+      "releaseDate": "1927-01-10",
+      "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences."
+    },
     "tmdb:15196": {
       "key": "tmdb:15196",
       "title": "Clue",
@@ -1172,6 +1173,20 @@
       "releaseDate": "2000-07-07",
       "overview": "Megan is an all-American girl. A cheerleader. She has a boyfriend. But Megan doesn't like kissing her boyfriend very much. And she's pretty touchy with her cheerleader friends. Her conservative parents worry that she must be a lesbian and send her off to \"sexual redirection\" school, where she must, with other lesbians and gays learn how to be straight."
     },
+    "tmdb:10830": {
+      "key": "tmdb:10830",
+      "title": "Matilda",
+      "year": 1996,
+      "director": "Danny DeVito",
+      "runtime": 98,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/wYoDpWInsBEVSmWStnRH06ddoyk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/t3HVA7XdVnQneMjI5hYjEhXmHY3.jpg",
+      "tmdbId": 10830,
+      "popularity": 12.6742,
+      "releaseDate": "1996-08-02",
+      "overview": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her."
+    },
     "tmdb:11216": {
       "key": "tmdb:11216",
       "title": "Cinema Paradiso",
@@ -1185,49 +1200,22 @@
       "popularity": 12.5067,
       "releaseDate": "1988-11-17",
       "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist."
+    },
+    "tmdb:445620": {
+      "key": "tmdb:445620",
+      "title": "Gallery",
+      "year": 1971,
+      "director": "Ken Rudolph",
+      "runtime": 7,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/efK0uFgsyJiczKu0btGABdAC4VC.jpg",
+      "tmdbId": 445620,
+      "popularity": 0.2553,
+      "releaseDate": "1971-01-01",
+      "overview": "A film mosaic of 2000 rapid-fire images that highlights of the best in Western art, with music by Wendy Carlos."
     }
   },
   "screenings": [
-    {
-      "id": "bampfa:2026-12-12:18:00:tmdb:17077",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:17077",
-      "date": "2026-12-12",
-      "time": "18:00",
-      "url": "https://bampfa.org/event/everlasting-moments",
-      "format": "DCP",
-      "note": "Everlasting Moments: The Cinema of Jan Troell · Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "roxie:2026-12-12:18:40:tmdb:627110",
-      "venueId": "roxie",
-      "filmKey": "tmdb:627110",
-      "date": "2026-12-12",
-      "time": "18:40",
-      "url": "https://roxie.com/film/new-people-rex-a-dinosaurs-story/",
-      "source": "roxie"
-    },
-    {
-      "id": "4star:2026-12-12:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-june-mcdoom",
-      "note": "Throwin’ Bo’s presents:",
-      "source": "4star"
-    },
-    {
-      "id": "alamo:2026-12-13:12:30:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-13",
-      "time": "12:30",
-      "url": "https://drafthouse.com/sf/show/movie-party-elf-movie-party-sing-along?cinemaId=0801&sessionId=83873",
-      "note": "Movie Parties · Sing-Along Movie Party · Sing loud for all to hear at our ELF Sing-Along Movie Party.",
-      "source": "alamo"
-    },
     {
       "id": "roxie:2026-12-13:13:00:tmdb:627110",
       "venueId": "roxie",
@@ -1236,15 +1224,6 @@
       "time": "13:00",
       "url": "https://roxie.com/film/new-people-rex-a-dinosaurs-story/",
       "source": "roxie"
-    },
-    {
-      "id": "ata:2026-12-13:14:00:tmdb:445620",
-      "venueId": "ata",
-      "filmKey": "tmdb:445620",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "url": "https://www.atasite.org/event/gallery-undercommons-archive/",
-      "source": "ata"
     },
     {
       "id": "bampfa:2026-12-13:14:00:tmdb:10436",
@@ -1256,6 +1235,15 @@
       "format": "4K",
       "note": "Martin Scorsese Pictures · 4K Digital Restoration",
       "source": "bampfa"
+    },
+    {
+      "id": "ata:2026-12-13:14:00:tmdb:445620",
+      "venueId": "ata",
+      "filmKey": "tmdb:445620",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "url": "https://www.atasite.org/event/gallery-undercommons-archive/",
+      "source": "ata"
     },
     {
       "id": "roxie:2026-12-13:15:00:tmdb:224",
@@ -1275,16 +1263,6 @@
       "time": "15:20",
       "url": "https://roxie.com/film/new-people-merry-christmas-mr-lawrence/",
       "source": "roxie"
-    },
-    {
-      "id": "alamo:2026-12-13:15:30:tmdb:9587",
-      "venueId": "alamo",
-      "filmKey": "tmdb:9587",
-      "date": "2026-12-13",
-      "time": "15:30",
-      "url": "https://drafthouse.com/sf/show/sad-girl-cinema-club-little-women-2019?cinemaId=0801&sessionId=83874",
-      "note": "Sad Girl Cinema Club · Gerwig’s adaptation of a childhood classic is picture perfect for the holidays",
-      "source": "alamo"
     },
     {
       "id": "newparkway:2026-12-13:16:45:tmdb:15196",
@@ -1315,15 +1293,6 @@
       "url": "https://roxie.com/film/end-of-the-century-the-story-of-the-ramones-4k-restoration/",
       "format": "4K",
       "source": "roxie"
-    },
-    {
-      "id": "alamo:2026-12-13:18:00:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=84970",
-      "source": "alamo"
     },
     {
       "id": "4star:2026-12-13:20:00:tmdb:98096",
@@ -2445,45 +2414,75 @@
       "time": "20:00",
       "url": "https://thecastro.com/events/chicago-270109",
       "source": "castro"
+    },
+    {
+      "id": "newparkway:2027-01-10:10:00:tmdb:10830",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:10830",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "url": "https://thenewparkway.com/movie/matilda/",
+      "source": "newparkway"
+    },
+    {
+      "id": "bampfa:2027-01-10:13:00:tmdb:40732",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:40732",
+      "date": "2027-01-10",
+      "time": "13:00",
+      "url": "https://bampfa.org/event/emigrants",
+      "format": "4K",
+      "note": "Everlasting Moments: The Cinema of Jan Troell · 4K Digital Restoration",
+      "source": "bampfa"
+    },
+    {
+      "id": "bampfa:2027-01-10:17:00:tmdb:19",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:19",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "url": "https://bampfa.org/event/metropolis",
+      "format": "DCP",
+      "note": "RoboCoup: Cinema Envisions the Future · The Complete Version Also screens on Friday, January 22 (with an introduction).",
+      "source": "bampfa"
     }
   ],
   "festivals": [
     {
-      "key": "fest:balboa:ahith fest 2026",
-      "name": "AHITH FEST 2026",
-      "venueId": "balboa",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-short-films-8",
-      "showtimes": 12,
+      "key": "fest:roxie:14th annual festival",
+      "name": "14th Annual Festival",
+      "venueId": "roxie",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "url": "https://roxie.com/film/14th-festival-of-the-moving-image/",
+      "showtimes": 1,
       "sample": [
-        "Short Film Collection Eight",
-        "Sleepaway Camp + 1 Short Film (Presented on VHS by Warped VHS & Basement VHS)",
-        "Short Film Collection Nine",
-        "Short Film Collection Ten"
+        "of the Moving Image"
       ],
       "programme": [
         {
-          "date": "2026-12-12",
-          "time": "14:00",
-          "title": "Short Film Collection Eight",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-short-films-8",
-          "note": "A diverse collection of non-Feature films from varied genres."
-        },
-        {
-          "date": "2026-12-12",
-          "time": "21:45",
-          "title": "Sleepaway Camp + 1 Short Film (Presented on VHS by Warped VHS & Basement VHS)",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-sleepaway-camp",
-          "note": "SPECIAL EVENT – PHYSICAL MEDIA MARKETPLACE!"
-        },
-        {
           "date": "2026-12-13",
-          "time": "10:15",
-          "title": "Short Film Collection Nine",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-short-films-9",
-          "note": "A diverse collection of non-Feature films from varied genres."
-        },
+          "time": "12:00",
+          "title": "of the Moving Image",
+          "url": "https://roxie.com/film/14th-festival-of-the-moving-image/"
+        }
+      ]
+    },
+    {
+      "key": "fest:balboa:ahith fest 2026",
+      "name": "AHITH FEST 2026",
+      "venueId": "balboa",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-17",
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-short-films-10",
+      "showtimes": 9,
+      "sample": [
+        "Short Film Collection Ten",
+        "For Matilda + 1 Short Film",
+        "The Red-Eyed Monster + 3 Short Films",
+        "Blood Secret + 2 Short Films"
+      ],
+      "programme": [
         {
           "date": "2026-12-13",
           "time": "12:30",
@@ -2553,22 +2552,15 @@
       "key": "fest:balboa:another hole in the head 2026",
       "name": "Another Hole in the Head 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-12",
+      "startDate": "2026-12-13",
       "endDate": "2026-12-13",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein",
-      "showtimes": 3,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-haunting-of-pennhurst",
+      "showtimes": 2,
       "sample": [
-        "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
         "AHITH FEST 2026: The Haunting of Pennhurst",
         "AHITH FEST 2026: The King of Black Goo"
       ],
       "programme": [
-        {
-          "date": "2026-12-12",
-          "time": "18:45",
-          "title": "AHITH FEST 2026: Frankenstein (W/ Live Score by Sleepbomb)",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein"
-        },
         {
           "date": "2026-12-13",
           "time": "15:00",
@@ -2580,26 +2572,6 @@
           "time": "20:00",
           "title": "AHITH FEST 2026: The King of Black Goo",
           "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-king-of-black-goo"
-        }
-      ]
-    },
-    {
-      "key": "fest:roxie:14th annual festival",
-      "name": "14th Annual Festival",
-      "venueId": "roxie",
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "url": "https://roxie.com/film/14th-festival-of-the-moving-image/",
-      "showtimes": 1,
-      "sample": [
-        "of the Moving Image"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-13",
-          "time": "12:00",
-          "title": "of the Moving Image",
-          "url": "https://roxie.com/film/14th-festival-of-the-moving-image/"
         }
       ]
     },
