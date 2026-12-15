@@ -1,33 +1,19 @@
 {
-  "generatedAt": "2026-12-14T04:03:41.994Z",
+  "generatedAt": "2026-12-15T10:24:40.048Z",
   "films": {
-    "tmdb:627110": {
-      "key": "tmdb:627110",
-      "title": "Rex: A Dinosaur's Story",
-      "year": 1993,
-      "director": "Haruki Kadokawa",
-      "runtime": 106,
-      "genre": "Family",
-      "poster": "https://image.tmdb.org/t/p/w500/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/AsuFYXE29KwC9csN6BicWRK0xDa.jpg",
-      "tmdbId": 627110,
-      "popularity": 1.0415,
-      "releaseDate": "1993-07-03",
-      "overview": "A young girl befriends an infant T-rex after her paleontologist father nurtures a lair of lost dinosaur eggs."
-    },
-    "tmdb:224": {
-      "key": "tmdb:224",
-      "title": "Man of Marble",
-      "year": 1977,
-      "director": "Andrzej Wajda",
-      "runtime": 153,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/dQWfBHQmdQbcUAeyr0VS1j19uto.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/36zif7dloaMlMUzrIW5xf1ymqV2.jpg",
-      "tmdbId": 224,
-      "popularity": 0.8856,
-      "releaseDate": "1977-02-25",
-      "overview": "A young Polish filmmaker sets out to find out what happened to Mateusz Birkut, a bricklayer who became a propaganda hero in the 1950s but later fell out of favor and disappeared."
+    "tmdb:253114": {
+      "key": "tmdb:253114",
+      "title": "Alien Sex Party",
+      "year": 2001,
+      "director": "Paul Sanchez IV",
+      "runtime": 86,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/9lkfUJeuiNZWfBpQpnNzDyAXAQa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/51v4nkVVtpnhNjQa5lOkg5FJxxp.jpg",
+      "tmdbId": 253114,
+      "popularity": 0.4436,
+      "releaseDate": "2003-09-23",
+      "overview": "A comic frenzy filled with sex, music, science fiction, and all combinations thereof... as well as a dildo-festooned Moby. In an adult video store on Christmas Eve, we join Joe (an owner terrified of his own merchandise), Adam (an employee spouting indignation about everything), and Tina (whose unabashed promiscuity lends itself well to the locale)."
     },
     "tmdb:11948": {
       "key": "tmdb:11948",
@@ -42,48 +28,6 @@
       "popularity": 4.5273,
       "releaseDate": "1983-05-28",
       "overview": "Island of Java, 1942, during World War II. British Major Jack Celliers arrives at a Japanese prison camp, run by the strict Captain Yonoi. Colonel John Lawrence, who has a profound knowledge of Japanese culture, and Sergeant Hara, brutal and simpleton, will witness the struggle of wills between two men from very different backgrounds who are tragically destined to clash."
-    },
-    "tmdb:16301": {
-      "key": "tmdb:16301",
-      "title": "End of the Century: The Story of the Ramones",
-      "year": 2003,
-      "director": "Michael Gramaglia, Jim Fields",
-      "runtime": 110,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/pqoZkkOVWE5f0H8jnrFRc7KAHs7.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/lnGcVQGBdSywCX4nmqXo3upk9mZ.jpg",
-      "tmdbId": 16301,
-      "popularity": 1.0038,
-      "releaseDate": "2003-01-19",
-      "overview": "A years-in-the-making documentary on the legendary punk band the Ramones. Through a mixture of archival footage, archival and new interviews with all members of the band's various lineups, and new interviews with a number of their contemporaries, the film traces the peaks and valleys the band experienced over the course of its 20-plus year career before disbanding in 1995."
-    },
-    "tmdb:1596296": {
-      "key": "tmdb:1596296",
-      "title": "The History of Concrete",
-      "year": 2026,
-      "director": "John Wilson",
-      "runtime": 101,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
-      "tmdbId": 1596296,
-      "popularity": 2.7675,
-      "releaseDate": "2026-09-18",
-      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
-    },
-    "tmdb:253114": {
-      "key": "tmdb:253114",
-      "title": "Alien Sex Party",
-      "year": 2001,
-      "director": "Paul Sanchez IV",
-      "runtime": 86,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/9lkfUJeuiNZWfBpQpnNzDyAXAQa.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/51v4nkVVtpnhNjQa5lOkg5FJxxp.jpg",
-      "tmdbId": 253114,
-      "popularity": 0.4436,
-      "releaseDate": "2003-09-23",
-      "overview": "A comic frenzy filled with sex, music, science fiction, and all combinations thereof... as well as a dildo-festooned Moby. In an adult video store on Christmas Eve, we join Joe (an owner terrified of his own merchandise), Adam (an employee spouting indignation about everything), and Tina (whose unabashed promiscuity lends itself well to the locale)."
     },
     "tmdb:843": {
       "key": "tmdb:843",
@@ -141,6 +85,20 @@
       "releaseDate": "1971-07-16",
       "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
     },
+    "tmdb:627110": {
+      "key": "tmdb:627110",
+      "title": "Rex: A Dinosaur's Story",
+      "year": 1993,
+      "director": "Haruki Kadokawa",
+      "runtime": 106,
+      "genre": "Family",
+      "poster": "https://image.tmdb.org/t/p/w500/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/AsuFYXE29KwC9csN6BicWRK0xDa.jpg",
+      "tmdbId": 627110,
+      "popularity": 1.0415,
+      "releaseDate": "1993-07-03",
+      "overview": "A young girl befriends an infant T-rex after her paleontologist father nurtures a lair of lost dinosaur eggs."
+    },
     "tmdb:511": {
       "key": "tmdb:511",
       "title": "The Promised Land",
@@ -182,6 +140,20 @@
       "popularity": 8.9344,
       "releaseDate": "1983-11-18",
       "overview": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s."
+    },
+    "tmdb:1596296": {
+      "key": "tmdb:1596296",
+      "title": "The History of Concrete",
+      "year": 2026,
+      "director": "John Wilson",
+      "runtime": 101,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
+      "tmdbId": 1596296,
+      "popularity": 2.7675,
+      "releaseDate": "2026-09-18",
+      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
     },
     "tmdb:258480": {
       "key": "tmdb:258480",
@@ -505,6 +477,20 @@
       "releaseDate": "1989-07-12",
       "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
     },
+    "tmdb:582913": {
+      "key": "tmdb:582913",
+      "title": "The Room",
+      "year": 2019,
+      "director": "Christian Volckman",
+      "runtime": 99,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/bWyQwZziHh1DK9F59eqahZD8Upc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/snbRXbkzEpc35mFDlwUg41cN8aw.jpg",
+      "tmdbId": 582913,
+      "popularity": 6.0879,
+      "releaseDate": "2019-09-12",
+      "overview": "Kate and Matt discover that a part of their house can grant wishes. In the wake of two miscarriages, what they want most is a child."
+    },
     "tmdb:5255": {
       "key": "tmdb:5255",
       "title": "The Polar Express",
@@ -602,6 +588,20 @@
       "popularity": 1.1816,
       "releaseDate": "2019-09-12",
       "overview": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose."
+    },
+    "tmdb:209149": {
+      "key": "tmdb:209149",
+      "title": "National Theatre Live: The Audience",
+      "year": 2013,
+      "director": "Robin Lough, Stephen Daldry",
+      "runtime": 142,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/y1THAHoetH37D5idA1ta062nmOe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/qC1H8Yq1rUvScwE5SoBFSuzsfVo.jpg",
+      "tmdbId": 209149,
+      "popularity": 1.2059,
+      "releaseDate": "2013-06-12",
+      "overview": "For sixty years, Elizabeth II has met each of her twelve Prime Ministers in a weekly audience at Buckingham Palace, a meeting like no other in British public life, it is private."
     },
     "tmdb:98096": {
       "key": "tmdb:98096",
@@ -796,6 +796,20 @@
       "releaseDate": "2021-12-10",
       "overview": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry."
     },
+    "tmdb:13785": {
+      "key": "tmdb:13785",
+      "title": "Best in Show",
+      "year": 2000,
+      "director": "Christopher Guest",
+      "runtime": 90,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/qkYBCMN26SxkQww4gLxUXQm5vr4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/itVxHnmzMJbfHhX3rbzCuyI9mfB.jpg",
+      "tmdbId": 13785,
+      "popularity": 3.671,
+      "releaseDate": "2000-09-29",
+      "overview": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly one of the greatest events of their lives -- the Mayflower Dog Show. The canine contestants and their owners are as wondrously diverse as the great country that has bred them."
+    },
     "tmdb:1599181": {
       "key": "tmdb:1599181",
       "title": "Chronovisor",
@@ -851,6 +865,48 @@
       "releaseDate": "1996-12-13",
       "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
     },
+    "tmdb:10494": {
+      "key": "tmdb:10494",
+      "title": "Perfect Blue",
+      "year": 1997,
+      "director": "Satoshi Kon",
+      "runtime": 81,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
+      "tmdbId": 10494,
+      "popularity": 17.6221,
+      "releaseDate": "1998-02-28",
+      "overview": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
+    },
+    "tmdb:22244": {
+      "key": "tmdb:22244",
+      "title": "Society",
+      "year": 1989,
+      "director": "Brian Yuzna",
+      "runtime": 100,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/8Yg51sD6loLBYIlUcMDCO0bUGSh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/cIpD6PGtCRG3ynaaBWZmf5cw8C5.jpg",
+      "tmdbId": 22244,
+      "popularity": 2.8297,
+      "releaseDate": "1990-03-30",
+      "overview": "Bill Whitney is worried that he is different to his sister and parents. They mix with other upper-class people while Bill is more down to earth. Even his girlfriend seems a bit odd. All is revealed when Bill returns home to find a party in full swing."
+    },
+    "tmdb:12528": {
+      "key": "tmdb:12528",
+      "title": "Southern Comfort",
+      "year": 1981,
+      "director": "Walter Hill",
+      "runtime": 106,
+      "genre": "Thriller",
+      "poster": "https://image.tmdb.org/t/p/w500/nBPOcxiqc0PsG7Hz58JxSUN5BF0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/1pXco8EiCGtYyBZuNSQIu6980lf.jpg",
+      "tmdbId": 12528,
+      "popularity": 2.8346,
+      "releaseDate": "1981-09-24",
+      "overview": "A squad of National Guards on an isolated weekend exercise in the Louisiana swamp must fight for their lives when they anger local Cajuns by stealing their canoes. Without live ammunition and in a strange country, their experience begins to mirror the Vietnam experience."
+    },
     "tmdb:14746": {
       "key": "tmdb:14746",
       "title": "Streets of Fire",
@@ -864,6 +920,20 @@
       "popularity": 3.0169,
       "releaseDate": "1984-06-01",
       "overview": "Raven Shaddock and his gang of merciless biker friends kidnap rock singer Ellen Aim. Ellen's former lover, soldier-for-hire Tom Cody, happens to be passing through town on a visit. In an attempt to save his star act, Ellen's manager hires Tom to rescue her. Along with a former soldier, they battle through dangerous cityscapes, determined to get Ellen back."
+    },
+    "tmdb:27324": {
+      "key": "tmdb:27324",
+      "title": "Pulse",
+      "year": 2001,
+      "director": "Kiyoshi Kurosawa",
+      "runtime": 119,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/c3zEimDraIyMSasPMGDaNOrhnzn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ylQUBfAfcrQUxjWYUIjmPXvlcD1.jpg",
+      "tmdbId": 27324,
+      "popularity": 4.4961,
+      "releaseDate": "2001-02-03",
+      "overview": "In the immense city of Tokyo, the darkness of the afterlife lures some of its inhabitants desperately trying to escape the sadness and isolation of the modern world."
     },
     "tmdb:13570": {
       "key": "tmdb:13570",
@@ -948,34 +1018,6 @@
       "popularity": 7.3919,
       "releaseDate": "2004-10-29",
       "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
-    },
-    "tmdb:10436": {
-      "key": "tmdb:10436",
-      "title": "The Age of Innocence",
-      "year": 1993,
-      "director": "Martin Scorsese",
-      "runtime": 138,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/5Tuyt26v7qNR8Cl3m7ZRx36rduf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/jha4hsGYlxPSsZC2AL35PJNW3o5.jpg",
-      "tmdbId": 10436,
-      "popularity": 3.4852,
-      "releaseDate": "1993-09-10",
-      "overview": "In 19th century New York high society, a young lawyer falls in love with a woman separated from her husband, while he is engaged to the woman's cousin."
-    },
-    "tmdb:195": {
-      "key": "tmdb:195",
-      "title": "Trouble in Paradise",
-      "year": 1932,
-      "director": "Ernst Lubitsch",
-      "runtime": 83,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/FBxuoLRD3Biyul14unT5m3PYNS.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8xFIubJoxyidKaGjO1dc0btC9e7.jpg",
-      "tmdbId": 195,
-      "popularity": 1.6768,
-      "releaseDate": "1932-10-30",
-      "overview": "Thief Gaston Monescu and pickpocket Lily are partners in crime and love. Working for perfume company executive Mariette Colet, the two crooks decide to combine their criminal talents to rob their employer. Under the alias of Monsieur Laval, Gaston uses his position as Mariette's personal secretary to become closer to her. However, he takes things too far when he actually falls in love with Mariette, and has to choose between her and Lily."
     },
     "tmdb:9646": {
       "key": "tmdb:9646",
@@ -1103,20 +1145,6 @@
       "releaseDate": "1927-01-10",
       "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences."
     },
-    "tmdb:15196": {
-      "key": "tmdb:15196",
-      "title": "Clue",
-      "year": 1985,
-      "director": "Jonathan Lynn",
-      "runtime": 94,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/aRxbYOYHS8T73nzR8hsLousoplR.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/rsclb1vtH6IkxmVBuCC37biEBT.jpg",
-      "tmdbId": 15196,
-      "popularity": 9.2786,
-      "releaseDate": "1985-12-13",
-      "overview": "Clue finds six colorful dinner guests gathered at the mansion of their host, Mr. Boddy -- who turns up dead after his secret is exposed: He was blackmailing all of them. With the killer among them, the guests and Boddy's chatty butler must suss out the culprit before the body count rises."
-    },
     "tmdb:810": {
       "key": "tmdb:810",
       "title": "Shrek the Third",
@@ -1187,6 +1215,20 @@
       "releaseDate": "1996-08-02",
       "overview": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her."
     },
+    "tmdb:1378": {
+      "key": "tmdb:1378",
+      "title": "Shortbus",
+      "year": 2006,
+      "director": "John Cameron Mitchell",
+      "runtime": 101,
+      "genre": "Romance",
+      "poster": "https://image.tmdb.org/t/p/w500/s8QBrWgpZpYrySSyTQ0xbFLPKrS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/a9VOWosINcLNJQb3hNZAqEShVTM.jpg",
+      "tmdbId": 1378,
+      "popularity": 6.0695,
+      "releaseDate": "2006-10-04",
+      "overview": "In post-9/11 New York City, an eclectic group of citizens find their lives entangled, personally, romantically, and sexually, at Shortbus, an underground Brooklyn salon infamous for its blend of art, music, politics, and carnality."
+    },
     "tmdb:11216": {
       "key": "tmdb:11216",
       "title": "Cinema Paradiso",
@@ -1200,129 +1242,9 @@
       "popularity": 12.5067,
       "releaseDate": "1988-11-17",
       "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist."
-    },
-    "tmdb:445620": {
-      "key": "tmdb:445620",
-      "title": "Gallery",
-      "year": 1971,
-      "director": "Ken Rudolph",
-      "runtime": 7,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/efK0uFgsyJiczKu0btGABdAC4VC.jpg",
-      "tmdbId": 445620,
-      "popularity": 0.2553,
-      "releaseDate": "1971-01-01",
-      "overview": "A film mosaic of 2000 rapid-fire images that highlights of the best in Western art, with music by Wendy Carlos."
     }
   },
   "screenings": [
-    {
-      "id": "roxie:2026-12-13:13:00:tmdb:627110",
-      "venueId": "roxie",
-      "filmKey": "tmdb:627110",
-      "date": "2026-12-13",
-      "time": "13:00",
-      "url": "https://roxie.com/film/new-people-rex-a-dinosaurs-story/",
-      "source": "roxie"
-    },
-    {
-      "id": "bampfa:2026-12-13:14:00:tmdb:10436",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:10436",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "url": "https://bampfa.org/event/age-innocence",
-      "format": "4K",
-      "note": "Martin Scorsese Pictures · 4K Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "ata:2026-12-13:14:00:tmdb:445620",
-      "venueId": "ata",
-      "filmKey": "tmdb:445620",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "url": "https://www.atasite.org/event/gallery-undercommons-archive/",
-      "source": "ata"
-    },
-    {
-      "id": "roxie:2026-12-13:15:00:tmdb:224",
-      "venueId": "roxie",
-      "filmKey": "tmdb:224",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "url": "https://roxie.com/film/new-people-man-of-marble-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-13:15:20:tmdb:11948",
-      "venueId": "roxie",
-      "filmKey": "tmdb:11948",
-      "date": "2026-12-13",
-      "time": "15:20",
-      "url": "https://roxie.com/film/new-people-merry-christmas-mr-lawrence/",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-13:16:45:tmdb:15196",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:15196",
-      "date": "2026-12-13",
-      "time": "16:45",
-      "url": "https://thenewparkway.com/movie/clue/",
-      "source": "newparkway"
-    },
-    {
-      "id": "bampfa:2026-12-13:17:30:tmdb:195",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:195",
-      "date": "2026-12-13",
-      "time": "17:30",
-      "url": "https://bampfa.org/event/trouble-paradise",
-      "format": "4K",
-      "note": "A Touch of Lubitsch: The Hollywood Years · 4K Digital Restoration Also screens on Saturday, January 30 (with an introduction).",
-      "source": "bampfa"
-    },
-    {
-      "id": "roxie:2026-12-13:17:45:tmdb:16301",
-      "venueId": "roxie",
-      "filmKey": "tmdb:16301",
-      "date": "2026-12-13",
-      "time": "17:45",
-      "url": "https://roxie.com/film/end-of-the-century-the-story-of-the-ramones-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
-      "id": "4star:2026-12-13:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-tracey-nelson",
-      "note": "Throwin’ Bo’s presents:",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-13:20:10:tmdb:1596296",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1596296",
-      "date": "2026-12-13",
-      "time": "20:10",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "source": "roxie"
-    },
-    {
-      "id": "alamo:2026-12-14:19:00:tmdb:345",
-      "venueId": "alamo",
-      "filmKey": "tmdb:345",
-      "date": "2026-12-14",
-      "time": "19:00",
-      "url": "https://drafthouse.com/sf/show/queer-film-theory-101-eyes-wide-shut?cinemaId=0801&sessionId=83909",
-      "note": "Queer Film Theory 101 · Cruise and Kidman ask, \"Why did I get married?\" in Kubrick's chilly final opus",
-      "source": "alamo"
-    },
     {
       "id": "vogue:2026-12-15:16:30:tmdb:5255",
       "venueId": "vogue",
@@ -1833,6 +1755,15 @@
       "source": "4star"
     },
     {
+      "id": "roxie:2026-12-20:20:00:tmdb:1596296",
+      "venueId": "roxie",
+      "filmKey": "tmdb:1596296",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "url": "https://roxie.com/film/the-history-of-concrete/",
+      "source": "roxie"
+    },
+    {
       "id": "4star:2026-12-21:17:15:tmdb:10437",
       "venueId": "4star",
       "filmKey": "tmdb:10437",
@@ -1908,6 +1839,15 @@
       "source": "newparkway"
     },
     {
+      "id": "newparkway:2026-12-22:14:55:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-22",
+      "time": "14:55",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
+    },
+    {
       "id": "roxie:2026-12-22:18:00:tmdb:10437",
       "venueId": "roxie",
       "filmKey": "tmdb:10437",
@@ -1915,6 +1855,15 @@
       "time": "18:00",
       "url": "https://roxie.com/film/the-muppet-christmas-carol/",
       "source": "roxie"
+    },
+    {
+      "id": "alamo:2026-12-22:19:00:tmdb:10719",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85128",
+      "source": "alamo"
     },
     {
       "id": "balboa:2026-12-22:19:00:tmdb:296100",
@@ -1982,6 +1931,15 @@
       "source": "newparkway"
     },
     {
+      "id": "alamo:2026-12-23:18:45:tmdb:10719",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-23",
+      "time": "18:45",
+      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85133",
+      "source": "alamo"
+    },
+    {
       "id": "balboa:2026-12-23:19:00:tmdb:1585",
       "venueId": "balboa",
       "filmKey": "tmdb:1585",
@@ -2010,6 +1968,15 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/rex",
       "note": "TRASH & TREASURES presents:",
       "source": "4star"
+    },
+    {
+      "id": "alamo:2026-12-24:15:20:tmdb:10719",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-24",
+      "time": "15:20",
+      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85134",
+      "source": "alamo"
     },
     {
       "id": "4star:2026-12-24:16:15:tmdb:13187",
@@ -2167,6 +2134,26 @@
       "source": "alamo"
     },
     {
+      "id": "roxie:2026-12-28:21:00:tmdb:31767",
+      "venueId": "roxie",
+      "filmKey": "tmdb:31767",
+      "date": "2026-12-28",
+      "time": "21:00",
+      "url": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/",
+      "format": "4K",
+      "source": "roxie"
+    },
+    {
+      "id": "roxie:2026-12-29:18:00:tmdb:9300",
+      "venueId": "roxie",
+      "filmKey": "tmdb:9300",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "url": "https://roxie.com/film/orlando-35mm/",
+      "format": "35mm",
+      "source": "roxie"
+    },
+    {
       "id": "newparkway:2026-12-29:19:00:tmdb:9430",
       "venueId": "newparkway",
       "filmKey": "tmdb:9430",
@@ -2282,12 +2269,50 @@
       "source": "alamo"
     },
     {
+      "id": "balboa:2027-01-02:23:00:tmdb:582913",
+      "venueId": "balboa",
+      "filmKey": "tmdb:582913",
+      "date": "2027-01-02",
+      "time": "23:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/the-room-january-2",
+      "source": "balboa"
+    },
+    {
+      "id": "alamo:2027-01-03:16:00:tmdb:13785",
+      "venueId": "alamo",
+      "filmKey": "tmdb:13785",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85014",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-03:18:45:tmdb:10494",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10494",
+      "date": "2027-01-03",
+      "time": "18:45",
+      "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85015",
+      "note": "SUBTITLED",
+      "source": "alamo"
+    },
+    {
       "id": "alamo:2027-01-04:18:45:tmdb:11474",
       "venueId": "alamo",
       "filmKey": "tmdb:11474",
       "date": "2027-01-04",
       "time": "18:45",
       "url": "https://drafthouse.com/sf/show/the-warriors?cinemaId=0801&sessionId=85019",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-04:21:30:tmdb:10494",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10494",
+      "date": "2027-01-04",
+      "time": "21:30",
+      "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85018",
+      "note": "SUBTITLED",
       "source": "alamo"
     },
     {
@@ -2445,65 +2470,72 @@
       "format": "DCP",
       "note": "RoboCoup: Cinema Envisions the Future · The Complete Version Also screens on Friday, January 22 (with an introduction).",
       "source": "bampfa"
+    },
+    {
+      "id": "alamo:2027-01-11:18:45:tmdb:12528",
+      "venueId": "alamo",
+      "filmKey": "tmdb:12528",
+      "date": "2027-01-11",
+      "time": "18:45",
+      "url": "https://drafthouse.com/sf/show/southern-comfort?cinemaId=0801&sessionId=85027",
+      "source": "alamo"
+    },
+    {
+      "id": "vogue:2027-01-11:19:00:tmdb:209149",
+      "venueId": "vogue",
+      "filmKey": "tmdb:209149",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "url": "https://voguemovies.com/calendar-of-events/national-theatre-live-the-audience-january-11",
+      "source": "vogue"
+    },
+    {
+      "id": "alamo:2027-01-12:18:30:tmdb:22244",
+      "venueId": "alamo",
+      "filmKey": "tmdb:22244",
+      "date": "2027-01-12",
+      "time": "18:30",
+      "url": "https://drafthouse.com/sf/show/society?cinemaId=0801&sessionId=85037",
+      "source": "alamo"
+    },
+    {
+      "id": "newparkway:2027-01-12:18:30:tmdb:1378",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1378",
+      "date": "2027-01-12",
+      "time": "18:30",
+      "url": "https://thenewparkway.com/movie/shortbus-weird-queer-movie-night/",
+      "note": "Weird Queer Movie Night",
+      "source": "newparkway"
+    },
+    {
+      "id": "alamo:2027-01-12:21:20:tmdb:27324",
+      "venueId": "alamo",
+      "filmKey": "tmdb:27324",
+      "date": "2027-01-12",
+      "time": "21:20",
+      "url": "https://drafthouse.com/sf/show/terror-tuesday-pulse-2001?cinemaId=0801&sessionId=85038",
+      "format": "35mm",
+      "note": "Terror Tuesday · Essential Y2K J-Horror",
+      "source": "alamo"
     }
   ],
   "festivals": [
     {
-      "key": "fest:roxie:14th annual festival",
-      "name": "14th Annual Festival",
-      "venueId": "roxie",
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "url": "https://roxie.com/film/14th-festival-of-the-moving-image/",
-      "showtimes": 1,
-      "sample": [
-        "of the Moving Image"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-13",
-          "time": "12:00",
-          "title": "of the Moving Image",
-          "url": "https://roxie.com/film/14th-festival-of-the-moving-image/"
-        }
-      ]
-    },
-    {
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-15",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-short-films-10",
-      "showtimes": 9,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-blood-secret",
+      "showtimes": 6,
       "sample": [
-        "Short Film Collection Ten",
-        "For Matilda + 1 Short Film",
-        "The Red-Eyed Monster + 3 Short Films",
-        "Blood Secret + 2 Short Films"
+        "Blood Secret + 2 Short Films",
+        "The Day the Earth Stood Still — 75th Anniversary",
+        "Godmother + 3 Short Films",
+        "Friday the 13th Part 2"
       ],
       "programme": [
-        {
-          "date": "2026-12-13",
-          "time": "12:30",
-          "title": "Short Film Collection Ten",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-short-films-10",
-          "note": "A diverse collection of non-Feature films from varied genres."
-        },
-        {
-          "date": "2026-12-13",
-          "time": "17:10",
-          "title": "For Matilda + 1 Short Film",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-for-matilda",
-          "note": "+ 1 Short Film"
-        },
-        {
-          "date": "2026-12-14",
-          "time": "18:30",
-          "title": "The Red-Eyed Monster + 3 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-red-eyed-monster",
-          "note": "+ 3 Short Films"
-        },
         {
           "date": "2026-12-15",
           "time": "18:20",
@@ -2545,33 +2577,6 @@
           "title": "The Texas Chain Saw Massacre – Presented by Warped VHS + 1 Short Film",
           "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-texas-chain-saw-massacre",
           "note": "Before streaming. Before digital. Before horror became polished. There was VHS — and there was Leatherface."
-        }
-      ]
-    },
-    {
-      "key": "fest:balboa:another hole in the head 2026",
-      "name": "Another Hole in the Head 2026",
-      "venueId": "balboa",
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-haunting-of-pennhurst",
-      "showtimes": 2,
-      "sample": [
-        "AHITH FEST 2026: The Haunting of Pennhurst",
-        "AHITH FEST 2026: The King of Black Goo"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-13",
-          "time": "15:00",
-          "title": "AHITH FEST 2026: The Haunting of Pennhurst",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-haunting-of-pennhurst"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "20:00",
-          "title": "AHITH FEST 2026: The King of Black Goo",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-king-of-black-goo"
         }
       ]
     },
