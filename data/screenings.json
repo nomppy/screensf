@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:24:40.048Z",
+  "generatedAt": "2026-12-16T06:11:11.339Z",
   "films": {
     "tmdb:253114": {
       "key": "tmdb:253114",
@@ -140,20 +140,6 @@
       "popularity": 8.9344,
       "releaseDate": "1983-11-18",
       "overview": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s."
-    },
-    "tmdb:1596296": {
-      "key": "tmdb:1596296",
-      "title": "The History of Concrete",
-      "year": 2026,
-      "director": "John Wilson",
-      "runtime": 101,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
-      "tmdbId": 1596296,
-      "popularity": 2.7675,
-      "releaseDate": "2026-09-18",
-      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
     },
     "tmdb:258480": {
       "key": "tmdb:258480",
@@ -1215,6 +1201,20 @@
       "releaseDate": "1996-08-02",
       "overview": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her."
     },
+    "tmdb:11314": {
+      "key": "tmdb:11314",
+      "title": "Koyaanisqatsi",
+      "year": 1982,
+      "director": "Godfrey Reggio",
+      "runtime": 86,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/6zCNciRcob8lwuydVXgq0esla8L.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/g2ULq1sv4rDY7UsLzaiGdb6zjbj.jpg",
+      "tmdbId": 11314,
+      "popularity": 3.0151,
+      "releaseDate": "1983-04-27",
+      "overview": "Takes us to locations all around the US and shows us the heavy toll that modern technology is having on humans and the earth. The visual tone poem contains neither dialogue nor a vocalized narration: its tone is set by the juxtaposition of images and the exceptional music by Philip Glass."
+    },
     "tmdb:1378": {
       "key": "tmdb:1378",
       "title": "Shortbus",
@@ -1490,11 +1490,11 @@
       "source": "roxie"
     },
     {
-      "id": "newparkway:2026-12-18:22:30:tmdb:36685",
+      "id": "newparkway:2026-12-18:22:40:tmdb:36685",
       "venueId": "newparkway",
       "filmKey": "tmdb:36685",
       "date": "2026-12-18",
-      "time": "22:30",
+      "time": "22:40",
       "url": "https://thenewparkway.com/movie/rocky-horror-picture-show/",
       "source": "newparkway"
     },
@@ -1506,15 +1506,6 @@
       "time": "12:15",
       "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-sat",
       "source": "4star"
-    },
-    {
-      "id": "newparkway:2026-12-19:12:40:tmdb:1019939",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-19",
-      "time": "12:40",
-      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
-      "source": "newparkway"
     },
     {
       "id": "roxie:2026-12-19:13:10:tmdb:627110",
@@ -1627,6 +1618,15 @@
       "time": "19:45",
       "url": "https://www.4-star-movies.com/calendar-of-events/meet-me-st-louis-2026-sat",
       "source": "4star"
+    },
+    {
+      "id": "newparkway:2026-12-19:21:55:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-19",
+      "time": "21:55",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
     },
     {
       "id": "4star:2026-12-20:12:15:tmdb:909",
@@ -1755,13 +1755,22 @@
       "source": "4star"
     },
     {
-      "id": "roxie:2026-12-20:20:00:tmdb:1596296",
-      "venueId": "roxie",
-      "filmKey": "tmdb:1596296",
-      "date": "2026-12-20",
-      "time": "20:00",
-      "url": "https://roxie.com/film/the-history-of-concrete/",
-      "source": "roxie"
+      "id": "newparkway:2026-12-21:11:00:tmdb:1585",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1585",
+      "date": "2026-12-21",
+      "time": "11:00",
+      "url": "https://thenewparkway.com/movie/its-a-wonderful-life/",
+      "source": "newparkway"
+    },
+    {
+      "id": "newparkway:2026-12-21:13:40:tmdb:10719",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-21",
+      "time": "13:40",
+      "url": "https://thenewparkway.com/movie/elf/",
+      "source": "newparkway"
     },
     {
       "id": "4star:2026-12-21:17:15:tmdb:10437",
@@ -1904,6 +1913,15 @@
       "source": "4star"
     },
     {
+      "id": "newparkway:2026-12-23:11:15:tmdb:10719",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-23",
+      "time": "11:15",
+      "url": "https://thenewparkway.com/movie/elf/",
+      "source": "newparkway"
+    },
+    {
       "id": "newparkway:2026-12-23:15:00:tmdb:1585",
       "venueId": "newparkway",
       "filmKey": "tmdb:1585",
@@ -1920,15 +1938,6 @@
       "time": "16:30",
       "url": "https://voguemovies.com/calendar-of-events/the-holdovers-december-23",
       "source": "vogue"
-    },
-    {
-      "id": "newparkway:2026-12-23:18:30:tmdb:1019939",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-23",
-      "time": "18:30",
-      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
-      "source": "newparkway"
     },
     {
       "id": "alamo:2026-12-23:18:45:tmdb:10719",
@@ -1948,6 +1957,15 @@
       "url": "https://www.balboamovies.com/calendar-of-events/its-a-wonderful-life-december-23-2026",
       "note": "Arrive early for an hour long gramophone DJ set hosted by Robert Mailer Anderson and free holiday cocktails.",
       "source": "balboa"
+    },
+    {
+      "id": "newparkway:2026-12-23:19:00:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2026-12-23",
+      "time": "19:00",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
     },
     {
       "id": "balboa:2026-12-23:19:30:tmdb:844",
@@ -2066,13 +2084,13 @@
       "source": "balboa"
     },
     {
-      "id": "4star:2026-12-27:12:15:tmdb:1091",
+      "id": "4star:2026-12-27:12:30:tmdb:907",
       "venueId": "4star",
-      "filmKey": "tmdb:1091",
+      "filmKey": "tmdb:907",
       "date": "2026-12-27",
-      "time": "12:15",
-      "url": "https://www.4-star-movies.com/calendar-of-events/the-thing-sun",
-      "note": "Shown as part of our SNOWED IN series, highlighting just a few of our favorite frigid flicks!",
+      "time": "12:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/doctor-zhivago-sat-leha2",
+      "note": "A Love Caught in the Fire of Revolution",
       "source": "4star"
     },
     {
@@ -2085,11 +2103,21 @@
       "source": "roxie"
     },
     {
-      "id": "4star:2026-12-27:14:45:tmdb:275",
+      "id": "4star:2026-12-27:16:45:tmdb:1091",
+      "venueId": "4star",
+      "filmKey": "tmdb:1091",
+      "date": "2026-12-27",
+      "time": "16:45",
+      "url": "https://www.4-star-movies.com/calendar-of-events/the-thing-sun",
+      "note": "Shown as part of our SNOWED IN series, highlighting just a few of our favorite frigid flicks!",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2026-12-27:19:30:tmdb:275",
       "venueId": "4star",
       "filmKey": "tmdb:275",
       "date": "2026-12-27",
-      "time": "14:45",
+      "time": "19:30",
       "url": "https://www.4-star-movies.com/calendar-of-events/fargo-sun",
       "note": "A homespun murder story.",
       "source": "4star"
@@ -2293,7 +2321,7 @@
       "date": "2027-01-03",
       "time": "18:45",
       "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85015",
-      "note": "SUBTITLED",
+      "note": "Subtitled",
       "source": "alamo"
     },
     {
@@ -2312,7 +2340,7 @@
       "date": "2027-01-04",
       "time": "21:30",
       "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85018",
-      "note": "SUBTITLED",
+      "note": "Subtitled",
       "source": "alamo"
     },
     {
@@ -2472,6 +2500,16 @@
       "source": "bampfa"
     },
     {
+      "id": "newparkway:2027-01-10:21:00:tmdb:11314",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:11314",
+      "date": "2027-01-10",
+      "time": "21:00",
+      "url": "https://thenewparkway.com/movie/koyaanisqatsi-party-at-the-parkway/",
+      "note": "Party at the Parkway",
+      "source": "newparkway"
+    },
+    {
       "id": "alamo:2027-01-11:18:45:tmdb:12528",
       "venueId": "alamo",
       "filmKey": "tmdb:12528",
@@ -2584,26 +2622,45 @@
       "key": "fest:alamo:fantastic fest presents",
       "name": "Fantastic Fest Presents",
       "venueId": "alamo",
-      "startDate": "2026-12-15",
+      "startDate": "2026-12-16",
       "endDate": "2026-12-16",
-      "url": "https://drafthouse.com/sf/show/the-spiral?cinemaId=0801&sessionId=84654",
-      "showtimes": 2,
+      "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84958",
+      "showtimes": 1,
       "sample": [
-        "Red Snow",
-        "The Spiral"
+        "Red Snow"
       ],
       "programme": [
-        {
-          "date": "2026-12-15",
-          "time": "15:45",
-          "title": "The Spiral",
-          "url": "https://drafthouse.com/sf/show/the-spiral?cinemaId=0801&sessionId=84654"
-        },
         {
           "date": "2026-12-16",
           "time": "11:15",
           "title": "Red Snow",
           "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84958"
+        }
+      ]
+    },
+    {
+      "key": "fest:roxie:2026 sundance film festival",
+      "name": "2026 Sundance Film Festival",
+      "venueId": "roxie",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/",
+      "showtimes": 2,
+      "sample": [
+        "Short Film Tour"
+      ],
+      "programme": [
+        {
+          "date": "2027-01-01",
+          "time": "18:20",
+          "title": "Short Film Tour",
+          "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "13:00",
+          "title": "Short Film Tour",
+          "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
         }
       ]
     },
