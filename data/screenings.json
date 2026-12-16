@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:11:11.339Z",
+  "generatedAt": "2026-12-16T21:27:58.139Z",
   "films": {
     "tmdb:253114": {
       "key": "tmdb:253114",
@@ -239,20 +239,6 @@
       "releaseDate": "1933-11-20",
       "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
     },
-    "tmdb:1019939": {
-      "key": "tmdb:1019939",
-      "title": "Hundreds of Beavers",
-      "year": 2022,
-      "director": "Mike Cheslik",
-      "runtime": 108,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
-      "tmdbId": 1019939,
-      "popularity": 2.3785,
-      "releaseDate": "2024-01-26",
-      "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
-    },
     "tmdb:82639": {
       "key": "tmdb:82639",
       "title": "Diana Vreeland: The Eye Has to Travel",
@@ -477,19 +463,19 @@
       "releaseDate": "2019-09-12",
       "overview": "Kate and Matt discover that a part of their house can grant wishes. In the wake of two miscarriages, what they want most is a child."
     },
-    "tmdb:5255": {
-      "key": "tmdb:5255",
-      "title": "The Polar Express",
-      "year": 2004,
-      "director": "Robert Zemeckis",
-      "runtime": 100,
-      "genre": "Adventure",
-      "poster": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "tmdbId": 5255,
-      "popularity": 11.2939,
-      "releaseDate": "2004-11-10",
-      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe."
+    "tmdb:3133": {
+      "key": "tmdb:3133",
+      "title": "Badlands",
+      "year": 1973,
+      "director": "Terrence Malick",
+      "runtime": 94,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/z81rBzHNgiNLean2JTGHgxjJ8nq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5rp9Jydh9RxrvVBW2lr27B8NYiT.jpg",
+      "tmdbId": 3133,
+      "popularity": 4.2276,
+      "releaseDate": "1973-10-13",
+      "overview": "An impressionable teenage girl from a dead-end town and her older greaser boyfriend embark on a killing spree in the South Dakota badlands."
     },
     "tmdb:196867": {
       "key": "tmdb:196867",
@@ -1131,6 +1117,20 @@
       "releaseDate": "1927-01-10",
       "overview": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences."
     },
+    "tmdb:31409": {
+      "key": "tmdb:31409",
+      "title": "The Smiling Lieutenant",
+      "year": 1931,
+      "director": "Ernst Lubitsch",
+      "runtime": 89,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/6CiCOw0DYgi2Fjn3Bl8O5AAYH17.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/sHlIQYhuqJnAKDv2Ud3t1BQWDKq.jpg",
+      "tmdbId": 31409,
+      "popularity": 0.7457,
+      "releaseDate": "1931-08-01",
+      "overview": "An amorous lieutenant is forced to marry a socially awkward princess, though he tries to keep his violin-playing girlfriend on the side."
+    },
     "tmdb:810": {
       "key": "tmdb:810",
       "title": "Shrek the Third",
@@ -1159,19 +1159,19 @@
       "releaseDate": "1985-07-26",
       "overview": "The eccentric and childish Pee-wee Herman embarks on a big adventure when his beloved bicycle is stolen. Armed with information from a fortune-teller and a relentless obsession with his prized possession, Pee-wee encounters a host of odd characters and bizarre situations as he treks across the country to recover his bike."
     },
-    "tmdb:14811": {
-      "key": "tmdb:14811",
-      "title": "Fiddler on the Roof",
-      "year": 1971,
-      "director": "Norman Jewison",
-      "runtime": 181,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/qXIv5P7hUroBgn5lLkRcXYe7W4n.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/n1pItGYLcgAh7c0ewjWeXKTjXFT.jpg",
-      "tmdbId": 14811,
-      "popularity": 3.6124,
-      "releaseDate": "1971-11-03",
-      "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
+    "tmdb:1019939": {
+      "key": "tmdb:1019939",
+      "title": "Hundreds of Beavers",
+      "year": 2022,
+      "director": "Mike Cheslik",
+      "runtime": 108,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
+      "tmdbId": 1019939,
+      "popularity": 2.3785,
+      "releaseDate": "2024-01-26",
+      "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
     },
     "tmdb:20770": {
       "key": "tmdb:20770",
@@ -1245,37 +1245,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "vogue:2026-12-15:16:30:tmdb:5255",
-      "venueId": "vogue",
-      "filmKey": "tmdb:5255",
-      "date": "2026-12-15",
-      "time": "16:30",
-      "url": "https://voguemovies.com/calendar-of-events/the-polar-express-december-15",
-      "format": "3D",
-      "note": "Projected in Dolby Digital 3D",
-      "source": "vogue"
-    },
-    {
-      "id": "balboa:2026-12-15:19:30:tmdb:1019939",
-      "venueId": "balboa",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-15",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/hundreds-of-beavers-northwoods-christmas-edition-december-15",
-      "source": "balboa"
-    },
-    {
-      "id": "alamo:2026-12-15:21:50:tmdb:16938",
-      "venueId": "alamo",
-      "filmKey": "tmdb:16938",
-      "date": "2026-12-15",
-      "time": "21:50",
-      "url": "https://drafthouse.com/sf/show/terror-tuesday-black-christmas?cinemaId=0801&sessionId=84783",
-      "format": "35mm",
-      "note": "Terror Tuesday · The 4K restoration of the immortal holiday classic",
-      "source": "alamo"
-    },
     {
       "id": "bampfa:2026-12-16:19:00:tmdb:9646",
       "venueId": "bampfa",
@@ -2016,15 +1985,6 @@
       "source": "balboa"
     },
     {
-      "id": "newparkway:2026-12-25:15:00:tmdb:14811",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:14811",
-      "date": "2026-12-25",
-      "time": "15:00",
-      "url": "https://thenewparkway.com/movie/fiddler-on-the-roof/",
-      "source": "newparkway"
-    },
-    {
       "id": "roxie:2026-12-25:18:20:tmdb:9300",
       "venueId": "roxie",
       "filmKey": "tmdb:9300",
@@ -2489,6 +2449,16 @@
       "source": "bampfa"
     },
     {
+      "id": "balboa:2027-01-10:14:30:tmdb:3133",
+      "venueId": "balboa",
+      "filmKey": "tmdb:3133",
+      "date": "2027-01-10",
+      "time": "14:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/badlands-january-10",
+      "note": "Badlands",
+      "source": "balboa"
+    },
+    {
       "id": "bampfa:2027-01-10:17:00:tmdb:19",
       "venueId": "bampfa",
       "filmKey": "tmdb:19",
@@ -2556,6 +2526,17 @@
       "format": "35mm",
       "note": "Terror Tuesday · Essential Y2K J-Horror",
       "source": "alamo"
+    },
+    {
+      "id": "bampfa:2027-01-13:19:00:tmdb:31409",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:31409",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/smiling-lieutenant",
+      "format": "4K",
+      "note": "A Touch of Lubitsch: The Hollywood Years · 4K Digital Restoration",
+      "source": "bampfa"
     }
   ],
   "festivals": [
@@ -2563,31 +2544,17 @@
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-15",
+      "startDate": "2026-12-16",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-blood-secret",
-      "showtimes": 6,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-godmother",
+      "showtimes": 4,
       "sample": [
-        "Blood Secret + 2 Short Films",
-        "The Day the Earth Stood Still — 75th Anniversary",
         "Godmother + 3 Short Films",
-        "Friday the 13th Part 2"
+        "Friday the 13th Part 2",
+        "Sweetest Day + 1 Short Film",
+        "The Texas Chain Saw Massacre – Presented by Warped VHS + 1 Short Film"
       ],
       "programme": [
-        {
-          "date": "2026-12-15",
-          "time": "18:20",
-          "title": "Blood Secret + 2 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-blood-secret",
-          "note": "+ 2 Short Films"
-        },
-        {
-          "date": "2026-12-15",
-          "time": "21:00",
-          "title": "The Day the Earth Stood Still — 75th Anniversary",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-day-the-earth-stood-still",
-          "note": "Celebrating 75 years of one of the greatest science fiction films ever made!"
-        },
         {
           "date": "2026-12-16",
           "time": "18:30",
@@ -2615,26 +2582,6 @@
           "title": "The Texas Chain Saw Massacre – Presented by Warped VHS + 1 Short Film",
           "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-texas-chain-saw-massacre",
           "note": "Before streaming. Before digital. Before horror became polished. There was VHS — and there was Leatherface."
-        }
-      ]
-    },
-    {
-      "key": "fest:alamo:fantastic fest presents",
-      "name": "Fantastic Fest Presents",
-      "venueId": "alamo",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
-      "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84958",
-      "showtimes": 1,
-      "sample": [
-        "Red Snow"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-16",
-          "time": "11:15",
-          "title": "Red Snow",
-          "url": "https://drafthouse.com/sf/show/red-snow?cinemaId=0801&sessionId=84958"
         }
       ]
     },
@@ -2687,6 +2634,24 @@
           "time": "19:40",
           "title": "Megalopolis",
           "url": "https://drafthouse.com/sf/show/special-event-megalopolis-new-years-day-celebration?cinemaId=0801&sessionId=83925"
+        }
+      ]
+    },
+    {
+      "key": "fest:alamo:bad channels shorts program",
+      "name": "Bad Channels Shorts Program",
+      "venueId": "alamo",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "url": "https://drafthouse.com/sf/show/weird-wednesday-bad-channels-shorts-program?cinemaId=0801&sessionId=85052",
+      "showtimes": 1,
+      "sample": [],
+      "programme": [
+        {
+          "date": "2027-01-20",
+          "time": "21:30",
+          "title": "Bad Channels Shorts Program",
+          "url": "https://drafthouse.com/sf/show/weird-wednesday-bad-channels-shorts-program?cinemaId=0801&sessionId=85052"
         }
       ]
     }
