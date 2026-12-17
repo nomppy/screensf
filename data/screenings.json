@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:27:58.139Z",
+  "generatedAt": "2026-12-17T18:08:32.142Z",
   "films": {
-    "tmdb:253114": {
-      "key": "tmdb:253114",
-      "title": "Alien Sex Party",
-      "year": 2001,
-      "director": "Paul Sanchez IV",
-      "runtime": 86,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/9lkfUJeuiNZWfBpQpnNzDyAXAQa.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/51v4nkVVtpnhNjQa5lOkg5FJxxp.jpg",
-      "tmdbId": 253114,
-      "popularity": 0.4436,
-      "releaseDate": "2003-09-23",
-      "overview": "A comic frenzy filled with sex, music, science fiction, and all combinations thereof... as well as a dildo-festooned Moby. In an adult video store on Christmas Eve, we join Joe (an owner terrified of his own merchandise), Adam (an employee spouting indignation about everything), and Tina (whose unabashed promiscuity lends itself well to the locale)."
-    },
     "tmdb:11948": {
       "key": "tmdb:11948",
       "title": "Merry Christmas, Mr. Lawrence",
@@ -238,20 +224,6 @@
       "popularity": 0.9756,
       "releaseDate": "1933-11-20",
       "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
-    },
-    "tmdb:82639": {
-      "key": "tmdb:82639",
-      "title": "Diana Vreeland: The Eye Has to Travel",
-      "year": 2011,
-      "director": "Lisa Immordino Vreeland",
-      "runtime": 86,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/6Dy44pmM7WER0TNMfR4jcPHNCKd.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/9AC51QUyFL4XOEMeQjOYWGpy488.jpg",
-      "tmdbId": 82639,
-      "popularity": 1.3943,
-      "releaseDate": "2012-09-21",
-      "overview": "This intimate and loving portrait of the legendary arbiter of fashion, art and culture illustrates the many stages of Vreeland's remarkable life. Born in Paris in 1903, she was to become New York's \"Empress of Fashion\" and a celebrated Vogue editor."
     },
     "tmdb:18462": {
       "key": "tmdb:18462",
@@ -561,6 +533,20 @@
       "releaseDate": "2019-09-12",
       "overview": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose."
     },
+    "tmdb:10204": {
+      "key": "tmdb:10204",
+      "title": "Around the World in 80 Days",
+      "year": 2004,
+      "director": "Frank Coraci",
+      "runtime": 120,
+      "genre": "Action",
+      "poster": "https://image.tmdb.org/t/p/w500/bBiMw6Jtg8tSTcEq8jFV7qk9TRW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lpZPrfmWrcSkYQx8JHT9APj2uPB.jpg",
+      "tmdbId": 10204,
+      "popularity": 5.9305,
+      "releaseDate": "2004-06-16",
+      "overview": "A bet pits a British inventor, a Chinese thief and a French artist on a worldwide adventure that they can circle the globe in 80 days."
+    },
     "tmdb:209149": {
       "key": "tmdb:209149",
       "title": "National Theatre Live: The Audience",
@@ -823,6 +809,34 @@
       "releaseDate": "1987-04-24",
       "overview": "Lean, mean Texas Ranger Jack Benteen locks horns with a former friend, Cash Bailey, now a ruthless drug kingpin. Though they're on opposite sides of the law, they share a love interest in the sensual Sarita. When a crew of rogue soldiers descends upon the border town for an off-the-books mission, all roads lead to a bloody, to-the-death showdown, as loyalties shift and the lines between good and evil are blurred."
     },
+    "tmdb:1485": {
+      "key": "tmdb:1485",
+      "title": "Get Carter",
+      "year": 1971,
+      "director": "Mike Hodges",
+      "runtime": 112,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/suvNK1hd7LnVhsumteyflDGlrgL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/irBqi30Y3F5oWc6hJFrWFKpNHof.jpg",
+      "tmdbId": 1485,
+      "popularity": 3.9342,
+      "releaseDate": "1971-02-03",
+      "overview": "Jack Carter is a small-time hood working in London. When word reaches him of his brother's death, he travels to Newcastle to attend the funeral. Refusing to accept the police report of suicide, Carter seeks out his brother’s friends and acquaintances to learn who murdered his sibling and why."
+    },
+    "tmdb:11850": {
+      "key": "tmdb:11850",
+      "title": "Invasion of the Body Snatchers",
+      "year": 1978,
+      "director": "Philip Kaufman",
+      "runtime": 116,
+      "genre": "Science Fiction",
+      "poster": "https://image.tmdb.org/t/p/w500/dIjwNLwbs3ySlBNmNf6EE0cFIY8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lyHnFsWafILUlizalpCSikJT7Ui.jpg",
+      "tmdbId": 11850,
+      "popularity": 5.4373,
+      "releaseDate": "1978-12-20",
+      "overview": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth."
+    },
     "tmdb:75": {
       "key": "tmdb:75",
       "title": "Mars Attacks!",
@@ -977,33 +991,17 @@
       "releaseDate": "2009-09-11",
       "overview": "Terrence McDonagh is a New Orleans Police sergeant, who receives a medal and a promotion to lieutenant for heroism during Hurricane Katrina. Due to his heroic act, McDonagh injures his back and becomes addicted to prescription pain medication. He then finds himself involved with a drug dealer who is suspected of murdering a family of African immigrants."
     },
-    "tmdb:10740": {
-      "key": "tmdb:10740",
-      "title": "Birth",
-      "year": 2004,
-      "director": "Jonathan Glazer",
-      "runtime": 100,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/z70iQ61WqhxETAz8ar2oD8pkIM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ueXO7FqIECtcPbpPSw87hiFlrSA.jpg",
-      "tmdbId": 10740,
-      "popularity": 7.3919,
-      "releaseDate": "2004-10-29",
-      "overview": "It took Anna 10 years to recover from the death of her husband, Sean, but now she's on the verge of marrying her boyfriend, Joseph, and finally moving on. However, on the night of her engagement party, a young boy named Sean turns up, saying he is her dead husband reincarnated. At first she ignores the child, but his knowledge of her former husband's life is uncanny, leading her to believe that he might be telling the truth."
-    },
-    "tmdb:9646": {
-      "key": "tmdb:9646",
-      "title": "Here Is Your Life",
-      "year": 1966,
-      "director": "Jan Troell",
-      "runtime": 169,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/laIqb67aApgE78cPzFQrUSmJI4F.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/xrJgyLmQqOcwI1pdRI0U5K8Ypq0.jpg",
-      "tmdbId": 9646,
-      "popularity": 0.9218,
-      "releaseDate": "1966-12-26",
-      "overview": "A working class teenager comes of age in 1910s rural Sweden, moving through a series of jobs and romances that gradually shape his future."
+    "tmdb:1108949": {
+      "key": "tmdb:1108949",
+      "title": "This Isn't What It Appears",
+      "year": 2022,
+      "director": "Heehyun Choi",
+      "runtime": 20,
+      "poster": "https://image.tmdb.org/t/p/w500/zt8MZ2zbZKrfgkCd0dCpKXQhrbZ.jpg",
+      "tmdbId": 1108949,
+      "popularity": 0.1697,
+      "releaseDate": "2022-09-22",
+      "overview": "Among everything obscure in an image, there is always the camera. This Isn’t What It Appears reconstructs and radicalizes the ways to see and interpret archival photographs of Korean women taken in the 1950s by American soldiers stationed in South Korea. This film attempts to reveal the camera within the frame, not as an omniscient eye but as a reciprocal medium that subverts the hierarchy in an image."
     },
     "tmdb:1859": {
       "key": "tmdb:1859",
@@ -1131,6 +1129,20 @@
       "releaseDate": "1931-08-01",
       "overview": "An amorous lieutenant is forced to marry a socially awkward princess, though he tries to keep his violin-playing girlfriend on the side."
     },
+    "tmdb:524": {
+      "key": "tmdb:524",
+      "title": "Casino",
+      "year": 1995,
+      "director": "Martin Scorsese",
+      "runtime": 179,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
+      "tmdbId": 524,
+      "popularity": 11.7765,
+      "releaseDate": "1995-11-22",
+      "overview": "In Las Vegas, two best friends—a casino executive and a Mafia enforcer—compete for a gambling empire and a fast-living, fast-loving socialite."
+    },
     "tmdb:810": {
       "key": "tmdb:810",
       "title": "Shrek the Third",
@@ -1172,6 +1184,20 @@
       "popularity": 2.3785,
       "releaseDate": "2024-01-26",
       "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
+    },
+    "tmdb:14811": {
+      "key": "tmdb:14811",
+      "title": "Fiddler on the Roof",
+      "year": 1971,
+      "director": "Norman Jewison",
+      "runtime": 181,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/qXIv5P7hUroBgn5lLkRcXYe7W4n.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/n1pItGYLcgAh7c0ewjWeXKTjXFT.jpg",
+      "tmdbId": 14811,
+      "popularity": 3.6124,
+      "releaseDate": "1971-11-03",
+      "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
     },
     "tmdb:20770": {
       "key": "tmdb:20770",
@@ -1245,56 +1271,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "bampfa:2026-12-16:19:00:tmdb:9646",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:9646",
-      "date": "2026-12-16",
-      "time": "19:00",
-      "url": "https://bampfa.org/event/here-your-life",
-      "format": "4K",
-      "note": "Everlasting Moments: The Cinema of Jan Troell · 4K Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "balboa:2026-12-16:19:30:tmdb:82639",
-      "venueId": "balboa",
-      "filmKey": "tmdb:82639",
-      "date": "2026-12-16",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/diana-vreeland-december-16",
-      "note": "Presented by Gallery 3630",
-      "source": "balboa"
-    },
-    {
-      "id": "4star:2026-12-16:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-robber-robber",
-      "note": "Throwin’ Bo’s presents:",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-16:20:30:tmdb:253114",
-      "venueId": "roxie",
-      "filmKey": "tmdb:253114",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "url": "https://roxie.com/film/alien-sex-party/",
-      "source": "roxie"
-    },
-    {
-      "id": "alamo:2026-12-16:21:30:tmdb:10740",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10740",
-      "date": "2026-12-16",
-      "time": "21:30",
-      "url": "https://drafthouse.com/sf/show/weird-wednesday-birth?cinemaId=0801&sessionId=83911",
-      "note": "Weird Wednesday · Nicole Kidman's most adventurous role to-date",
-      "source": "alamo"
-    },
     {
       "id": "roxie:2026-12-17:18:00:tmdb:11948",
       "venueId": "roxie",
@@ -1985,6 +1961,15 @@
       "source": "balboa"
     },
     {
+      "id": "newparkway:2026-12-25:14:40:tmdb:14811",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:14811",
+      "date": "2026-12-25",
+      "time": "14:40",
+      "url": "https://thenewparkway.com/movie/fiddler-on-the-roof/",
+      "source": "newparkway"
+    },
+    {
       "id": "roxie:2026-12-25:18:20:tmdb:9300",
       "venueId": "roxie",
       "filmKey": "tmdb:9300",
@@ -2248,6 +2233,16 @@
       "source": "4star"
     },
     {
+      "id": "alamo:2027-01-02:21:15:tmdb:11850",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11850",
+      "date": "2027-01-02",
+      "time": "21:15",
+      "url": "https://drafthouse.com/sf/show/guest-selects-invasion-of-the-body-snatchers-1978?cinemaId=0801&sessionId=85161",
+      "note": "Guest Selects · Selected by filmmaker Luca Guadagnino for his new film, ARTIFICIAL",
+      "source": "alamo"
+    },
+    {
       "id": "alamo:2027-01-02:21:30:tmdb:14746",
       "venueId": "alamo",
       "filmKey": "tmdb:14746",
@@ -2294,6 +2289,16 @@
       "source": "alamo"
     },
     {
+      "id": "vogue:2027-01-04:19:30:tmdb:10204",
+      "venueId": "vogue",
+      "filmKey": "tmdb:10204",
+      "date": "2027-01-04",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/around-the-world-in-80-days-january-4",
+      "note": "Monday, January 4",
+      "source": "vogue"
+    },
+    {
       "id": "alamo:2027-01-04:21:30:tmdb:10494",
       "venueId": "alamo",
       "filmKey": "tmdb:10494",
@@ -2323,6 +2328,15 @@
       "source": "newparkway"
     },
     {
+      "id": "vogue:2027-01-05:19:30:tmdb:10204",
+      "venueId": "vogue",
+      "filmKey": "tmdb:10204",
+      "date": "2027-01-05",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/around-the-world-in-80-days-january-5",
+      "source": "vogue"
+    },
+    {
       "id": "alamo:2027-01-05:21:30:tmdb:13570",
       "venueId": "alamo",
       "filmKey": "tmdb:13570",
@@ -2348,7 +2362,6 @@
       "date": "2027-01-06",
       "time": "21:15",
       "url": "https://drafthouse.com/sf/show/weird-wednesday-bad-lieutenant-port-of-call-new-orleans?cinemaId=0801&sessionId=85021",
-      "format": "35mm",
       "note": "Weird Wednesday · Nic Cage and Herzog, sitting in a tree…",
       "source": "alamo"
     },
@@ -2537,6 +2550,36 @@
       "format": "4K",
       "note": "A Touch of Lubitsch: The Hollywood Years · 4K Digital Restoration",
       "source": "bampfa"
+    },
+    {
+      "id": "sfmoma:2027-01-14:18:00:tmdb:1108949",
+      "venueId": "sfmoma",
+      "filmKey": "tmdb:1108949",
+      "date": "2027-01-14",
+      "time": "18:00",
+      "url": "https://www.sfmoma.org/event/sf-cinematheque-this-isnt-what-it-appears/",
+      "format": "16mm",
+      "source": "sfmoma"
+    },
+    {
+      "id": "alamo:2027-01-14:19:00:tmdb:1485",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1485",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/get-carter-1971?cinemaId=0801&sessionId=85040",
+      "source": "alamo"
+    },
+    {
+      "id": "bampfa:2027-01-14:19:00:tmdb:524",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:524",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/casino",
+      "format": "4K",
+      "note": "Martin Scorsese Pictures · 4K Digital Restoration",
+      "source": "bampfa"
     }
   ],
   "festivals": [
@@ -2544,31 +2587,15 @@
       "key": "fest:balboa:ahith fest 2026",
       "name": "AHITH FEST 2026",
       "venueId": "balboa",
-      "startDate": "2026-12-16",
+      "startDate": "2026-12-17",
       "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-godmother",
-      "showtimes": 4,
+      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-sweetest-day",
+      "showtimes": 2,
       "sample": [
-        "Godmother + 3 Short Films",
-        "Friday the 13th Part 2",
         "Sweetest Day + 1 Short Film",
         "The Texas Chain Saw Massacre – Presented by Warped VHS + 1 Short Film"
       ],
       "programme": [
-        {
-          "date": "2026-12-16",
-          "time": "18:30",
-          "title": "Godmother + 3 Short Films",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-godmother",
-          "note": "+ 3 Short Films"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "21:00",
-          "title": "Friday the 13th Part 2",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-friday-the-13th-part-2",
-          "note": "Before the hockey mask, there was the sack. Jason Voorhees returns to the big screen on 16mm film!"
-        },
         {
           "date": "2026-12-17",
           "time": "18:20",
