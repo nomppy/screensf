@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-12-17T18:08:32.142Z",
+  "generatedAt": "2026-12-18T17:57:40.917Z",
   "films": {
-    "tmdb:11948": {
-      "key": "tmdb:11948",
-      "title": "Merry Christmas, Mr. Lawrence",
-      "year": 1983,
-      "director": "Nagisa Ōshima",
-      "runtime": 124,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/sKeZzN7sXPLRe5rRlOuoXsh1qPA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/6NaWU3u3OwHMcEyNOLrXhFYr7Th.jpg",
-      "tmdbId": 11948,
-      "popularity": 4.5273,
-      "releaseDate": "1983-05-28",
-      "overview": "Island of Java, 1942, during World War II. British Major Jack Celliers arrives at a Japanese prison camp, run by the strict Captain Yonoi. Colonel John Lawrence, who has a profound knowledge of Japanese culture, and Sergeant Hara, brutal and simpleton, will witness the struggle of wills between two men from very different backgrounds who are tragically destined to clash."
-    },
-    "tmdb:843": {
-      "key": "tmdb:843",
-      "title": "In the Mood for Love",
-      "year": 2000,
-      "director": "Wong Kar-Wai",
-      "runtime": 99,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
-      "tmdbId": 843,
-      "popularity": 14.741,
-      "releaseDate": "2000-09-29",
-      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
-    },
     "tmdb:13398": {
       "key": "tmdb:13398",
       "title": "Tokyo Godfathers",
@@ -435,6 +407,20 @@
       "releaseDate": "2019-09-12",
       "overview": "Kate and Matt discover that a part of their house can grant wishes. In the wake of two miscarriages, what they want most is a child."
     },
+    "tmdb:11033": {
+      "key": "tmdb:11033",
+      "title": "Dressed to Kill",
+      "year": 1980,
+      "director": "Brian De Palma",
+      "runtime": 105,
+      "genre": "Thriller",
+      "poster": "https://image.tmdb.org/t/p/w500/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8UZfEjAlFq1iUiAkHMkJViq4ZO0.jpg",
+      "tmdbId": 11033,
+      "popularity": 6.1327,
+      "releaseDate": "1980-07-25",
+      "overview": "After witnessing a mysterious woman brutally slay a homemaker, prostitute Liz Blake finds herself trapped in a dangerous situation. While the police thinks she is the murderer, the real killer is intent on silencing her only witness."
+    },
     "tmdb:3133": {
       "key": "tmdb:3133",
       "title": "Badlands",
@@ -448,6 +434,34 @@
       "popularity": 4.2276,
       "releaseDate": "1973-10-13",
       "overview": "An impressionable teenage girl from a dead-end town and her older greaser boyfriend embark on a killing spree in the South Dakota badlands."
+    },
+    "tmdb:22500": {
+      "key": "tmdb:22500",
+      "title": "Gandahar",
+      "year": 1987,
+      "director": "René Laloux",
+      "runtime": 83,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/cjwEa9RZ8BqoGMddrrYm8ftP9f9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/omysgecSqildPjk4LL8To0L3tgm.jpg",
+      "tmdbId": 22500,
+      "popularity": 3.9573,
+      "releaseDate": "1987-12-11",
+      "overview": "On the planet Gandahar where peace reigns and poverty is unknown, this utopian lifestyle is upset by reports of people at the outlying frontiers being turned to stone. Sylvain is sent to investigate this mysterious threat."
+    },
+    "tmdb:1244492": {
+      "key": "tmdb:1244492",
+      "title": "Look Back",
+      "year": 2024,
+      "director": "Kiyotaka Oshiyama",
+      "runtime": 58,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/4f2EcNkp1Mvp9wE5w7HKxcmACWg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2okfik8YwzSfdETpT5cUClSiGFO.jpg",
+      "tmdbId": 1244492,
+      "popularity": 11.7388,
+      "releaseDate": "2024-06-28",
+      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing."
     },
     "tmdb:196867": {
       "key": "tmdb:196867",
@@ -560,6 +574,20 @@
       "popularity": 1.2059,
       "releaseDate": "2013-06-12",
       "overview": "For sixty years, Elizabeth II has met each of her twelve Prime Ministers in a weekly audience at Buckingham Palace, a meeting like no other in British public life, it is private."
+    },
+    "tmdb:40761": {
+      "key": "tmdb:40761",
+      "title": "Revenge of the Creature",
+      "year": 1955,
+      "director": "Jack Arnold",
+      "runtime": 82,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/z5Jhrhs9Uu3HBA7nA4V9sb432S6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/50IG2hfHcPeAJBZxgRr8op4lLhq.jpg",
+      "tmdbId": 40761,
+      "popularity": 1.7786,
+      "releaseDate": "1955-01-17",
+      "overview": "In a tributary of the Amazon, a monster – half-man, half-fish – is captured and placed in a reservoir in a Florida national park to be observed by scientists."
     },
     "tmdb:98096": {
       "key": "tmdb:98096",
@@ -767,6 +795,20 @@
       "popularity": 3.671,
       "releaseDate": "2000-09-29",
       "overview": "The tension is palpable, the excitement is mounting and the heady scent of competition is in the air as hundreds of eager contestants from across America prepare to take part in what is undoubtedly one of the greatest events of their lives -- the Mayflower Dog Show. The canine contestants and their owners are as wondrously diverse as the great country that has bred them."
+    },
+    "tmdb:188166": {
+      "key": "tmdb:188166",
+      "title": "Blue Ruin",
+      "year": 2013,
+      "director": "Jeremy Saulnier",
+      "runtime": 90,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/q0itEsso2drJXqH9kfdidxIT5dF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/epIcUGDXIZVs1jNNFI5lWgWNUIM.jpg",
+      "tmdbId": 188166,
+      "popularity": 2.4414,
+      "releaseDate": "2014-04-25",
+      "overview": "When the quiet life of a beach bum is upended by dreadful news, he sets off for his childhood home to carry out an act of vengeance. However, he proves an inept assassin and finds himself in a brutal fight to protect his estranged family."
     },
     "tmdb:1599181": {
       "key": "tmdb:1599181",
@@ -1143,33 +1185,19 @@
       "releaseDate": "1995-11-22",
       "overview": "In Las Vegas, two best friends—a casino executive and a Mafia enforcer—compete for a gambling empire and a fast-living, fast-loving socialite."
     },
-    "tmdb:810": {
-      "key": "tmdb:810",
-      "title": "Shrek the Third",
-      "year": 2007,
-      "director": "Chris Miller",
-      "runtime": 93,
-      "genre": "Fantasy",
-      "poster": "https://image.tmdb.org/t/p/w500/n4SexGGQzI26E269tfpa80MZaGV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/wvXxKpFGXvQJRB0nvvfURhRD3C0.jpg",
-      "tmdbId": 810,
-      "popularity": 12.0528,
-      "releaseDate": "2007-05-17",
-      "overview": "After the King of Far Far Away dies, Shrek and Fiona are to succede. However, Shrek wants to return to his cozy swamp and live in peace and quiet, so when he finds out there is another heir to the throne, he and Donkey set off to bring him back to rule the kingdom."
-    },
-    "tmdb:5683": {
-      "key": "tmdb:5683",
-      "title": "Pee-wee's Big Adventure",
-      "year": 1985,
-      "director": "Tim Burton",
-      "runtime": 91,
+    "tmdb:43145": {
+      "key": "tmdb:43145",
+      "title": "One Hour with You",
+      "year": 1932,
+      "director": "Ernst Lubitsch",
+      "runtime": 80,
       "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/414IUXc54mrhX88ZUQiRDLXn01i.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8qob0r37GT8YV3lA7pIfcnp0FBQ.jpg",
-      "tmdbId": 5683,
-      "popularity": 2.9289,
-      "releaseDate": "1985-07-26",
-      "overview": "The eccentric and childish Pee-wee Herman embarks on a big adventure when his beloved bicycle is stolen. Armed with information from a fortune-teller and a relentless obsession with his prized possession, Pee-wee encounters a host of odd characters and bizarre situations as he treks across the country to recover his bike."
+      "poster": "https://image.tmdb.org/t/p/w500/oVDJZXwHKD0NgHaHZrkHuqHsJyF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/f8CAg1WyM3uWUyGhEzrXn3AcGaY.jpg",
+      "tmdbId": 43145,
+      "popularity": 1.1912,
+      "releaseDate": "1932-03-23",
+      "overview": "Andre and Colette Bertier are happily married. When Colette introduces her husband to her flirtatious best friend, Mitzi, he does his best to resist her advances. But she is persistent, and very cute, and he succumbs. Mitzi's husband wants to divorce her, and has been having her tailed. Andre gets caught, and must confess to his wife. But Colette has had problems resisting the attentions of another man herself, and they forgive each other."
     },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
@@ -1271,64 +1299,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "roxie:2026-12-17:18:00:tmdb:11948",
-      "venueId": "roxie",
-      "filmKey": "tmdb:11948",
-      "date": "2026-12-17",
-      "time": "18:00",
-      "url": "https://roxie.com/film/new-people-merry-christmas-mr-lawrence/",
-      "source": "roxie"
-    },
-    {
-      "id": "bampfa:2026-12-17:19:00:tmdb:62",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:62",
-      "date": "2026-12-17",
-      "time": "19:00",
-      "url": "https://bampfa.org/event/2001-space-odyssey",
-      "format": "4K",
-      "note": "RoboCoup: Cinema Envisions the Future · 4K Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "newparkway:2026-12-17:19:15:tmdb:810",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:810",
-      "date": "2026-12-17",
-      "time": "19:15",
-      "url": "https://thenewparkway.com/movie/shrek-the-third/",
-      "note": "Popcorn Picture Party",
-      "source": "newparkway"
-    },
-    {
-      "id": "4star:2026-12-17:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-17",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-shane-butler",
-      "note": "Shane Butler",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-17:20:35:tmdb:843",
-      "venueId": "roxie",
-      "filmKey": "tmdb:843",
-      "date": "2026-12-17",
-      "time": "20:35",
-      "url": "https://roxie.com/film/new-people-in-the-mood-for-love/",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-17:21:30:tmdb:5683",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:5683",
-      "date": "2026-12-17",
-      "time": "21:30",
-      "url": "https://thenewparkway.com/movie/pee-wees-big-adventure/",
-      "source": "newparkway"
-    },
     {
       "id": "vogue:2026-12-18:16:00:tmdb:196867",
       "venueId": "vogue",
@@ -1574,11 +1544,11 @@
       "source": "newparkway"
     },
     {
-      "id": "4star:2026-12-20:12:15:tmdb:909",
+      "id": "4star:2026-12-20:12:05:tmdb:909",
       "venueId": "4star",
       "filmKey": "tmdb:909",
       "date": "2026-12-20",
-      "time": "12:15",
+      "time": "12:05",
       "url": "https://www.4-star-movies.com/calendar-of-events/meet-me-st-louis-2026-sun",
       "source": "4star"
     },
@@ -2442,6 +2412,16 @@
       "source": "castro"
     },
     {
+      "id": "balboa:2027-01-09:21:00:tmdb:11033",
+      "venueId": "balboa",
+      "filmKey": "tmdb:11033",
+      "date": "2027-01-09",
+      "time": "21:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/dressed-to-kill-january-9",
+      "note": "R.I.P. Michael Caine",
+      "source": "balboa"
+    },
+    {
       "id": "newparkway:2027-01-10:10:00:tmdb:10830",
       "venueId": "newparkway",
       "filmKey": "tmdb:10830",
@@ -2511,6 +2491,16 @@
       "source": "vogue"
     },
     {
+      "id": "balboa:2027-01-11:19:30:tmdb:22500",
+      "venueId": "balboa",
+      "filmKey": "tmdb:22500",
+      "date": "2027-01-11",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/gandahar-january-11",
+      "note": "Gandahar",
+      "source": "balboa"
+    },
+    {
       "id": "alamo:2027-01-12:18:30:tmdb:22244",
       "venueId": "alamo",
       "filmKey": "tmdb:22244",
@@ -2528,6 +2518,17 @@
       "url": "https://thenewparkway.com/movie/shortbus-weird-queer-movie-night/",
       "note": "Weird Queer Movie Night",
       "source": "newparkway"
+    },
+    {
+      "id": "vogue:2027-01-12:19:30:tmdb:40761",
+      "venueId": "vogue",
+      "filmKey": "tmdb:40761",
+      "date": "2027-01-12",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/revenge-of-the-creature-january-12",
+      "format": "3D",
+      "note": "Projected in Digital 3D",
+      "source": "vogue"
     },
     {
       "id": "alamo:2027-01-12:21:20:tmdb:27324",
@@ -2580,38 +2581,50 @@
       "format": "4K",
       "note": "Martin Scorsese Pictures · 4K Digital Restoration",
       "source": "bampfa"
+    },
+    {
+      "id": "bampfa:2027-01-15:16:30:tmdb:43145",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:43145",
+      "date": "2027-01-15",
+      "time": "16:30",
+      "url": "https://bampfa.org/event/one-hour-you",
+      "format": "4K",
+      "note": "A Touch of Lubitsch: The Hollywood Years · 4K Digital Restoration",
+      "source": "bampfa"
+    },
+    {
+      "id": "bampfa:2027-01-15:19:00:tmdb:68",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:68",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/brazil",
+      "format": "4K",
+      "note": "RoboCoup: Cinema Envisions the Future · 4K Digital Restoration, Director’s Cut",
+      "source": "bampfa"
+    },
+    {
+      "id": "balboa:2027-01-15:19:30:tmdb:1244492",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1244492",
+      "date": "2027-01-15",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-15",
+      "note": "Look Back",
+      "source": "balboa"
+    },
+    {
+      "id": "alamo:2027-01-15:21:30:tmdb:188166",
+      "venueId": "alamo",
+      "filmKey": "tmdb:188166",
+      "date": "2027-01-15",
+      "time": "21:30",
+      "url": "https://drafthouse.com/sf/show/blue-ruin?cinemaId=0801&sessionId=84656",
+      "source": "alamo"
     }
   ],
   "festivals": [
-    {
-      "key": "fest:balboa:ahith fest 2026",
-      "name": "AHITH FEST 2026",
-      "venueId": "balboa",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-sweetest-day",
-      "showtimes": 2,
-      "sample": [
-        "Sweetest Day + 1 Short Film",
-        "The Texas Chain Saw Massacre – Presented by Warped VHS + 1 Short Film"
-      ],
-      "programme": [
-        {
-          "date": "2026-12-17",
-          "time": "18:20",
-          "title": "Sweetest Day + 1 Short Film",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-sweetest-day",
-          "note": "+ 1 Short Film"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "21:00",
-          "title": "The Texas Chain Saw Massacre – Presented by Warped VHS + 1 Short Film",
-          "url": "https://www.balboamovies.com/calendar-of-events/ahith-2026-the-texas-chain-saw-massacre",
-          "note": "Before streaming. Before digital. Before horror became polished. There was VHS — and there was Leatherface."
-        }
-      ]
-    },
     {
       "key": "fest:roxie:2026 sundance film festival",
       "name": "2026 Sundance Film Festival",
