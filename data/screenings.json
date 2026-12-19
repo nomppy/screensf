@@ -1,48 +1,6 @@
 {
-  "generatedAt": "2026-12-18T17:57:40.917Z",
+  "generatedAt": "2026-12-19T17:25:52.177Z",
   "films": {
-    "tmdb:13398": {
-      "key": "tmdb:13398",
-      "title": "Tokyo Godfathers",
-      "year": 2003,
-      "director": "Satoshi Kon",
-      "runtime": 92,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
-      "tmdbId": 13398,
-      "popularity": 5.5472,
-      "releaseDate": "2003-12-05",
-      "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents."
-    },
-    "tmdb:11830": {
-      "key": "tmdb:11830",
-      "title": "Tampopo",
-      "year": 1985,
-      "director": "Jūzō Itami",
-      "runtime": 115,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
-      "tmdbId": 11830,
-      "popularity": 3.4461,
-      "releaseDate": "1985-11-23",
-      "overview": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a paragon of the \"art of noodle-soup making\". Interspersed are satirical vignettes about the importance of food to different aspects of human life."
-    },
-    "tmdb:31767": {
-      "key": "tmdb:31767",
-      "title": "The Devils",
-      "year": 1971,
-      "director": "Ken Russell",
-      "runtime": 112,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
-      "tmdbId": 31767,
-      "popularity": 5.9565,
-      "releaseDate": "1971-07-16",
-      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
-    },
     "tmdb:627110": {
       "key": "tmdb:627110",
       "title": "Rex: A Dinosaur's Story",
@@ -98,6 +56,20 @@
       "popularity": 8.9344,
       "releaseDate": "1983-11-18",
       "overview": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s."
+    },
+    "tmdb:13398": {
+      "key": "tmdb:13398",
+      "title": "Tokyo Godfathers",
+      "year": 2003,
+      "director": "Satoshi Kon",
+      "runtime": 92,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
+      "tmdbId": 13398,
+      "popularity": 5.5472,
+      "releaseDate": "2003-12-05",
+      "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents."
     },
     "tmdb:258480": {
       "key": "tmdb:258480",
@@ -183,6 +155,34 @@
       "releaseDate": "1995-10-20",
       "overview": "Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga."
     },
+    "tmdb:31767": {
+      "key": "tmdb:31767",
+      "title": "The Devils",
+      "year": 1971,
+      "director": "Ken Russell",
+      "runtime": 112,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+      "tmdbId": 31767,
+      "popularity": 5.9565,
+      "releaseDate": "1971-07-16",
+      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
+    },
+    "tmdb:106373": {
+      "key": "tmdb:106373",
+      "title": "That Day, on the Beach",
+      "year": 1983,
+      "director": "Edward Yang",
+      "runtime": 166,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/83GRYRWEXWkfGbDBIpEhXdEhONA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/olnkSPwpvy1UlriaBIUH3Zdvitu.jpg",
+      "tmdbId": 106373,
+      "popularity": 1.7215,
+      "releaseDate": "1983-04-11",
+      "overview": "Two friends who haven't seen each other for thirteen years reunite. One is a successful concert pianist just back from a European tour and the other has just started a new business."
+    },
     "tmdb:109886": {
       "key": "tmdb:109886",
       "title": "Man's Castle",
@@ -197,33 +197,47 @@
       "releaseDate": "1933-11-20",
       "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
     },
-    "tmdb:18462": {
-      "key": "tmdb:18462",
-      "title": "Night of the Comet",
-      "year": 1984,
-      "director": "Thom Eberhardt",
+    "tmdb:935": {
+      "key": "tmdb:935",
+      "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      "year": 1964,
+      "director": "Stanley Kubrick",
       "runtime": 95,
       "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/xNXnLXu73LotJ9APaJZZXflBelQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/wE1x0OinNZ7RxFOLfXRSHZ91gx8.jpg",
-      "tmdbId": 18462,
-      "popularity": 2.8146,
-      "releaseDate": "1984-11-16",
-      "overview": "After a comet wipes out most of life on Earth, two Valley Girls find themselves fighting against cannibal zombies and a sinister group of scientists."
+      "poster": "https://image.tmdb.org/t/p/w500/gHm96BRW4GoI339rF1vYoYTB6Qe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7i0L2ee4Iy0aXV6vR5u1ZmblOrx.jpg",
+      "tmdbId": 935,
+      "popularity": 12.3094,
+      "releaseDate": "1964-01-29",
+      "overview": "After the insane General Jack D. Ripper initiates a nuclear strike on the Soviet Union, a war room full of politicians, generals and a Russian diplomat all frantically try to stop it."
     },
-    "tmdb:927": {
-      "key": "tmdb:927",
-      "title": "Gremlins",
-      "year": 1984,
-      "director": "Joe Dante",
-      "runtime": 106,
-      "genre": "Fantasy",
-      "poster": "https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
-      "tmdbId": 927,
-      "popularity": 13.7352,
-      "releaseDate": "1984-06-08",
-      "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town."
+    "tmdb:88811": {
+      "key": "tmdb:88811",
+      "title": "Goodbye South, Goodbye",
+      "year": 1996,
+      "director": "Hou Hsiao-hsien",
+      "runtime": 116,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/lSteMSEkELAUTgyhMBISte8IFXe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lE2DD3iEfKuQpKDG0xtLbMhlEpf.jpg",
+      "tmdbId": 88811,
+      "popularity": 1.3716,
+      "releaseDate": "1998-01-15",
+      "overview": "In this portrait of small-time hoods rendered in rhythm-of-life anecdotal detail, Gao is the leader of a circle of layabouts including his sidekick, Flathead, and their girlfriends, Pretzel and Ling. He is also the originator of petty crime schemes, which promise to get the gang nowhere fast."
+    },
+    "tmdb:84765": {
+      "key": "tmdb:84765",
+      "title": "Perfumed Nightmare",
+      "year": 1977,
+      "director": "Kidlat Tahimik",
+      "runtime": 95,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/fdIFmlnSbadQn4AQor4ktOzuPU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/geLtI8aPjZMd1NIDXD51kunZEab.jpg",
+      "tmdbId": 84765,
+      "popularity": 0.9264,
+      "releaseDate": "1979-01-08",
+      "overview": "Kidlat, a Filipino jeepney driver, is fascinated by the idea of the American space programme and by Western society as a whole. When he moves to Paris, disillusionment sets in as his dreams are gradually shattered."
     },
     "tmdb:10719": {
       "key": "tmdb:10719",
@@ -463,20 +477,6 @@
       "releaseDate": "2024-06-28",
       "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing."
     },
-    "tmdb:196867": {
-      "key": "tmdb:196867",
-      "title": "Annie",
-      "year": 2014,
-      "director": "Will Gluck",
-      "runtime": 118,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/aKAM9V0izx4VhsdyAdBvAB26UCZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/j3snmrxqxT60FrH1Z8i54fGnHZJ.jpg",
-      "tmdbId": 196867,
-      "popularity": 7.7077,
-      "releaseDate": "2014-12-18",
-      "overview": "Annie is a young, happy foster kid who's also tough enough to make her way on the streets of New York in 2014. Originally left by her parents as a baby with the promise that they'd be back for her someday, it's been a hard knock life ever since with her mean foster mom Miss Hannigan. But everything's about to change when the hard-nosed tycoon and New York mayoral candidate Will Stacks—advised by his brilliant VP and his shrewd and scheming campaign advisor—makes a thinly-veiled campaign move and takes her in. Stacks believes he's her guardian angel, but Annie's self-assured nature and bright, sun-will-come-out-tomorrow outlook on life just might mean it's the other way around."
-    },
     "tmdb:11881": {
       "key": "tmdb:11881",
       "title": "Miracle on 34th Street",
@@ -490,6 +490,20 @@
       "popularity": 14.8816,
       "releaseDate": "1947-06-04",
       "overview": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
+    },
+    "tmdb:196867": {
+      "key": "tmdb:196867",
+      "title": "Annie",
+      "year": 2014,
+      "director": "Will Gluck",
+      "runtime": 118,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/aKAM9V0izx4VhsdyAdBvAB26UCZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/j3snmrxqxT60FrH1Z8i54fGnHZJ.jpg",
+      "tmdbId": 196867,
+      "popularity": 7.7077,
+      "releaseDate": "2014-12-18",
+      "overview": "Annie is a young, happy foster kid who's also tough enough to make her way on the streets of New York in 2014. Originally left by her parents as a baby with the promise that they'd be back for her someday, it's been a hard knock life ever since with her mean foster mom Miss Hannigan. But everything's about to change when the hard-nosed tycoon and New York mayoral candidate Will Stacks—advised by his brilliant VP and his shrewd and scheming campaign advisor—makes a thinly-veiled campaign move and takes her in. Stacks believes he's her guardian angel, but Annie's self-assured nature and bright, sun-will-come-out-tomorrow outlook on life just might mean it's the other way around."
     },
     "tmdb:5825": {
       "key": "tmdb:5825",
@@ -588,19 +602,6 @@
       "popularity": 1.7786,
       "releaseDate": "1955-01-17",
       "overview": "In a tributary of the Amazon, a monster – half-man, half-fish – is captured and placed in a reservoir in a Florida national park to be observed by scientists."
-    },
-    "tmdb:98096": {
-      "key": "tmdb:98096",
-      "title": "Live Music",
-      "year": 2009,
-      "director": "Yair Landau",
-      "runtime": 6,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
-      "tmdbId": 98096,
-      "popularity": 1.0169,
-      "releaseDate": "2009-11-20",
-      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
     },
     "tmdb:13187": {
       "key": "tmdb:13187",
@@ -725,6 +726,19 @@
       "popularity": 0.2762,
       "releaseDate": "2018-12-03",
       "overview": "Seven snowboarders trek deep into the Cascade Mountains and become desperately lost as they are hunted by a school shooter."
+    },
+    "tmdb:98096": {
+      "key": "tmdb:98096",
+      "title": "Live Music",
+      "year": 2009,
+      "director": "Yair Landau",
+      "runtime": 6,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
+      "tmdbId": 98096,
+      "popularity": 1.0169,
+      "releaseDate": "2009-11-20",
+      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
     },
     "tmdb:62": {
       "key": "tmdb:62",
@@ -878,6 +892,34 @@
       "popularity": 5.4373,
       "releaseDate": "1978-12-20",
       "overview": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth."
+    },
+    "tmdb:22094": {
+      "key": "tmdb:22094",
+      "title": "Hard Times",
+      "year": 1975,
+      "director": "Walter Hill",
+      "runtime": 93,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/yWIh8cMGd9XubkdhJB2TJ7buGy3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/cjA8bxjXcw3I63DlO3qa6uFwrH4.jpg",
+      "tmdbId": 22094,
+      "popularity": 2.8934,
+      "releaseDate": "1975-08-13",
+      "overview": "In the depression, Chaney, a strong silent streetfighter, joins with Speed, a promoter of no-holds-barred street boxing bouts. They go to New Orleans where Speed borrows money to set up fights for Chaney, but Speed gambles away any winnings."
+    },
+    "tmdb:329": {
+      "key": "tmdb:329",
+      "title": "Jurassic Park",
+      "year": 1993,
+      "director": "Steven Spielberg",
+      "runtime": 127,
+      "genre": "Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/4SyDTF02R5BepqSdQmOaNCHObzF.jpg",
+      "tmdbId": 329,
+      "popularity": 11.7047,
+      "releaseDate": "1993-06-11",
+      "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape."
     },
     "tmdb:75": {
       "key": "tmdb:75",
@@ -1045,20 +1087,6 @@
       "releaseDate": "2022-09-22",
       "overview": "Among everything obscure in an image, there is always the camera. This Isn’t What It Appears reconstructs and radicalizes the ways to see and interpret archival photographs of Korean women taken in the 1950s by American soldiers stationed in South Korea. This film attempts to reveal the camera within the frame, not as an omniscient eye but as a reciprocal medium that subverts the hierarchy in an image."
     },
-    "tmdb:1859": {
-      "key": "tmdb:1859",
-      "title": "Ninotchka",
-      "year": 1939,
-      "director": "Ernst Lubitsch",
-      "runtime": 110,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/v4MkgNqZyodYwBDNbZ64MF9tVEL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/AjYX2r2dn1s31A8fDaPPiYRrZ6L.jpg",
-      "tmdbId": 1859,
-      "popularity": 2.4352,
-      "releaseDate": "1939-11-16",
-      "overview": "A stern Russian woman sent to Paris on official business finds herself attracted to a man who represents everything she is supposed to detest."
-    },
     "tmdb:72785": {
       "key": "tmdb:72785",
       "title": "The Flight of the Eagle",
@@ -1199,6 +1227,34 @@
       "releaseDate": "1932-03-23",
       "overview": "Andre and Colette Bertier are happily married. When Colette introduces her husband to her flirtatious best friend, Mitzi, he does his best to resist her advances. But she is persistent, and very cute, and he succumbs. Mitzi's husband wants to divorce her, and has been having her tailed. Andre gets caught, and must confess to his wife. But Colette has had problems resisting the attentions of another man herself, and they forgive each other."
     },
+    "tmdb:42488": {
+      "key": "tmdb:42488",
+      "title": "The New Land",
+      "year": 1972,
+      "director": "Jan Troell",
+      "runtime": 202,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/eC9SDdBwCa0FGckc76q1MBxlks9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/4CEtNdl70l4v0AcICcNyU6McvjQ.jpg",
+      "tmdbId": 42488,
+      "popularity": 1.1807,
+      "releaseDate": "1972-02-26",
+      "overview": "A Swedish immigrant family struggles to adapt to their new life on the American frontier during the second half of the 19th century amidst civil war, native uprising and the lure of gold in California."
+    },
+    "tmdb:67319": {
+      "key": "tmdb:67319",
+      "title": "So This Is Paris",
+      "year": 1926,
+      "director": "Ernst Lubitsch",
+      "runtime": 67,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/bVcYRrzmA95SIlPVd1RGGrd17XA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/vATgYWzGR8ByhZZNebhw1Fx3vG9.jpg",
+      "tmdbId": 67319,
+      "popularity": 1.1055,
+      "releaseDate": "1926-07-31",
+      "overview": "Paul and Suzanne Giraud are happily married and living in a quiet neighborhood. When Suzanne notices that their new neighbors are expressive dancers in revealing outfits, she demands Paul speak to them about their lack of morality. Paul discovers that the woman is Georgette Lalle, an old flame."
+    },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
       "title": "Hundreds of Beavers",
@@ -1296,123 +1352,18 @@
       "popularity": 12.5067,
       "releaseDate": "1988-11-17",
       "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist."
+    },
+    "t:filipinana": {
+      "key": "t:filipinana",
+      "title": "FILIPIÑANA",
+      "year": 2926,
+      "director": "Rafael Manuel",
+      "overview": "Amid stifling heat and pervasive drought, Isabel (Jorrybell Agoto), a 17-year-old Ilokana from the rural north, works at a posh country club outside Manila, lining up golf balls for powerful men to drive into the verdant horizon. New to the job, she wanders the immaculate grounds sampling its luxuries as members, including an industrialist and his expatriate niece, the club president and his pampered wife, and a slew of Chinese tourists, engage in a complex dance with the club’s doting and subservient staff. But something is rotting beneath the pristine fairways of the elite resort, as Isabel discovers when she tries to return a mislaid golf club to its patriarchal director, Dr. Palanca (Teroy Guzman). The deeper she journeys into its most exclusive corners, the closer she gets to the violent truths of the club, her native Philippines, and her own past..",
+      "runtime": 100,
+      "backdrop": "https://cinema.cafilm.org/drive_serve/filipiana/0-600.webp"
     }
   },
   "screenings": [
-    {
-      "id": "vogue:2026-12-18:16:00:tmdb:196867",
-      "venueId": "vogue",
-      "filmKey": "tmdb:196867",
-      "date": "2026-12-18",
-      "time": "16:00",
-      "url": "https://voguemovies.com/calendar-of-events/annie-december-18",
-      "source": "vogue"
-    },
-    {
-      "id": "newparkway:2026-12-18:18:00:tmdb:10719",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "url": "https://thenewparkway.com/movie/elf-pasta-at-the-parkway/",
-      "note": "Pasta at the Parkway",
-      "source": "newparkway"
-    },
-    {
-      "id": "roxie:2026-12-18:18:20:tmdb:13398",
-      "venueId": "roxie",
-      "filmKey": "tmdb:13398",
-      "date": "2026-12-18",
-      "time": "18:20",
-      "url": "https://roxie.com/film/new-people-tokyo-godfathers/",
-      "source": "roxie"
-    },
-    {
-      "id": "balboa:2026-12-18:19:00:tmdb:18462",
-      "venueId": "balboa",
-      "filmKey": "tmdb:18462",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/night-of-the-comet-december-18",
-      "note": "Presented as part of",
-      "source": "balboa"
-    },
-    {
-      "id": "vogue:2026-12-18:19:00:tmdb:11881",
-      "venueId": "vogue",
-      "filmKey": "tmdb:11881",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "url": "https://voguemovies.com/calendar-of-events/miracle-on-34th-street-december-18",
-      "source": "vogue"
-    },
-    {
-      "id": "bampfa:2026-12-18:19:00:tmdb:1859",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:1859",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "url": "https://bampfa.org/event/ninotchka",
-      "format": "DCP",
-      "note": "A Touch of Lubitsch: The Hollywood Years",
-      "source": "bampfa"
-    },
-    {
-      "id": "balboa:2026-12-18:19:30:tmdb:927",
-      "venueId": "balboa",
-      "filmKey": "tmdb:927",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/gremlins-december-18",
-      "source": "balboa"
-    },
-    {
-      "id": "4star:2026-12-18:20:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-country-risque-samantha-henson",
-      "note": "Country Risquè",
-      "source": "4star"
-    },
-    {
-      "id": "newparkway:2026-12-18:20:15:tmdb:1019939",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-18",
-      "time": "20:15",
-      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
-      "source": "newparkway"
-    },
-    {
-      "id": "roxie:2026-12-18:20:30:tmdb:11830",
-      "venueId": "roxie",
-      "filmKey": "tmdb:11830",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "url": "https://roxie.com/film/new-people-tampopo/",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-18:21:35:tmdb:31767",
-      "venueId": "roxie",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-18",
-      "time": "21:35",
-      "url": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-18:22:40:tmdb:36685",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:36685",
-      "date": "2026-12-18",
-      "time": "22:40",
-      "url": "https://thenewparkway.com/movie/rocky-horror-picture-show/",
-      "source": "newparkway"
-    },
     {
       "id": "4star:2026-12-19:12:15:tmdb:10437",
       "venueId": "4star",
@@ -2175,6 +2126,15 @@
       "source": "balboa"
     },
     {
+      "id": "roxie:2027-01-01:15:00:tmdb:106373",
+      "venueId": "roxie",
+      "filmKey": "tmdb:106373",
+      "date": "2027-01-01",
+      "time": "15:00",
+      "url": "https://roxie.com/film/that-day-on-the-beach/",
+      "source": "roxie"
+    },
+    {
       "id": "alamo:2027-01-01:21:45:tmdb:11474",
       "venueId": "alamo",
       "filmKey": "tmdb:11474",
@@ -2326,6 +2286,16 @@
       "source": "alamo"
     },
     {
+      "id": "rafael:2027-01-06:19:00:t:filipinana",
+      "venueId": "rafael",
+      "filmKey": "t:filipinana",
+      "date": "2027-01-06",
+      "time": "19:00",
+      "url": "https://cinema.cafilm.org/film/filipiana",
+      "note": "The Shortlist",
+      "source": "rafael"
+    },
+    {
       "id": "alamo:2027-01-06:21:15:tmdb:11699",
       "venueId": "alamo",
       "filmKey": "tmdb:11699",
@@ -2334,6 +2304,25 @@
       "url": "https://drafthouse.com/sf/show/weird-wednesday-bad-lieutenant-port-of-call-new-orleans?cinemaId=0801&sessionId=85021",
       "note": "Weird Wednesday · Nic Cage and Herzog, sitting in a tree…",
       "source": "alamo"
+    },
+    {
+      "id": "rafael:2027-01-07:16:15:t:filipinana",
+      "venueId": "rafael",
+      "filmKey": "t:filipinana",
+      "date": "2027-01-07",
+      "time": "16:15",
+      "url": "https://cinema.cafilm.org/film/filipiana",
+      "note": "The Shortlist",
+      "source": "rafael"
+    },
+    {
+      "id": "roxie:2027-01-07:18:00:tmdb:106373",
+      "venueId": "roxie",
+      "filmKey": "tmdb:106373",
+      "date": "2027-01-07",
+      "time": "18:00",
+      "url": "https://roxie.com/film/that-day-on-the-beach/",
+      "source": "roxie"
     },
     {
       "id": "alamo:2027-01-07:19:00:tmdb:1599181",
@@ -2450,6 +2439,16 @@
       "url": "https://www.balboamovies.com/calendar-of-events/badlands-january-10",
       "note": "Badlands",
       "source": "balboa"
+    },
+    {
+      "id": "roxie:2027-01-10:15:50:tmdb:935",
+      "venueId": "roxie",
+      "filmKey": "tmdb:935",
+      "date": "2027-01-10",
+      "time": "15:50",
+      "url": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/",
+      "format": "35mm",
+      "source": "roxie"
     },
     {
       "id": "bampfa:2027-01-10:17:00:tmdb:19",
@@ -2594,6 +2593,15 @@
       "source": "bampfa"
     },
     {
+      "id": "roxie:2027-01-15:18:00:tmdb:88811",
+      "venueId": "roxie",
+      "filmKey": "tmdb:88811",
+      "date": "2027-01-15",
+      "time": "18:00",
+      "url": "https://roxie.com/film/goodbye-south-goodbye/",
+      "source": "roxie"
+    },
+    {
       "id": "bampfa:2027-01-15:19:00:tmdb:68",
       "venueId": "bampfa",
       "filmKey": "tmdb:68",
@@ -2622,6 +2630,74 @@
       "time": "21:30",
       "url": "https://drafthouse.com/sf/show/blue-ruin?cinemaId=0801&sessionId=84656",
       "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-16:11:00:tmdb:22094",
+      "venueId": "alamo",
+      "filmKey": "tmdb:22094",
+      "date": "2027-01-16",
+      "time": "11:00",
+      "url": "https://drafthouse.com/sf/show/hard-times?cinemaId=0801&sessionId=85041",
+      "source": "alamo"
+    },
+    {
+      "id": "roxie:2027-01-16:13:00:tmdb:84765",
+      "venueId": "roxie",
+      "filmKey": "tmdb:84765",
+      "date": "2027-01-16",
+      "time": "13:00",
+      "url": "https://roxie.com/film/arthouse-50-perfumed-nightmare/",
+      "source": "roxie"
+    },
+    {
+      "id": "bampfa:2027-01-16:13:00:tmdb:42488",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:42488",
+      "date": "2027-01-16",
+      "time": "13:00",
+      "url": "https://bampfa.org/event/new-land",
+      "format": "4K",
+      "note": "Everlasting Moments: The Cinema of Jan Troell · 4K Digital Restoration",
+      "source": "bampfa"
+    },
+    {
+      "id": "balboa:2027-01-16:14:30:tmdb:1244492",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1244492",
+      "date": "2027-01-16",
+      "time": "14:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-16",
+      "note": "Look Back",
+      "source": "balboa"
+    },
+    {
+      "id": "alamo:2027-01-16:15:00:tmdb:329",
+      "venueId": "alamo",
+      "filmKey": "tmdb:329",
+      "date": "2027-01-16",
+      "time": "15:00",
+      "url": "https://drafthouse.com/sf/show/jurassic-park?cinemaId=0801&sessionId=85042",
+      "source": "alamo"
+    },
+    {
+      "id": "roxie:2027-01-16:18:15:tmdb:88811",
+      "venueId": "roxie",
+      "filmKey": "tmdb:88811",
+      "date": "2027-01-16",
+      "time": "18:15",
+      "url": "https://roxie.com/film/goodbye-south-goodbye/",
+      "source": "roxie"
+    },
+    {
+      "id": "bampfa:2027-01-16:18:30:tmdb:67319",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:67319",
+      "date": "2027-01-16",
+      "time": "18:30",
+      "url": "https://bampfa.org/event/so-paris",
+      "format": "35mm",
+      "note": "A Touch of Lubitsch: The Hollywood Years · 35mm Archival Print",
+      "source": "bampfa"
     }
   ],
   "festivals": [
@@ -2639,7 +2715,7 @@
       "programme": [
         {
           "date": "2027-01-01",
-          "time": "18:20",
+          "time": "18:25",
           "title": "Short Film Tour",
           "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
         },
