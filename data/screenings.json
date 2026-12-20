@@ -1,62 +1,6 @@
 {
-  "generatedAt": "2026-12-19T17:25:52.177Z",
+  "generatedAt": "2026-12-20T17:35:27.046Z",
   "films": {
-    "tmdb:627110": {
-      "key": "tmdb:627110",
-      "title": "Rex: A Dinosaur's Story",
-      "year": 1993,
-      "director": "Haruki Kadokawa",
-      "runtime": 106,
-      "genre": "Family",
-      "poster": "https://image.tmdb.org/t/p/w500/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/AsuFYXE29KwC9csN6BicWRK0xDa.jpg",
-      "tmdbId": 627110,
-      "popularity": 1.0415,
-      "releaseDate": "1993-07-03",
-      "overview": "A young girl befriends an infant T-rex after her paleontologist father nurtures a lair of lost dinosaur eggs."
-    },
-    "tmdb:511": {
-      "key": "tmdb:511",
-      "title": "The Promised Land",
-      "year": 1975,
-      "director": "Andrzej Wajda",
-      "runtime": 179,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/pjk8K5MpQJX0XczTC2KOVWNj0lC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/xQa198uEb8DLwQntDwO9jlilXcC.jpg",
-      "tmdbId": 511,
-      "popularity": 1.1673,
-      "releaseDate": "1975-02-21",
-      "overview": "At the turn of the century, Lodz, Poland, was a quick-paced manufacturing center for textiles, replete with cutthroat industrialists and unsafe working conditions. Three young friends, a Pole, a Jew, and a German, pool their money together to build a factory."
-    },
-    "tmdb:9880": {
-      "key": "tmdb:9880",
-      "title": "The Princess Diaries",
-      "year": 2001,
-      "director": "Garry Marshall",
-      "runtime": 115,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ktPixrzD9Rbet7Co4uUWxyR9191.jpg",
-      "tmdbId": 9880,
-      "popularity": 9.7136,
-      "releaseDate": "2001-08-03",
-      "overview": "A socially awkward but very bright 15-year-old girl being raised by a single mom discovers that she is the princess of a small European country because of the recent death of her long-absent father, who, unknown to her, was the crown prince of Genovia. She must make a choice between continuing the life of a San Francisco teen or stepping up to the throne."
-    },
-    "tmdb:850": {
-      "key": "tmdb:850",
-      "title": "A Christmas Story",
-      "year": 1983,
-      "director": "Bob Clark",
-      "runtime": 93,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
-      "tmdbId": 850,
-      "popularity": 8.9344,
-      "releaseDate": "1983-11-18",
-      "overview": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s."
-    },
     "tmdb:13398": {
       "key": "tmdb:13398",
       "title": "Tokyo Godfathers",
@@ -239,20 +183,6 @@
       "releaseDate": "1979-01-08",
       "overview": "Kidlat, a Filipino jeepney driver, is fascinated by the idea of the American space programme and by Western society as a whole. When he moves to Paris, disillusionment sets in as his dreams are gradually shattered."
     },
-    "tmdb:10719": {
-      "key": "tmdb:10719",
-      "title": "Elf",
-      "year": 2003,
-      "director": "Jon Favreau",
-      "runtime": 97,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "tmdbId": 10719,
-      "popularity": 10.8683,
-      "releaseDate": "2003-11-07",
-      "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
-    },
     "tmdb:29005": {
       "key": "tmdb:29005",
       "title": "McCabe & Mrs. Miller",
@@ -421,6 +351,20 @@
       "releaseDate": "2019-09-12",
       "overview": "Kate and Matt discover that a part of their house can grant wishes. In the wake of two miscarriages, what they want most is a child."
     },
+    "tmdb:13342": {
+      "key": "tmdb:13342",
+      "title": "Fast Times at Ridgemont High",
+      "year": 1982,
+      "director": "Amy Heckerling",
+      "runtime": 90,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/e15rmfjf0m6EGLe4MnNhwD3Dd1W.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/mHbnNX6jxpndW03yGXslHcBOaZv.jpg",
+      "tmdbId": 13342,
+      "popularity": 4.5978,
+      "releaseDate": "1982-08-13",
+      "overview": "A group of Southern-California high school students ignore their studies in favor of indulging in their teenage distractions."
+    },
     "tmdb:11033": {
       "key": "tmdb:11033",
       "title": "Dressed to Kill",
@@ -463,6 +407,20 @@
       "releaseDate": "1987-12-11",
       "overview": "On the planet Gandahar where peace reigns and poverty is unknown, this utopian lifestyle is upset by reports of people at the outlying frontiers being turned to stone. Sylvain is sent to investigate this mysterious threat."
     },
+    "tmdb:793": {
+      "key": "tmdb:793",
+      "title": "Blue Velvet",
+      "year": 1986,
+      "director": "David Lynch",
+      "runtime": 120,
+      "genre": "Mystery",
+      "poster": "https://image.tmdb.org/t/p/w500/6v1zYh2FKOYVddY5pCQhd4PO9uX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/s1CBwblInR0ZBIv59CSko2QdLD3.jpg",
+      "tmdbId": 793,
+      "popularity": 9.4029,
+      "releaseDate": "1986-09-19",
+      "overview": "The discovery of a severed human ear found in a field leads a young man on an investigation related to a beautiful, mysterious nightclub singer and a group of psychopathic criminals who have kidnapped her child."
+    },
     "tmdb:1244492": {
       "key": "tmdb:1244492",
       "title": "Look Back",
@@ -477,33 +435,19 @@
       "releaseDate": "2024-06-28",
       "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing."
     },
-    "tmdb:11881": {
-      "key": "tmdb:11881",
-      "title": "Miracle on 34th Street",
-      "year": 1947,
-      "director": "George Seaton",
-      "runtime": 96,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
-      "tmdbId": 11881,
-      "popularity": 14.8816,
-      "releaseDate": "1947-06-04",
-      "overview": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
-    },
-    "tmdb:196867": {
-      "key": "tmdb:196867",
-      "title": "Annie",
-      "year": 2014,
-      "director": "Will Gluck",
-      "runtime": 118,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/aKAM9V0izx4VhsdyAdBvAB26UCZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/j3snmrxqxT60FrH1Z8i54fGnHZJ.jpg",
-      "tmdbId": 196867,
-      "popularity": 7.7077,
-      "releaseDate": "2014-12-18",
-      "overview": "Annie is a young, happy foster kid who's also tough enough to make her way on the streets of New York in 2014. Originally left by her parents as a baby with the promise that they'd be back for her someday, it's been a hard knock life ever since with her mean foster mom Miss Hannigan. But everything's about to change when the hard-nosed tycoon and New York mayoral candidate Will Stacks—advised by his brilliant VP and his shrewd and scheming campaign advisor—makes a thinly-veiled campaign move and takes her in. Stacks believes he's her guardian angel, but Annie's self-assured nature and bright, sun-will-come-out-tomorrow outlook on life just might mean it's the other way around."
+    "tmdb:12395": {
+      "key": "tmdb:12395",
+      "title": "Thunderheart",
+      "year": 1992,
+      "director": "Michael Apted",
+      "runtime": 119,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/uGbVd9gzRHk70E8WQPZcjiv6ZLk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ezqMGAZNg1y2b3TPU9jWKUL8rKM.jpg",
+      "tmdbId": 12395,
+      "popularity": 2.6313,
+      "releaseDate": "1992-04-03",
+      "overview": "A young mixed-blood FBI agent is assigned to work with a cynical veteran investigator on a murder on a poverty-stricken Sioux reservation."
     },
     "tmdb:5825": {
       "key": "tmdb:5825",
@@ -603,34 +547,6 @@
       "releaseDate": "1955-01-17",
       "overview": "In a tributary of the Amazon, a monster – half-man, half-fish – is captured and placed in a reservoir in a Florida national park to be observed by scientists."
     },
-    "tmdb:13187": {
-      "key": "tmdb:13187",
-      "title": "A Charlie Brown Christmas",
-      "year": 1965,
-      "director": "Bill Melendez",
-      "runtime": 25,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/6fDmxNVFGSYlVR01zbYSZ4M0lU0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
-      "tmdbId": 13187,
-      "popularity": 7.6536,
-      "releaseDate": "1965-12-09",
-      "overview": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas."
-    },
-    "tmdb:9587": {
-      "key": "tmdb:9587",
-      "title": "Little Women",
-      "year": 1994,
-      "director": "Gillian Armstrong",
-      "runtime": 115,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/lmMVUuu2hHX6qrpcusiuSGU8HaC.jpg",
-      "tmdbId": 9587,
-      "popularity": 5.1664,
-      "releaseDate": "1994-12-21",
-      "overview": "Four sisters come of age in America in the aftermath of the Civil War."
-    },
     "tmdb:909": {
       "key": "tmdb:909",
       "title": "Meet Me in St. Louis",
@@ -645,6 +561,20 @@
       "releaseDate": "1944-11-28",
       "overview": "A year in the life of a turn-of-the-century middle class family, leading up to the opening of the 1904 St. Louis World's Fair."
     },
+    "tmdb:13187": {
+      "key": "tmdb:13187",
+      "title": "A Charlie Brown Christmas",
+      "year": 1965,
+      "director": "Bill Melendez",
+      "runtime": 25,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/6fDmxNVFGSYlVR01zbYSZ4M0lU0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
+      "tmdbId": 13187,
+      "popularity": 7.6536,
+      "releaseDate": "1965-12-09",
+      "overview": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas."
+    },
     "tmdb:17979": {
       "key": "tmdb:17979",
       "title": "A Christmas Carol",
@@ -658,6 +588,20 @@
       "popularity": 17.398,
       "releaseDate": "2009-11-04",
       "overview": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
+    },
+    "tmdb:9587": {
+      "key": "tmdb:9587",
+      "title": "Little Women",
+      "year": 1994,
+      "director": "Gillian Armstrong",
+      "runtime": 115,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lmMVUuu2hHX6qrpcusiuSGU8HaC.jpg",
+      "tmdbId": 9587,
+      "popularity": 5.1664,
+      "releaseDate": "1994-12-21",
+      "overview": "Four sisters come of age in America in the aftermath of the Civil War."
     },
     "tmdb:1021107": {
       "key": "tmdb:1021107",
@@ -851,6 +795,20 @@
       "popularity": 2.4597,
       "overview": "A tormented secret agent with emotional and psychological problems attempts to stop an international cyber attack. This dark emotional mystery intensifies as he is betrayed by those he trusts and loves."
     },
+    "tmdb:10719": {
+      "key": "tmdb:10719",
+      "title": "Elf",
+      "year": 2003,
+      "director": "Jon Favreau",
+      "runtime": 97,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "tmdbId": 10719,
+      "popularity": 10.8683,
+      "releaseDate": "2003-11-07",
+      "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
+    },
     "tmdb:20287": {
       "key": "tmdb:20287",
       "title": "Extreme Prejudice",
@@ -948,6 +906,20 @@
       "popularity": 17.6221,
       "releaseDate": "1998-02-28",
       "overview": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
+    },
+    "tmdb:96724": {
+      "key": "tmdb:96724",
+      "title": "Anna Karenina",
+      "year": 2012,
+      "director": "Joe Wright",
+      "runtime": 129,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/b9mvt1kKqDuveD1AJuGSkBEuagU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8gJiN2chb3JY2K0gjE5M2Mwi8ZG.jpg",
+      "tmdbId": 96724,
+      "popularity": 5.8913,
+      "releaseDate": "2012-09-06",
+      "overview": "In Imperial Russia, Anna, wife of the officer Karenin, goes to Moscow to visit her brother. On the way, she meets charming cavalry officer Vronsky, to whom she's immediately attracted. But in St. Petersburg’s high society, a relationship like this could destroy a woman’s reputation."
     },
     "tmdb:22244": {
       "key": "tmdb:22244",
@@ -1047,6 +1019,20 @@
       "releaseDate": "1972-12-13",
       "overview": "A recently released ex-convict and his loyal wife go on the run after a heist goes wrong."
     },
+    "tmdb:14729": {
+      "key": "tmdb:14729",
+      "title": "The Long Riders",
+      "year": 1980,
+      "director": "Walter Hill",
+      "runtime": 100,
+      "genre": "Western",
+      "poster": "https://image.tmdb.org/t/p/w500/1Dk9dieSkZeiEVarZFsPJdF9Qel.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/hFidONuvMRoWdpgsysBRknXU74J.jpg",
+      "tmdbId": 14729,
+      "popularity": 2.4334,
+      "releaseDate": "1980-05-16",
+      "overview": "The origins, exploits and the ultimate fate of the James gang is told in a sympathetic portrayal of the bank robbers made up of brothers who begin their legendary bank raids because of revenge."
+    },
     "tmdb:11474": {
       "key": "tmdb:11474",
       "title": "The Warriors",
@@ -1086,20 +1072,6 @@
       "popularity": 0.1697,
       "releaseDate": "2022-09-22",
       "overview": "Among everything obscure in an image, there is always the camera. This Isn’t What It Appears reconstructs and radicalizes the ways to see and interpret archival photographs of Korean women taken in the 1950s by American soldiers stationed in South Korea. This film attempts to reveal the camera within the frame, not as an omniscient eye but as a reciprocal medium that subverts the hierarchy in an image."
-    },
-    "tmdb:72785": {
-      "key": "tmdb:72785",
-      "title": "The Flight of the Eagle",
-      "year": 1982,
-      "director": "Jan Troell",
-      "runtime": 140,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/azCz5nVSHUuHt3HQ99cZSNf2heA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/cmut591ASCNLH7XemJqjItn1C34.jpg",
-      "tmdbId": 72785,
-      "popularity": 0.8421,
-      "releaseDate": "1982-08-26",
-      "overview": "The Swedish 19th century engineer Salomon August Andrée sets out to become the first man on the north pole. His idea is to launch a polar expedition using a hydrogen balloon, together with two friends. The balloon, \"The Eagle\", takes off from Svalbard in 1897, but the three men are never heard from again."
     },
     "tmdb:20334": {
       "key": "tmdb:20334",
@@ -1255,6 +1227,20 @@
       "releaseDate": "1926-07-31",
       "overview": "Paul and Suzanne Giraud are happily married and living in a quiet neighborhood. When Suzanne notices that their new neighbors are expressive dancers in revealing outfits, she demands Paul speak to them about their lack of morality. Paul discovers that the woman is Georgette Lalle, an old flame."
     },
+    "tmdb:53198": {
+      "key": "tmdb:53198",
+      "title": "My Voyage to Italy",
+      "year": 1999,
+      "director": "Martin Scorsese",
+      "runtime": 246,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/hygBynLFPb4YWStH6ha3vbU7pAM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/aOEsoi4PLECCsoNH0XQajlwupf6.jpg",
+      "tmdbId": 53198,
+      "popularity": 1.0262,
+      "releaseDate": "1999-09-11",
+      "overview": "World-renowned director Martin Scorsese narrates this journey through his favorites in Italian cinema."
+    },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
       "title": "Hundreds of Beavers",
@@ -1364,136 +1350,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "4star:2026-12-19:12:15:tmdb:10437",
-      "venueId": "4star",
-      "filmKey": "tmdb:10437",
-      "date": "2026-12-19",
-      "time": "12:15",
-      "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-sat",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-19:13:10:tmdb:627110",
-      "venueId": "roxie",
-      "filmKey": "tmdb:627110",
-      "date": "2026-12-19",
-      "time": "13:10",
-      "url": "https://roxie.com/film/new-people-rex-a-dinosaurs-story/",
-      "source": "roxie"
-    },
-    {
-      "id": "4star:2026-12-19:14:30:tmdb:13187",
-      "venueId": "4star",
-      "filmKey": "tmdb:13187",
-      "date": "2026-12-19",
-      "time": "14:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/charlie-christmas-sat",
-      "note": "That’s what Christmas is all about, Charlie Brown!",
-      "source": "4star"
-    },
-    {
-      "id": "bampfa:2026-12-19:15:00:tmdb:72785",
-      "venueId": "bampfa",
-      "filmKey": "tmdb:72785",
-      "date": "2026-12-19",
-      "time": "15:00",
-      "url": "https://bampfa.org/event/flight-eagle",
-      "format": "DCP",
-      "note": "Everlasting Moments: The Cinema of Jan Troell · Digital Restoration",
-      "source": "bampfa"
-    },
-    {
-      "id": "newparkway:2026-12-19:15:00:tmdb:1091",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1091",
-      "date": "2026-12-19",
-      "time": "15:00",
-      "url": "https://thenewparkway.com/movie/the-thing-space-on-screen/",
-      "note": "Space on Screen",
-      "source": "newparkway"
-    },
-    {
-      "id": "roxie:2026-12-19:15:05:tmdb:9880",
-      "venueId": "roxie",
-      "filmKey": "tmdb:9880",
-      "date": "2026-12-19",
-      "time": "15:05",
-      "url": "https://roxie.com/film/bay-area-movies-the-princess-diaries/",
-      "source": "roxie"
-    },
-    {
-      "id": "roxie:2026-12-19:15:30:tmdb:511",
-      "venueId": "roxie",
-      "filmKey": "tmdb:511",
-      "date": "2026-12-19",
-      "time": "15:30",
-      "url": "https://roxie.com/film/new-people-the-promised-land/",
-      "source": "roxie"
-    },
-    {
-      "id": "4star:2026-12-19:15:45:tmdb:9587",
-      "venueId": "4star",
-      "filmKey": "tmdb:9587",
-      "date": "2026-12-19",
-      "time": "15:45",
-      "url": "https://www.4-star-movies.com/calendar-of-events/little-women-1994-sat",
-      "source": "4star"
-    },
-    {
-      "id": "vogue:2026-12-19:16:30:tmdb:11881",
-      "venueId": "vogue",
-      "filmKey": "tmdb:11881",
-      "date": "2026-12-19",
-      "time": "16:30",
-      "url": "https://voguemovies.com/calendar-of-events/miracle-on-34th-street-december-19",
-      "source": "vogue"
-    },
-    {
-      "id": "balboa:2026-12-19:16:45:tmdb:10719",
-      "venueId": "balboa",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-19",
-      "time": "16:45",
-      "url": "https://www.balboamovies.com/calendar-of-events/elf-december-19",
-      "source": "balboa"
-    },
-    {
-      "id": "roxie:2026-12-19:18:30:tmdb:850",
-      "venueId": "roxie",
-      "filmKey": "tmdb:850",
-      "date": "2026-12-19",
-      "time": "18:30",
-      "url": "https://roxie.com/film/floating-features-a-christmas-story-1983/",
-      "source": "roxie"
-    },
-    {
-      "id": "vogue:2026-12-19:19:00:tmdb:196867",
-      "venueId": "vogue",
-      "filmKey": "tmdb:196867",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "url": "https://voguemovies.com/calendar-of-events/annie-december-19",
-      "source": "vogue"
-    },
-    {
-      "id": "4star:2026-12-19:19:45:tmdb:909",
-      "venueId": "4star",
-      "filmKey": "tmdb:909",
-      "date": "2026-12-19",
-      "time": "19:45",
-      "url": "https://www.4-star-movies.com/calendar-of-events/meet-me-st-louis-2026-sat",
-      "source": "4star"
-    },
-    {
-      "id": "newparkway:2026-12-19:21:55:tmdb:1019939",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-19",
-      "time": "21:55",
-      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
-      "source": "newparkway"
-    },
     {
       "id": "4star:2026-12-20:12:05:tmdb:909",
       "venueId": "4star",
@@ -1732,15 +1588,6 @@
       "source": "roxie"
     },
     {
-      "id": "alamo:2026-12-22:19:00:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85128",
-      "source": "alamo"
-    },
-    {
       "id": "balboa:2026-12-22:19:00:tmdb:296100",
       "venueId": "balboa",
       "filmKey": "tmdb:296100",
@@ -1748,6 +1595,15 @@
       "time": "19:00",
       "url": "https://www.balboamovies.com/calendar-of-events/the-night-before-december-22",
       "source": "balboa"
+    },
+    {
+      "id": "alamo:2026-12-22:19:00:tmdb:10719",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10719",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85128",
+      "source": "alamo"
     },
     {
       "id": "balboa:2026-12-22:19:30:tmdb:16938",
@@ -2343,6 +2199,16 @@
       "source": "castro"
     },
     {
+      "id": "balboa:2027-01-08:19:30:tmdb:13342",
+      "venueId": "balboa",
+      "filmKey": "tmdb:13342",
+      "date": "2027-01-08",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/fast-times-at-ridgemont-high-january-8",
+      "note": "Fast Times at Ridgemont High",
+      "source": "balboa"
+    },
+    {
       "id": "castro:2027-01-08:20:00:tmdb:62",
       "venueId": "castro",
       "filmKey": "tmdb:62",
@@ -2582,6 +2448,17 @@
       "source": "bampfa"
     },
     {
+      "id": "balboa:2027-01-14:19:30:tmdb:793",
+      "venueId": "balboa",
+      "filmKey": "tmdb:793",
+      "date": "2027-01-14",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/blue-velvet-january-14",
+      "format": "35mm",
+      "note": "Blue Velvet",
+      "source": "balboa"
+    },
+    {
       "id": "bampfa:2027-01-15:16:30:tmdb:43145",
       "venueId": "bampfa",
       "filmKey": "tmdb:43145",
@@ -2698,6 +2575,67 @@
       "format": "35mm",
       "note": "A Touch of Lubitsch: The Hollywood Years · 35mm Archival Print",
       "source": "bampfa"
+    },
+    {
+      "id": "bampfa:2027-01-17:13:00:tmdb:53198",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:53198",
+      "date": "2027-01-17",
+      "time": "13:00",
+      "url": "https://bampfa.org/event/my-voyage-italy",
+      "format": "DCP",
+      "note": "Martin Scorsese Pictures",
+      "source": "bampfa"
+    },
+    {
+      "id": "balboa:2027-01-17:14:00:tmdb:1244492",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1244492",
+      "date": "2027-01-17",
+      "time": "14:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-17",
+      "note": "Look Back",
+      "source": "balboa"
+    },
+    {
+      "id": "alamo:2027-01-17:16:00:tmdb:14729",
+      "venueId": "alamo",
+      "filmKey": "tmdb:14729",
+      "date": "2027-01-17",
+      "time": "16:00",
+      "url": "https://drafthouse.com/sf/show/the-long-riders?cinemaId=0801&sessionId=85043",
+      "source": "alamo"
+    },
+    {
+      "id": "balboa:2027-01-17:16:30:tmdb:12395",
+      "venueId": "balboa",
+      "filmKey": "tmdb:12395",
+      "date": "2027-01-17",
+      "time": "16:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/thunderheart-january-17",
+      "note": "Presented on VHS by Warped VHS",
+      "source": "balboa"
+    },
+    {
+      "id": "bampfa:2027-01-17:18:30:tmdb:62",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:62",
+      "date": "2027-01-17",
+      "time": "18:30",
+      "url": "https://bampfa.org/event/2001-space-odyssey",
+      "format": "4K",
+      "note": "RoboCoup: Cinema Envisions the Future · 4K Digital Restoration",
+      "source": "bampfa"
+    },
+    {
+      "id": "alamo:2027-01-17:19:00:tmdb:96724",
+      "venueId": "alamo",
+      "filmKey": "tmdb:96724",
+      "date": "2027-01-17",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/sad-girl-cinema-club-anna-karenina-2012?cinemaId=0801&sessionId=85044",
+      "note": "Sad Girl Cinema Club · A literary classic from iconic period piece duo Joe Wright & Keira Knightley",
+      "source": "alamo"
     }
   ],
   "festivals": [
