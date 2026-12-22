@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-12-21T21:22:04.673Z",
+  "generatedAt": "2026-12-22T19:44:06.375Z",
   "films": {
-    "tmdb:258480": {
-      "key": "tmdb:258480",
-      "title": "Carol",
-      "year": 2015,
-      "director": "Todd Haynes",
-      "runtime": 118,
-      "genre": "Romance",
-      "poster": "https://image.tmdb.org/t/p/w500/cJeled7EyPdur6TnCA5GYg0UVna.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2giW19Qb8Lmyd5XCyVU2avABvhZ.jpg",
-      "tmdbId": 258480,
-      "popularity": 9.1011,
-      "releaseDate": "2015-11-20",
-      "overview": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman."
-    },
-    "tmdb:65": {
-      "key": "tmdb:65",
-      "title": "8 Mile",
-      "year": 2002,
-      "director": "Curtis Hanson",
-      "runtime": 111,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/7BmQj8qE1FLuLTf7Xjf9sdIHzoa.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/jNG7pl0DkN1nzxnbZj4MCGf2VEG.jpg",
-      "tmdbId": 65,
-      "popularity": 8.4474,
-      "releaseDate": "2002-11-08",
-      "overview": "For Jimmy Smith, Jr., life is a daily fight just to keep hope alive. Feeding his dreams in Detroit's vibrant music scene, Jimmy wages an extraordinary personal struggle to find his own voice - and earn a place in a world where rhymes rule, legends are born and every moment… is another chance."
-    },
     "tmdb:10437": {
       "key": "tmdb:10437",
       "title": "The Muppet Christmas Carol",
@@ -168,34 +140,6 @@
       "popularity": 0.9264,
       "releaseDate": "1979-01-08",
       "overview": "Kidlat, a Filipino jeepney driver, is fascinated by the idea of the American space programme and by Western society as a whole. When he moves to Paris, disillusionment sets in as his dreams are gradually shattered."
-    },
-    "tmdb:345": {
-      "key": "tmdb:345",
-      "title": "Eyes Wide Shut",
-      "year": 1999,
-      "director": "Stanley Kubrick",
-      "runtime": 159,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
-      "tmdbId": 345,
-      "popularity": 22.7868,
-      "releaseDate": "1999-07-16",
-      "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head."
-    },
-    "tmdb:287903": {
-      "key": "tmdb:287903",
-      "title": "Krampus",
-      "year": 2015,
-      "director": "Michael Dougherty",
-      "runtime": 98,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/sAolMRD9rFSTU7tssfFuLEJJa7w.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/h3X1YZXNeklLNKRVOS6DHGRosog.jpg",
-      "tmdbId": 287903,
-      "popularity": 10.1951,
-      "releaseDate": "2015-11-26",
-      "overview": "When his dysfunctional family clashes over the holidays, young Max is disillusioned and turns his back on Christmas.  Little does he know, this lack of festive spirit has unleashed the wrath of Krampus: a demonic force of ancient evil intent on punishing non-believers."
     },
     "tmdb:296100": {
       "key": "tmdb:296100",
@@ -491,20 +435,6 @@
       "releaseDate": "1952-04-10",
       "overview": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
     },
-    "tmdb:9587": {
-      "key": "tmdb:9587",
-      "title": "Little Women",
-      "year": 1994,
-      "director": "Gillian Armstrong",
-      "runtime": 115,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/lmMVUuu2hHX6qrpcusiuSGU8HaC.jpg",
-      "tmdbId": 9587,
-      "popularity": 5.1664,
-      "releaseDate": "1994-12-21",
-      "overview": "Four sisters come of age in America in the aftermath of the Civil War."
-    },
     "tmdb:1021107": {
       "key": "tmdb:1021107",
       "title": "Rex",
@@ -641,20 +571,6 @@
       "popularity": 6.9955,
       "releaseDate": "2002-12-10",
       "overview": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago."
-    },
-    "tmdb:763329": {
-      "key": "tmdb:763329",
-      "title": "Red Rocket",
-      "year": 2021,
-      "director": "Sean Baker",
-      "runtime": 130,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/345gLhiNpItU1ICx8OxJQwjgPmH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/nRfJFQQ6OUVW4NV7wFzNDu57J3E.jpg",
-      "tmdbId": 763329,
-      "popularity": 2.9106,
-      "releaseDate": "2021-12-10",
-      "overview": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry."
     },
     "tmdb:13785": {
       "key": "tmdb:13785",
@@ -920,6 +836,20 @@
       "popularity": 4.4961,
       "releaseDate": "2001-02-03",
       "overview": "In the immense city of Tokyo, the darkness of the afterlife lures some of its inhabitants desperately trying to escape the sadness and isolation of the modern world."
+    },
+    "tmdb:5820": {
+      "key": "tmdb:5820",
+      "title": "The Sentinel",
+      "year": 2006,
+      "director": "Clark Johnson",
+      "runtime": 108,
+      "genre": "Action",
+      "poster": "https://image.tmdb.org/t/p/w500/wPFVeVYuFhCnnOAZZHpMROCbssE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ewbqfunOZKC3qcMx6dc3R2oXnDz.jpg",
+      "tmdbId": 5820,
+      "popularity": 2.9414,
+      "releaseDate": "2006-04-19",
+      "overview": "Veteran Secret Service agent Pete Garrison investigates a colleague's murder and is subsequently framed as a mole in an assassination attempt on the President due to the machinations of a blackmailer who knows the secret he is hiding. Disgraced, dismissed, and now a fugitive with two relentless federal investigators hot on his heels, Garrison must both clear his name and save the president from assassination."
     },
     "tmdb:13570": {
       "key": "tmdb:13570",
@@ -1294,99 +1224,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "newparkway:2026-12-21:11:00:tmdb:1585",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1585",
-      "date": "2026-12-21",
-      "time": "11:00",
-      "url": "https://thenewparkway.com/movie/its-a-wonderful-life/",
-      "source": "newparkway"
-    },
-    {
-      "id": "newparkway:2026-12-21:13:40:tmdb:10719",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-21",
-      "time": "13:40",
-      "url": "https://thenewparkway.com/movie/elf/",
-      "source": "newparkway"
-    },
-    {
-      "id": "4star:2026-12-21:17:15:tmdb:10437",
-      "venueId": "4star",
-      "filmKey": "tmdb:10437",
-      "date": "2026-12-21",
-      "time": "17:15",
-      "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-mon",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-21:18:00:tmdb:258480",
-      "venueId": "roxie",
-      "filmKey": "tmdb:258480",
-      "date": "2026-12-21",
-      "time": "18:00",
-      "url": "https://roxie.com/film/carol/",
-      "source": "roxie"
-    },
-    {
-      "id": "balboa:2026-12-21:19:00:tmdb:345",
-      "venueId": "balboa",
-      "filmKey": "tmdb:345",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/eyes-wide-shut-december-21",
-      "format": "35mm",
-      "note": "Eyes Wide Shut",
-      "source": "balboa"
-    },
-    {
-      "id": "alamo:2026-12-21:19:00:tmdb:763329",
-      "venueId": "alamo",
-      "filmKey": "tmdb:763329",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "url": "https://drafthouse.com/sf/show/a24-x-alamo-cinema-club-mandatory-bundle-red-rocket?cinemaId=0801&sessionId=84134",
-      "note": "Alamo Drafthouse x A24 Cinema Club · See Sean Baker's Texas tale with an exclusive glass + A24 menu",
-      "source": "alamo"
-    },
-    {
-      "id": "balboa:2026-12-21:19:30:tmdb:287903",
-      "venueId": "balboa",
-      "filmKey": "tmdb:287903",
-      "date": "2026-12-21",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/krampus-december-21",
-      "source": "balboa"
-    },
-    {
-      "id": "4star:2026-12-21:19:30:tmdb:9587",
-      "venueId": "4star",
-      "filmKey": "tmdb:9587",
-      "date": "2026-12-21",
-      "time": "19:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/little-women-1994-mon",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-21:20:50:tmdb:65",
-      "venueId": "roxie",
-      "filmKey": "tmdb:65",
-      "date": "2026-12-21",
-      "time": "20:50",
-      "url": "https://roxie.com/film/staff-pick-8-mile/",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-21:21:15:tmdb:1019939",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-21",
-      "time": "21:15",
-      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
-      "source": "newparkway"
-    },
     {
       "id": "newparkway:2026-12-22:14:55:tmdb:1019939",
       "venueId": "newparkway",
@@ -1833,6 +1670,7 @@
       "date": "2027-01-01",
       "time": "15:00",
       "url": "https://roxie.com/film/that-day-on-the-beach/",
+      "note": "New Restoration",
       "source": "roxie"
     },
     {
@@ -2023,6 +1861,7 @@
       "date": "2027-01-07",
       "time": "18:00",
       "url": "https://roxie.com/film/that-day-on-the-beach/",
+      "note": "New Restoration",
       "source": "roxie"
     },
     {
@@ -2331,6 +2170,7 @@
       "date": "2027-01-15",
       "time": "18:00",
       "url": "https://roxie.com/film/goodbye-south-goodbye/",
+      "format": "4K",
       "source": "roxie"
     },
     {
@@ -2418,6 +2258,7 @@
       "date": "2027-01-16",
       "time": "18:15",
       "url": "https://roxie.com/film/goodbye-south-goodbye/",
+      "format": "4K",
       "source": "roxie"
     },
     {
@@ -2531,6 +2372,46 @@
       "url": "https://voguemovies.com/calendar-of-events/singin-in-the-rain-january-18",
       "note": "Monday, January 18",
       "source": "vogue"
+    },
+    {
+      "id": "alamo:2027-01-19:15:45:tmdb:11299",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11299",
+      "date": "2027-01-19",
+      "time": "15:45",
+      "url": "https://drafthouse.com/sf/show/special-event-cowboy-bebop-the-movie-subtitled-25th-anniversary-in-4k?cinemaId=0801&sessionId=85047",
+      "format": "4K",
+      "note": "25th Anniversary in 4K · A terrorist explosion releases a deadly virus on the masses",
+      "source": "alamo"
+    },
+    {
+      "id": "balboa:2027-01-19:17:00:tmdb:1244492",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1244492",
+      "date": "2027-01-19",
+      "time": "17:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-19",
+      "note": "Look Back",
+      "source": "balboa"
+    },
+    {
+      "id": "vogue:2027-01-19:19:30:tmdb:872",
+      "venueId": "vogue",
+      "filmKey": "tmdb:872",
+      "date": "2027-01-19",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/singin-in-the-rain-january-19",
+      "source": "vogue"
+    },
+    {
+      "id": "alamo:2027-01-19:21:30:tmdb:5820",
+      "venueId": "alamo",
+      "filmKey": "tmdb:5820",
+      "date": "2027-01-19",
+      "time": "21:30",
+      "url": "https://drafthouse.com/sf/show/terror-tuesday-the-sentinel?cinemaId=0801&sessionId=85049",
+      "note": "Terror Tuesday · She was young. She was beautiful. She was next!",
+      "source": "alamo"
     }
   ],
   "festivals": [
@@ -2539,9 +2420,9 @@
       "name": "2026 Sundance Film Festival",
       "venueId": "roxie",
       "startDate": "2027-01-01",
-      "endDate": "2027-01-03",
+      "endDate": "2027-01-05",
       "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/",
-      "showtimes": 2,
+      "showtimes": 5,
       "sample": [
         "Short Film Tour"
       ],
@@ -2553,8 +2434,26 @@
           "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
         },
         {
+          "date": "2027-01-02",
+          "time": "20:00",
+          "title": "Short Film Tour",
+          "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
+        },
+        {
           "date": "2027-01-03",
           "time": "13:00",
+          "title": "Short Film Tour",
+          "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "18:00",
+          "title": "Short Film Tour",
+          "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "20:45",
           "title": "Short Film Tour",
           "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
         }
