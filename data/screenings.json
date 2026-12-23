@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:44:06.375Z",
+  "generatedAt": "2026-12-23T19:24:36.022Z",
   "films": {
-    "tmdb:10437": {
-      "key": "tmdb:10437",
-      "title": "The Muppet Christmas Carol",
-      "year": 1992,
-      "director": "Brian Henson",
-      "runtime": 86,
-      "genre": "Music",
-      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
-      "tmdbId": 10437,
-      "popularity": 6.9288,
-      "releaseDate": "1992-12-11",
-      "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future."
-    },
     "tmdb:9300": {
       "key": "tmdb:9300",
       "title": "Orlando",
@@ -141,33 +127,47 @@
       "releaseDate": "1979-01-08",
       "overview": "Kidlat, a Filipino jeepney driver, is fascinated by the idea of the American space programme and by Western society as a whole. When he moves to Paris, disillusionment sets in as his dreams are gradually shattered."
     },
-    "tmdb:296100": {
-      "key": "tmdb:296100",
-      "title": "The Night Before",
-      "year": 2015,
-      "director": "Jonathan Levine",
-      "runtime": 101,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/rfeNBaiMBg0UQsBQFv1qsjTjZWn.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/eSZSS4TJ5W67OQp77AEx3T00DYn.jpg",
-      "tmdbId": 296100,
-      "popularity": 4.4077,
-      "releaseDate": "2015-11-20",
-      "overview": "In New York City for their annual tradition of Christmas Eve debauchery, three lifelong best friends set out to find the Holy Grail of Christmas parties since their yearly reunion might be coming to an end."
+    "tmdb:37797": {
+      "key": "tmdb:37797",
+      "title": "Whisper of the Heart",
+      "year": 1995,
+      "director": "Yoshifumi Kondo",
+      "runtime": 111,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/5FROLD8zpWFs9ja7aYho1uOMJHg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rphor0XQcYO4CQoQ6auaQm3UPap.jpg",
+      "tmdbId": 37797,
+      "popularity": 6.648,
+      "releaseDate": "1995-07-15",
+      "overview": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\""
     },
-    "tmdb:16938": {
-      "key": "tmdb:16938",
-      "title": "Black Christmas",
-      "year": 1974,
-      "director": "Bob Clark",
-      "runtime": 98,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
-      "tmdbId": 16938,
-      "popularity": 4.3065,
-      "releaseDate": "1974-10-11",
-      "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls."
+    "tmdb:16664": {
+      "key": "tmdb:16664",
+      "title": "All About Lily Chou-Chou",
+      "year": 2001,
+      "director": "Shunji Iwai",
+      "runtime": 146,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/pLBNmJUH9JYRCRsh349PJ22WpkS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/wTWy7b1SKslcNn1GDah6S7MQa5p.jpg",
+      "tmdbId": 16664,
+      "popularity": 5.063,
+      "releaseDate": "2001-10-06",
+      "overview": "Charts the troubled teenage years of students Yūichi Hasumi and Shūsuke Hoshino, exploring the shifting and complex power dynamics of their relationship against the backdrop of Yūichi's love for the dreamy and abstract music of pop star Lily Chou-Chou."
+    },
+    "tmdb:29371": {
+      "key": "tmdb:29371",
+      "title": "The Incredibly True Adventure of Two Girls in Love",
+      "year": 1995,
+      "director": "Maria Maggenti",
+      "runtime": 94,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/dPbYJaH1j7sgj1NuA4VRyb7O4Mt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/1QKNlJsClzzPkiuh3XwN0N9Iwm0.jpg",
+      "tmdbId": 29371,
+      "popularity": 1.676,
+      "releaseDate": "1995-06-16",
+      "overview": "An adventurous love story between two young women of different social and economic backgrounds who find themselves going through all the typical struggles of a new romance."
     },
     "tmdb:1585": {
       "key": "tmdb:1585",
@@ -336,20 +336,6 @@
       "popularity": 2.6313,
       "releaseDate": "1992-04-03",
       "overview": "A young mixed-blood FBI agent is assigned to work with a cynical veteran investigator on a murder on a poverty-stricken Sioux reservation."
-    },
-    "tmdb:55465": {
-      "key": "tmdb:55465",
-      "title": "A Very Harold & Kumar Christmas",
-      "year": 2011,
-      "director": "Todd Strauss-Schulson",
-      "runtime": 90,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/cncxLilRHKayn8VKhzjAMHkbN4f.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/A5VmqOiOXHUqX8QMnXuYJdIOXeD.jpg",
-      "tmdbId": 55465,
-      "popularity": 4.5236,
-      "releaseDate": "2011-11-04",
-      "overview": "Six years have elapsed since Guantanamo Bay, leaving Harold and Kumar estranged from one another with very different families, friends and lives. But when Kumar arrives on Harold's doorstep during the holiday season with a mysterious package in hand, he inadvertently burns down Harold's father-in-law's beloved Christmas tree. To fix the problem, Harold and Kumar embark on a mission through New York City to find the perfect Christmas tree, once again stumbling into trouble at every single turn."
     },
     "tmdb:840430": {
       "key": "tmdb:840430",
@@ -529,6 +515,34 @@
       "popularity": 1.0169,
       "releaseDate": "2009-11-20",
       "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
+    },
+    "tmdb:9340": {
+      "key": "tmdb:9340",
+      "title": "The Goonies",
+      "year": 1985,
+      "director": "Richard Donner",
+      "runtime": 114,
+      "genre": "Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/eBU7gCjTCj9n2LTxvCSIXXOvHkD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5qsyqA7FeYRymBmNbPBqBgqWPO4.jpg",
+      "tmdbId": 9340,
+      "popularity": 9.0279,
+      "releaseDate": "1985-06-07",
+      "overview": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first."
+    },
+    "tmdb:11176": {
+      "key": "tmdb:11176",
+      "title": "The Muppet Movie",
+      "year": 1979,
+      "director": "James Frawley",
+      "runtime": 97,
+      "genre": "Family",
+      "poster": "https://image.tmdb.org/t/p/w500/8LUjnIW5ph6pHoXDE3Zg4iVi6BV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5Z9tVIEGi2YxoQoAnJFlcaujUxD.jpg",
+      "tmdbId": 11176,
+      "popularity": 3.978,
+      "releaseDate": "1979-06-22",
+      "overview": "The Muppets gather to watch their newly-finished big-budget rich-and-famous feature film: a talent agent persuades Kermit the Frog to leave the swamp to pursue a career in Hollywood. On his way there, he meets a bear, a pig, a whatever (his future Muppet crew), and some special celebrity guest stars, while being chased by the desperate owner of a frog-leg restaurant!"
     },
     "tmdb:62": {
       "key": "tmdb:62",
@@ -1101,6 +1115,20 @@
       "releaseDate": "1999-09-11",
       "overview": "World-renowned director Martin Scorsese narrates this journey through his favorites in Italian cinema."
     },
+    "tmdb:307": {
+      "key": "tmdb:307",
+      "title": "Rome, Open City",
+      "year": 1945,
+      "director": "Roberto Rossellini",
+      "runtime": 104,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/ijGV4v8JxgbNzgEhqKdzHdaZn8a.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tt1YwEB5UVDKxCYwZEtpNUaDJIi.jpg",
+      "tmdbId": 307,
+      "popularity": 2.6915,
+      "releaseDate": "1945-10-08",
+      "overview": "During the Nazi occupation of 1944 Rome, Resistance leader Giorgio Manfredi is pursued by the Nazis as he seeks refuge and a means of escape."
+    },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
       "title": "Hundreds of Beavers",
@@ -1199,6 +1227,20 @@
       "releaseDate": "2006-10-04",
       "overview": "In post-9/11 New York City, an eclectic group of citizens find their lives entangled, personally, romantically, and sexually, at Shortbus, an underground Brooklyn salon infamous for its blend of art, music, politics, and carnality."
     },
+    "tmdb:8392": {
+      "key": "tmdb:8392",
+      "title": "My Neighbor Totoro",
+      "year": 1988,
+      "director": "Hayao Miyazaki",
+      "runtime": 86,
+      "genre": "Fantasy",
+      "poster": "https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+      "tmdbId": 8392,
+      "popularity": 19.347,
+      "releaseDate": "1988-04-16",
+      "overview": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her."
+    },
     "tmdb:11216": {
       "key": "tmdb:11216",
       "title": "Cinema Paradiso",
@@ -1224,71 +1266,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "newparkway:2026-12-22:14:55:tmdb:1019939",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-22",
-      "time": "14:55",
-      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
-      "source": "newparkway"
-    },
-    {
-      "id": "roxie:2026-12-22:18:00:tmdb:10437",
-      "venueId": "roxie",
-      "filmKey": "tmdb:10437",
-      "date": "2026-12-22",
-      "time": "18:00",
-      "url": "https://roxie.com/film/the-muppet-christmas-carol/",
-      "source": "roxie"
-    },
-    {
-      "id": "balboa:2026-12-22:19:00:tmdb:296100",
-      "venueId": "balboa",
-      "filmKey": "tmdb:296100",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-night-before-december-22",
-      "source": "balboa"
-    },
-    {
-      "id": "alamo:2026-12-22:19:00:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85128",
-      "source": "alamo"
-    },
-    {
-      "id": "balboa:2026-12-22:19:30:tmdb:16938",
-      "venueId": "balboa",
-      "filmKey": "tmdb:16938",
-      "date": "2026-12-22",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/black-christmas-december-22",
-      "source": "balboa"
-    },
-    {
-      "id": "vogue:2026-12-22:19:30:tmdb:55465",
-      "venueId": "vogue",
-      "filmKey": "tmdb:55465",
-      "date": "2026-12-22",
-      "time": "19:30",
-      "url": "https://voguemovies.com/calendar-of-events/a-very-harold-kumar-3d-christmas-december-22",
-      "format": "3D",
-      "note": "Projected in Digital 3D",
-      "source": "vogue"
-    },
-    {
-      "id": "4star:2026-12-22:20:00:tmdb:10437",
-      "venueId": "4star",
-      "filmKey": "tmdb:10437",
-      "date": "2026-12-22",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/muppet-christmas-2026-tue",
-      "source": "4star"
-    },
     {
       "id": "newparkway:2026-12-23:11:15:tmdb:10719",
       "venueId": "newparkway",
@@ -1393,11 +1370,11 @@
       "source": "balboa"
     },
     {
-      "id": "newparkway:2026-12-25:14:40:tmdb:14811",
+      "id": "newparkway:2026-12-25:14:50:tmdb:14811",
       "venueId": "newparkway",
       "filmKey": "tmdb:14811",
       "date": "2026-12-25",
-      "time": "14:40",
+      "time": "14:50",
       "url": "https://thenewparkway.com/movie/fiddler-on-the-roof/",
       "source": "newparkway"
     },
@@ -1568,11 +1545,11 @@
       "source": "roxie"
     },
     {
-      "id": "newparkway:2026-12-29:19:00:tmdb:9430",
+      "id": "newparkway:2026-12-29:18:30:tmdb:9430",
       "venueId": "newparkway",
       "filmKey": "tmdb:9430",
       "date": "2026-12-29",
-      "time": "19:00",
+      "time": "18:30",
       "url": "https://thenewparkway.com/movie/go/",
       "source": "newparkway"
     },
@@ -1683,6 +1660,16 @@
       "source": "alamo"
     },
     {
+      "id": "4star:2027-01-02:10:00:tmdb:9340",
+      "venueId": "4star",
+      "filmKey": "tmdb:9340",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/the-goonies-sat",
+      "note": "Popcorn Palace - FREE!",
+      "source": "4star"
+    },
+    {
       "id": "alamo:2027-01-02:18:45:tmdb:1410939",
       "venueId": "alamo",
       "filmKey": "tmdb:1410939",
@@ -1728,6 +1715,16 @@
       "time": "23:00",
       "url": "https://www.balboamovies.com/calendar-of-events/the-room-january-2",
       "source": "balboa"
+    },
+    {
+      "id": "4star:2027-01-03:10:00:tmdb:9340",
+      "venueId": "4star",
+      "filmKey": "tmdb:9340",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/the-goonies-sun",
+      "note": "Popcorn Palace - FREE!",
+      "source": "4star"
     },
     {
       "id": "alamo:2027-01-03:16:00:tmdb:13785",
@@ -1912,6 +1909,16 @@
       "source": "castro"
     },
     {
+      "id": "4star:2027-01-09:10:00:tmdb:11176",
+      "venueId": "4star",
+      "filmKey": "tmdb:11176",
+      "date": "2027-01-09",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/the-muppet-movie-sat",
+      "note": "Popcorn Palace - FREE!",
+      "source": "4star"
+    },
+    {
       "id": "alamo:2027-01-09:12:30:tmdb:5916",
       "venueId": "alamo",
       "filmKey": "tmdb:5916",
@@ -1969,6 +1976,16 @@
       "url": "https://www.balboamovies.com/calendar-of-events/dressed-to-kill-january-9",
       "note": "R.I.P. Michael Caine",
       "source": "balboa"
+    },
+    {
+      "id": "4star:2027-01-10:10:00:tmdb:11176",
+      "venueId": "4star",
+      "filmKey": "tmdb:11176",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/the-muppet-movie-sun",
+      "note": "Popcorn Palace - FREE!",
+      "source": "4star"
     },
     {
       "id": "newparkway:2027-01-10:10:00:tmdb:10830",
@@ -2174,6 +2191,16 @@
       "source": "roxie"
     },
     {
+      "id": "newparkway:2027-01-15:18:00:tmdb:8392",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:8392",
+      "date": "2027-01-15",
+      "time": "18:00",
+      "url": "https://thenewparkway.com/movie/my-neighbor-totoro-pasta-at-the-parkway/",
+      "note": "Pasta at the Parkway",
+      "source": "newparkway"
+    },
+    {
       "id": "bampfa:2027-01-15:19:00:tmdb:68",
       "venueId": "bampfa",
       "filmKey": "tmdb:68",
@@ -2252,6 +2279,15 @@
       "source": "alamo"
     },
     {
+      "id": "roxie:2027-01-16:16:00:tmdb:37797",
+      "venueId": "roxie",
+      "filmKey": "tmdb:37797",
+      "date": "2027-01-16",
+      "time": "16:00",
+      "url": "https://roxie.com/film/new-people-whisper-of-the-heart/",
+      "source": "roxie"
+    },
+    {
       "id": "roxie:2027-01-16:18:15:tmdb:88811",
       "venueId": "roxie",
       "filmKey": "tmdb:88811",
@@ -2259,6 +2295,15 @@
       "time": "18:15",
       "url": "https://roxie.com/film/goodbye-south-goodbye/",
       "format": "4K",
+      "source": "roxie"
+    },
+    {
+      "id": "roxie:2027-01-16:18:30:tmdb:16664",
+      "venueId": "roxie",
+      "filmKey": "tmdb:16664",
+      "date": "2027-01-16",
+      "time": "18:30",
+      "url": "https://roxie.com/film/new-people-all-about-lily-chou-chou/",
       "source": "roxie"
     },
     {
@@ -2271,6 +2316,15 @@
       "format": "35mm",
       "note": "A Touch of Lubitsch: The Hollywood Years · 35mm Archival Print",
       "source": "bampfa"
+    },
+    {
+      "id": "roxie:2027-01-17:13:00:tmdb:37797",
+      "venueId": "roxie",
+      "filmKey": "tmdb:37797",
+      "date": "2027-01-17",
+      "time": "13:00",
+      "url": "https://roxie.com/film/new-people-whisper-of-the-heart/",
+      "source": "roxie"
     },
     {
       "id": "bampfa:2027-01-17:13:00:tmdb:53198",
@@ -2412,6 +2466,47 @@
       "url": "https://drafthouse.com/sf/show/terror-tuesday-the-sentinel?cinemaId=0801&sessionId=85049",
       "note": "Terror Tuesday · She was young. She was beautiful. She was next!",
       "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-20:15:45:tmdb:11299",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11299",
+      "date": "2027-01-20",
+      "time": "15:45",
+      "url": "https://drafthouse.com/sf/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k?cinemaId=0801&sessionId=85050",
+      "format": "4K",
+      "note": "25th Anniversary in 4K · A terrorist explosion releases a deadly virus on the masses",
+      "source": "alamo"
+    },
+    {
+      "id": "balboa:2027-01-20:17:00:tmdb:1244492",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1244492",
+      "date": "2027-01-20",
+      "time": "17:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-20",
+      "note": "Look Back",
+      "source": "balboa"
+    },
+    {
+      "id": "roxie:2027-01-20:18:00:tmdb:29371",
+      "venueId": "roxie",
+      "filmKey": "tmdb:29371",
+      "date": "2027-01-20",
+      "time": "18:00",
+      "url": "https://roxie.com/film/the-incredibly-true-adventure-of-two-girls-in-love/",
+      "source": "roxie"
+    },
+    {
+      "id": "bampfa:2027-01-20:19:00:tmdb:307",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:307",
+      "date": "2027-01-20",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/rome-open-city",
+      "format": "4K",
+      "note": "Revelations: Four Films by Roberto Rossellini · 4K Digital Restoration",
+      "source": "bampfa"
     }
   ],
   "festivals": [
