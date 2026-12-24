@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:24:36.022Z",
+  "generatedAt": "2026-12-24T19:19:52.541Z",
   "films": {
     "tmdb:9300": {
       "key": "tmdb:9300",
@@ -183,20 +183,6 @@
       "releaseDate": "1946-12-20",
       "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
     },
-    "tmdb:844": {
-      "key": "tmdb:844",
-      "title": "2046",
-      "year": 2004,
-      "director": "Wong Kar-wai",
-      "runtime": 128,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/jIN65qw0Giplo4CshzMrxz204Wn.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8ASGDbVRdK0UX71fV7oknkquS7k.jpg",
-      "tmdbId": 844,
-      "popularity": 3.9812,
-      "releaseDate": "2004-09-29",
-      "overview": "Women enter and exit a science fiction author's life over the course of a few years after the author loses the woman he considers his one true love."
-    },
     "tmdb:36685": {
       "key": "tmdb:36685",
       "title": "The Rocky Horror Picture Show",
@@ -337,20 +323,6 @@
       "releaseDate": "1992-04-03",
       "overview": "A young mixed-blood FBI agent is assigned to work with a cynical veteran investigator on a murder on a poverty-stricken Sioux reservation."
     },
-    "tmdb:840430": {
-      "key": "tmdb:840430",
-      "title": "The Holdovers",
-      "year": 2023,
-      "director": "Alexander Payne",
-      "runtime": 133,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-      "tmdbId": 840430,
-      "popularity": 17.1628,
-      "releaseDate": "2023-10-27",
-      "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam."
-    },
     "tmdb:620350": {
       "key": "tmdb:620350",
       "title": "National Theatre Live: Fleabag",
@@ -420,19 +392,6 @@
       "popularity": 11.8925,
       "releaseDate": "1952-04-10",
       "overview": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
-    },
-    "tmdb:1021107": {
-      "key": "tmdb:1021107",
-      "title": "Rex",
-      "year": 2008,
-      "director": "Christopher L. Miller",
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/8ZUtLNKyFRrYSf0vQqNX1rBrxsq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/iVP6tJkPqTQ8aJiI8GRKYtPnONL.jpg",
-      "tmdbId": 1021107,
-      "popularity": 0.558,
-      "releaseDate": "2008-06-06",
-      "overview": "Chase attempts to save his farm from being stolen by the corrupt sheriff that framed and murdered his father 20 years earlier. In the process, Chase begins mixing meth in the farm's basement and becomes involved in a love triangle between his best friend and his girlfriend"
     },
     "tmdb:13187": {
       "key": "tmdb:13187",
@@ -935,6 +894,20 @@
       "releaseDate": "1979-02-01",
       "overview": "Prominent gang leader Cyrus calls a meeting of New York's gangs to set aside their turf wars and take over the city. At the meeting, a rival leader kills Cyrus, but a Coney Island gang called the Warriors is wrongly blamed for Cyrus' death. Before you know it, the cops and every gangbanger in town is hot on the Warriors' trail."
     },
+    "tmdb:636": {
+      "key": "tmdb:636",
+      "title": "THX 1138",
+      "year": 1971,
+      "director": "George Lucas",
+      "runtime": 86,
+      "genre": "Science Fiction",
+      "poster": "https://image.tmdb.org/t/p/w500/pPyEXW7h2SJRjTsHZqrIlXxOgW9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/fM9ODwfR7m8fI2g99M9WyhvqXtI.jpg",
+      "tmdbId": 636,
+      "popularity": 3.4791,
+      "releaseDate": "1971-03-11",
+      "overview": "People in the future live in a totalitarian society. A technician named THX 1138 lives a mundane life between work and taking a controlled consumption of drugs that the government uses to make puppets out of people. As THX is without drugs for the first time he has feelings for a woman and they start a secret relationship."
+    },
     "tmdb:11699": {
       "key": "tmdb:11699",
       "title": "The Bad Lieutenant - Port of Call: New Orleans",
@@ -1129,19 +1102,19 @@
       "releaseDate": "1945-10-08",
       "overview": "During the Nazi occupation of 1944 Rome, Resistance leader Giorgio Manfredi is pursued by the Nazis as he seeks refuge and a means of escape."
     },
-    "tmdb:1019939": {
-      "key": "tmdb:1019939",
-      "title": "Hundreds of Beavers",
-      "year": 2022,
-      "director": "Mike Cheslik",
-      "runtime": 108,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
-      "tmdbId": 1019939,
-      "popularity": 2.3785,
-      "releaseDate": "2024-01-26",
-      "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
+    "tmdb:8072": {
+      "key": "tmdb:8072",
+      "title": "Alphaville",
+      "year": 1965,
+      "director": "Jean-Luc Godard",
+      "runtime": 99,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/fFJP3D5fJDFxN7ChqSye1DZ0fTL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iOUhnp01rP9Xr5QG66LMAKSDkYv.jpg",
+      "tmdbId": 8072,
+      "popularity": 2.3762,
+      "releaseDate": "1965-05-05",
+      "overview": "Lemmy Caution is on a mission to eliminate Professor Von Braun, the creator of a malevolent computer that rules the city of Alphaville. Befriended by the scientist’s daughter Natasha, Lemmy must unravel the mysteries of the strictly logical Alpha 60 and teach Natasha the meaning of the word “love.”"
     },
     "tmdb:14811": {
       "key": "tmdb:14811",
@@ -1266,81 +1239,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "newparkway:2026-12-23:11:15:tmdb:10719",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-23",
-      "time": "11:15",
-      "url": "https://thenewparkway.com/movie/elf/",
-      "source": "newparkway"
-    },
-    {
-      "id": "newparkway:2026-12-23:15:00:tmdb:1585",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1585",
-      "date": "2026-12-23",
-      "time": "15:00",
-      "url": "https://thenewparkway.com/movie/its-a-wonderful-life/",
-      "source": "newparkway"
-    },
-    {
-      "id": "vogue:2026-12-23:16:30:tmdb:840430",
-      "venueId": "vogue",
-      "filmKey": "tmdb:840430",
-      "date": "2026-12-23",
-      "time": "16:30",
-      "url": "https://voguemovies.com/calendar-of-events/the-holdovers-december-23",
-      "source": "vogue"
-    },
-    {
-      "id": "alamo:2026-12-23:18:45:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-23",
-      "time": "18:45",
-      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85133",
-      "source": "alamo"
-    },
-    {
-      "id": "balboa:2026-12-23:19:00:tmdb:1585",
-      "venueId": "balboa",
-      "filmKey": "tmdb:1585",
-      "date": "2026-12-23",
-      "time": "19:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/its-a-wonderful-life-december-23-2026",
-      "note": "Arrive early for an hour long gramophone DJ set hosted by Robert Mailer Anderson and free holiday cocktails.",
-      "source": "balboa"
-    },
-    {
-      "id": "newparkway:2026-12-23:19:00:tmdb:1019939",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:1019939",
-      "date": "2026-12-23",
-      "time": "19:00",
-      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
-      "source": "newparkway"
-    },
-    {
-      "id": "balboa:2026-12-23:19:30:tmdb:844",
-      "venueId": "balboa",
-      "filmKey": "tmdb:844",
-      "date": "2026-12-23",
-      "time": "19:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/2046-december-23",
-      "note": "In the Mood for Love",
-      "source": "balboa"
-    },
-    {
-      "id": "4star:2026-12-23:20:00:tmdb:1021107",
-      "venueId": "4star",
-      "filmKey": "tmdb:1021107",
-      "date": "2026-12-23",
-      "time": "20:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/rex",
-      "note": "TRASH & TREASURES presents:",
-      "source": "4star"
-    },
     {
       "id": "alamo:2026-12-24:15:20:tmdb:10719",
       "venueId": "alamo",
@@ -1803,6 +1701,16 @@
       "source": "vogue"
     },
     {
+      "id": "roxie:2027-01-05:20:45:tmdb:9300",
+      "venueId": "roxie",
+      "filmKey": "tmdb:9300",
+      "date": "2027-01-05",
+      "time": "20:45",
+      "url": "https://roxie.com/film/orlando-35mm/",
+      "format": "35mm",
+      "source": "roxie"
+    },
+    {
       "id": "alamo:2027-01-05:21:30:tmdb:13570",
       "venueId": "alamo",
       "filmKey": "tmdb:13570",
@@ -2116,6 +2024,16 @@
       "format": "35mm",
       "note": "Terror Tuesday · Essential Y2K J-Horror",
       "source": "alamo"
+    },
+    {
+      "id": "roxie:2027-01-13:18:00:tmdb:935",
+      "venueId": "roxie",
+      "filmKey": "tmdb:935",
+      "date": "2027-01-13",
+      "time": "18:00",
+      "url": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/",
+      "format": "35mm",
+      "source": "roxie"
     },
     {
       "id": "bampfa:2027-01-13:19:00:tmdb:31409",
@@ -2507,6 +2425,37 @@
       "format": "4K",
       "note": "Revelations: Four Films by Roberto Rossellini · 4K Digital Restoration",
       "source": "bampfa"
+    },
+    {
+      "id": "alamo:2027-01-21:19:00:tmdb:636",
+      "venueId": "alamo",
+      "filmKey": "tmdb:636",
+      "date": "2027-01-21",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/thx-1138-2?cinemaId=0801&sessionId=85053",
+      "format": "35mm",
+      "source": "alamo"
+    },
+    {
+      "id": "bampfa:2027-01-21:19:00:tmdb:8072",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:8072",
+      "date": "2027-01-21",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/alphaville",
+      "format": "4K",
+      "note": "RoboCoup: Cinema Envisions the Future · 4K Digital Restoration",
+      "source": "bampfa"
+    },
+    {
+      "id": "balboa:2027-01-21:19:30:tmdb:1244492",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1244492",
+      "date": "2027-01-21",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-21",
+      "note": "Look Back",
+      "source": "balboa"
     }
   ],
   "festivals": [
@@ -2515,7 +2464,7 @@
       "name": "2026 Sundance Film Festival",
       "venueId": "roxie",
       "startDate": "2027-01-01",
-      "endDate": "2027-01-05",
+      "endDate": "2027-01-08",
       "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/",
       "showtimes": 5,
       "sample": [
@@ -2547,8 +2496,8 @@
           "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
         },
         {
-          "date": "2027-01-05",
-          "time": "20:45",
+          "date": "2027-01-08",
+          "time": "20:40",
           "title": "Short Film Tour",
           "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
         }
@@ -2595,6 +2544,24 @@
           "time": "21:30",
           "title": "Bad Channels Shorts Program",
           "url": "https://drafthouse.com/sf/show/weird-wednesday-bad-channels-shorts-program?cinemaId=0801&sessionId=85052"
+        }
+      ]
+    },
+    {
+      "key": "fest:newparkway:blood and popcorn film festival",
+      "name": "Blood & Popcorn Film Festival",
+      "venueId": "newparkway",
+      "startDate": "2027-01-28",
+      "endDate": "2027-01-28",
+      "url": "https://indy-systems.imgix.net/bgc65cinz1jvwtz0h15avmdygo5a?fit=crop&w=1000&h=500&fm=jpeg&auto=format",
+      "showtimes": 1,
+      "sample": [],
+      "programme": [
+        {
+          "date": "2027-01-28",
+          "time": "21:30",
+          "title": "Blood & Popcorn Film Festival",
+          "url": "https://thenewparkway.com/movie/blood-popcorn-film-festival/"
         }
       ]
     }
