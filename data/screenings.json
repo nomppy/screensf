@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:19:52.541Z",
+  "generatedAt": "2026-12-25T19:08:03.147Z",
   "films": {
     "tmdb:9300": {
       "key": "tmdb:9300",
@@ -169,20 +169,6 @@
       "releaseDate": "1995-06-16",
       "overview": "An adventurous love story between two young women of different social and economic backgrounds who find themselves going through all the typical struggles of a new romance."
     },
-    "tmdb:1585": {
-      "key": "tmdb:1585",
-      "title": "It's a Wonderful Life",
-      "year": 1946,
-      "director": "Frank Capra",
-      "runtime": 131,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "tmdbId": 1585,
-      "popularity": 15.0195,
-      "releaseDate": "1946-12-20",
-      "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
-    },
     "tmdb:36685": {
       "key": "tmdb:36685",
       "title": "The Rocky Horror Picture Show",
@@ -323,6 +309,20 @@
       "releaseDate": "1992-04-03",
       "overview": "A young mixed-blood FBI agent is assigned to work with a cynical veteran investigator on a murder on a poverty-stricken Sioux reservation."
     },
+    "tmdb:4995": {
+      "key": "tmdb:4995",
+      "title": "Boogie Nights",
+      "year": 1997,
+      "director": "Paul Thomas Anderson",
+      "runtime": 156,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/wnE24UPCPQsQnbBOu4zVE2qaDNm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg",
+      "tmdbId": 4995,
+      "popularity": 6.9116,
+      "releaseDate": "1997-10-07",
+      "overview": "In 1977, an idealistic porn producer and his promising protege try to catch up with the end of an era before their never-ending party collides with cold, hard reality."
+    },
     "tmdb:620350": {
       "key": "tmdb:620350",
       "title": "National Theatre Live: Fleabag",
@@ -392,20 +392,6 @@
       "popularity": 11.8925,
       "releaseDate": "1952-04-10",
       "overview": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
-    },
-    "tmdb:13187": {
-      "key": "tmdb:13187",
-      "title": "A Charlie Brown Christmas",
-      "year": 1965,
-      "director": "Bill Melendez",
-      "runtime": 25,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/6fDmxNVFGSYlVR01zbYSZ4M0lU0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
-      "tmdbId": 13187,
-      "popularity": 7.6536,
-      "releaseDate": "1965-12-09",
-      "overview": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas."
     },
     "tmdb:1091": {
       "key": "tmdb:1091",
@@ -600,20 +586,6 @@
       "popularity": 2.4597,
       "overview": "A tormented secret agent with emotional and psychological problems attempts to stop an international cyber attack. This dark emotional mystery intensifies as he is betrayed by those he trusts and loves."
     },
-    "tmdb:10719": {
-      "key": "tmdb:10719",
-      "title": "Elf",
-      "year": 2003,
-      "director": "Jon Favreau",
-      "runtime": 97,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "tmdbId": 10719,
-      "popularity": 10.8683,
-      "releaseDate": "2003-11-07",
-      "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
-    },
     "tmdb:20287": {
       "key": "tmdb:20287",
       "title": "Extreme Prejudice",
@@ -641,6 +613,20 @@
       "popularity": 3.9342,
       "releaseDate": "1971-02-03",
       "overview": "Jack Carter is a small-time hood working in London. When word reaches him of his brother's death, he travels to Newcastle to attend the funeral. Refusing to accept the police report of suicide, Carter seeks out his brother’s friends and acquaintances to learn who murdered his sibling and why."
+    },
+    "tmdb:313922": {
+      "key": "tmdb:313922",
+      "title": "Green Room",
+      "year": 2015,
+      "director": "Jeremy Saulnier",
+      "runtime": 95,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/evZicaR7nXe4LiD9G6QYTorcJGO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/qRjahAq8JVoJBT2x18x2A01kxZT.jpg",
+      "tmdbId": 313922,
+      "popularity": 6.7738,
+      "releaseDate": "2016-04-15",
+      "overview": "Members of a punk rock band and a tough young woman are forced to fight for survival after witnessing an act of violence at a skinhead bar."
     },
     "tmdb:11850": {
       "key": "tmdb:11850",
@@ -1239,34 +1225,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "alamo:2026-12-24:15:20:tmdb:10719",
-      "venueId": "alamo",
-      "filmKey": "tmdb:10719",
-      "date": "2026-12-24",
-      "time": "15:20",
-      "url": "https://drafthouse.com/sf/show/elf?cinemaId=0801&sessionId=85134",
-      "source": "alamo"
-    },
-    {
-      "id": "4star:2026-12-24:16:15:tmdb:13187",
-      "venueId": "4star",
-      "filmKey": "tmdb:13187",
-      "date": "2026-12-24",
-      "time": "16:15",
-      "url": "https://www.4-star-movies.com/calendar-of-events/charlie-christmas-thu",
-      "note": "That’s what Christmas is all about, Charlie Brown!",
-      "source": "4star"
-    },
-    {
-      "id": "balboa:2026-12-24:19:00:tmdb:1585",
-      "venueId": "balboa",
-      "filmKey": "tmdb:1585",
-      "date": "2026-12-24",
-      "time": "19:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/its-a-wonderful-life-december-24-2026",
-      "source": "balboa"
-    },
     {
       "id": "newparkway:2026-12-25:14:50:tmdb:14811",
       "venueId": "newparkway",
@@ -2456,6 +2414,38 @@
       "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-21",
       "note": "Look Back",
       "source": "balboa"
+    },
+    {
+      "id": "balboa:2027-01-22:19:00:tmdb:4995",
+      "venueId": "balboa",
+      "filmKey": "tmdb:4995",
+      "date": "2027-01-22",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/boogie-nights-january-22",
+      "format": "35mm",
+      "note": "Presented on 35mm by",
+      "source": "balboa"
+    },
+    {
+      "id": "bampfa:2027-01-22:19:00:tmdb:19",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:19",
+      "date": "2027-01-22",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/metropolis-introduction",
+      "format": "DCP",
+      "note": "RoboCoup: Cinema Envisions the Future · The Complete Version Also screens on Sunday, January 10 (without an introduction).",
+      "source": "bampfa"
+    },
+    {
+      "id": "alamo:2027-01-22:21:45:tmdb:313922",
+      "venueId": "alamo",
+      "filmKey": "tmdb:313922",
+      "date": "2027-01-22",
+      "time": "21:45",
+      "url": "https://drafthouse.com/sf/show/green-room?cinemaId=0801&sessionId=84657",
+      "note": "Drafthouse Recommends",
+      "source": "alamo"
     }
   ],
   "festivals": [
