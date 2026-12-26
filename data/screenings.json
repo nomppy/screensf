@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:08:03.147Z",
+  "generatedAt": "2026-12-26T17:55:21.266Z",
   "films": {
-    "tmdb:9300": {
-      "key": "tmdb:9300",
-      "title": "Orlando",
-      "year": 1992,
-      "director": "Sally Potter",
-      "runtime": 94,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/AoMYwa8yRvXcbRKdD5s8VwIN3NA.jpg",
-      "tmdbId": 9300,
-      "popularity": 2.7011,
-      "releaseDate": "1992-12-11",
-      "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request."
-    },
     "tmdb:9028": {
       "key": "tmdb:9028",
       "title": "The Great Silence",
@@ -56,6 +42,20 @@
       "popularity": 5.9565,
       "releaseDate": "1971-07-16",
       "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
+    },
+    "tmdb:9300": {
+      "key": "tmdb:9300",
+      "title": "Orlando",
+      "year": 1992,
+      "director": "Sally Potter",
+      "runtime": 94,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/AoMYwa8yRvXcbRKdD5s8VwIN3NA.jpg",
+      "tmdbId": 9300,
+      "popularity": 2.7011,
+      "releaseDate": "1992-12-11",
+      "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request."
     },
     "tmdb:106373": {
       "key": "tmdb:106373",
@@ -168,6 +168,48 @@
       "popularity": 1.676,
       "releaseDate": "1995-06-16",
       "overview": "An adventurous love story between two young women of different social and economic backgrounds who find themselves going through all the typical struggles of a new romance."
+    },
+    "tmdb:32847": {
+      "key": "tmdb:32847",
+      "title": "Now, Voyager",
+      "year": 1942,
+      "director": "Irving Rapper",
+      "runtime": 117,
+      "genre": "Romance",
+      "poster": "https://image.tmdb.org/t/p/w500/kWtJ1C98fQB1fUDSfqb1NGBPPK8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lAqTraujV7MQUnMZ78XD07Tv5lQ.jpg",
+      "tmdbId": 32847,
+      "popularity": 1.8974,
+      "releaseDate": "1942-10-22",
+      "overview": "A woman suffers a nervous breakdown and from an oppressive mother before being freed by the love of a man she meets on a cruise."
+    },
+    "tmdb:15318": {
+      "key": "tmdb:15318",
+      "title": "The Taste of Tea",
+      "year": 2004,
+      "director": "Katsuhito Ishii",
+      "runtime": 143,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/yapwfNElQYFY9TaVS03jv6Gk2Rs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/kmPpgz9TNhQO8IQcZMtmznRtgKg.jpg",
+      "tmdbId": 15318,
+      "popularity": 5.1388,
+      "releaseDate": "2004-07-17",
+      "overview": "A spell of time in the life of the five-piece Haruno family in rural Tochigi Prefecture. Yoshiko is not an ordinary housewife, instead working on an animated film project. Uncle Ayano, a successful music producer, is looking to get his head together after living in Tokyo. Meanwhile, Sachiko is concerned with why she seems to be followed by a giant version of herself. As the lazy days pass by, each member of the family is followed in a series of episodic vignettes."
+    },
+    "tmdb:21057": {
+      "key": "tmdb:21057",
+      "title": "Ocean Waves",
+      "year": 1993,
+      "director": "Tomomi Mochizuki",
+      "runtime": 72,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/fSR1LLMIJZ6WcQEkM82yKy4F9vQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/6ryHAHtpcNTExUVekeaNe0xmDbb.jpg",
+      "tmdbId": 21057,
+      "popularity": 5.9816,
+      "releaseDate": "1993-10-09",
+      "overview": "At Kichijōji Station, Tokyo, Taku Morisaki glimpses a familiar woman on the platform opposite boarding a train. Later, her photo falls from a shelf as he exits his apartment before flying to Kōchi Prefecture. Picking it up, he looks at it briefly before leaving. As the aeroplane takes off, he narrates the events that brought her into his life..."
     },
     "tmdb:36685": {
       "key": "tmdb:36685",
@@ -322,6 +364,20 @@
       "popularity": 6.9116,
       "releaseDate": "1997-10-07",
       "overview": "In 1977, an idealistic porn producer and his promising protege try to catch up with the end of an era before their never-ending party collides with cold, hard reality."
+    },
+    "tmdb:994143": {
+      "key": "tmdb:994143",
+      "title": "Skinamarink",
+      "year": 2022,
+      "director": "Kyle Edward Ball",
+      "runtime": 100,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/o942912KFh89SGhqWuKXuT0SXzN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8Y0RxH5cXiKV8C9Wyj6JkW9VYaG.jpg",
+      "tmdbId": 994143,
+      "popularity": 3.4998,
+      "releaseDate": "2023-01-13",
+      "overview": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished."
     },
     "tmdb:620350": {
       "key": "tmdb:620350",
@@ -488,6 +544,20 @@
       "popularity": 3.978,
       "releaseDate": "1979-06-22",
       "overview": "The Muppets gather to watch their newly-finished big-budget rich-and-famous feature film: a talent agent persuades Kermit the Frog to leave the swamp to pursue a career in Hollywood. On his way there, he meets a bear, a pig, a whatever (his future Muppet crew), and some special celebrity guest stars, while being chased by the desperate owner of a frog-leg restaurant!"
+    },
+    "tmdb:9502": {
+      "key": "tmdb:9502",
+      "title": "Kung Fu Panda",
+      "year": 2008,
+      "director": "Mark Osborne, John Stevenson",
+      "runtime": 90,
+      "genre": "Action",
+      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "tmdbId": 9502,
+      "popularity": 17.3852,
+      "releaseDate": "2008-06-04",
+      "overview": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach."
     },
     "tmdb:62": {
       "key": "tmdb:62",
@@ -1102,19 +1172,33 @@
       "releaseDate": "1965-05-05",
       "overview": "Lemmy Caution is on a mission to eliminate Professor Von Braun, the creator of a malevolent computer that rules the city of Alphaville. Befriended by the scientist’s daughter Natasha, Lemmy must unravel the mysteries of the strictly logical Alpha 60 and teach Natasha the meaning of the word “love.”"
     },
-    "tmdb:14811": {
-      "key": "tmdb:14811",
-      "title": "Fiddler on the Roof",
-      "year": 1971,
-      "director": "Norman Jewison",
-      "runtime": 181,
+    "tmdb:9746": {
+      "key": "tmdb:9746",
+      "title": "Kundun",
+      "year": 1997,
+      "director": "Martin Scorsese",
+      "runtime": 134,
       "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/qXIv5P7hUroBgn5lLkRcXYe7W4n.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/n1pItGYLcgAh7c0ewjWeXKTjXFT.jpg",
-      "tmdbId": 14811,
-      "popularity": 3.6124,
-      "releaseDate": "1971-11-03",
-      "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows."
+      "poster": "https://image.tmdb.org/t/p/w500/yvdFRDoQIQ5PBk4u8x8gJT8NJAw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/hDUGoS4BKEAn5ZwJsFEGPU2fJtS.jpg",
+      "tmdbId": 9746,
+      "popularity": 4.2376,
+      "releaseDate": "1997-12-25",
+      "overview": "From childhood to adulthood, Tibet's fourteenth Dalai Lama deals with Chinese oppression and other problems."
+    },
+    "tmdb:85876": {
+      "key": "tmdb:85876",
+      "title": "The Student Prince in Old Heidelberg",
+      "year": 1927,
+      "director": "Ernst Lubitsch",
+      "runtime": 106,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/3OUjEGUjo9SeO7VwMhukNZofuXF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/xylm6zAC8W64LJ4KS5Gw6WEwcXJ.jpg",
+      "tmdbId": 85876,
+      "popularity": 0.5841,
+      "releaseDate": "1928-01-30",
+      "overview": "A young prince falls in love with a beautiful barmaid while at university in old Heidelberg."
     },
     "tmdb:9430": {
       "key": "tmdb:9430",
@@ -1143,6 +1227,20 @@
       "popularity": 5.2831,
       "releaseDate": "2000-07-07",
       "overview": "Megan is an all-American girl. A cheerleader. She has a boyfriend. But Megan doesn't like kissing her boyfriend very much. And she's pretty touchy with her cheerleader friends. Her conservative parents worry that she must be a lesbian and send her off to \"sexual redirection\" school, where she must, with other lesbians and gays learn how to be straight."
+    },
+    "tmdb:34584": {
+      "key": "tmdb:34584",
+      "title": "The NeverEnding Story",
+      "year": 1984,
+      "director": "Wolfgang Petersen",
+      "runtime": 101,
+      "genre": "Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/ddYCa91iDXfJCxaqSYzwi2fjfnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rKmOe5pb5a6P1HmQAzpRw20gORp.jpg",
+      "tmdbId": 34584,
+      "popularity": 7.3917,
+      "releaseDate": "1984-04-06",
+      "overview": "While hiding from bullies in his school's attic, a young boy discovers the extraordinary land of Fantasia, through a magical book called The Neverending Story. The book tells the tale of Atreyu, a young warrior who, with the help of a luck dragon named Falkor, must save Fantasia from the destruction of The Nothing."
     },
     "tmdb:10830": {
       "key": "tmdb:10830",
@@ -1225,25 +1323,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "newparkway:2026-12-25:14:50:tmdb:14811",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:14811",
-      "date": "2026-12-25",
-      "time": "14:50",
-      "url": "https://thenewparkway.com/movie/fiddler-on-the-roof/",
-      "source": "newparkway"
-    },
-    {
-      "id": "roxie:2026-12-25:18:20:tmdb:9300",
-      "venueId": "roxie",
-      "filmKey": "tmdb:9300",
-      "date": "2026-12-25",
-      "time": "18:20",
-      "url": "https://roxie.com/film/orlando-35mm/",
-      "format": "35mm",
-      "source": "roxie"
-    },
     {
       "id": "rafael:2026-12-26:11:00:tmdb:11216",
       "venueId": "rafael",
@@ -1783,6 +1862,15 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/the-muppet-movie-sat",
       "note": "Popcorn Palace - FREE!",
       "source": "4star"
+    },
+    {
+      "id": "newparkway:2027-01-09:12:00:tmdb:34584",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:34584",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "url": "https://thenewparkway.com/movie/the-neverending-story/",
+      "source": "newparkway"
     },
     {
       "id": "alamo:2027-01-09:12:30:tmdb:5916",
@@ -2446,6 +2534,96 @@
       "url": "https://drafthouse.com/sf/show/green-room?cinemaId=0801&sessionId=84657",
       "note": "Drafthouse Recommends",
       "source": "alamo"
+    },
+    {
+      "id": "4star:2027-01-23:10:00:tmdb:9502",
+      "venueId": "4star",
+      "filmKey": "tmdb:9502",
+      "date": "2027-01-23",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/kung-fu-panda-sat-2027",
+      "note": "Popcorn Palace - FREE!",
+      "source": "4star"
+    },
+    {
+      "id": "roxie:2027-01-23:12:30:tmdb:32847",
+      "venueId": "roxie",
+      "filmKey": "tmdb:32847",
+      "date": "2027-01-23",
+      "time": "12:30",
+      "url": "https://roxie.com/film/staff-pick-now-voyager-35mm/",
+      "format": "35mm",
+      "source": "roxie"
+    },
+    {
+      "id": "bampfa:2027-01-23:13:00:tmdb:9746",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:9746",
+      "date": "2027-01-23",
+      "time": "13:00",
+      "url": "https://bampfa.org/event/kundun",
+      "format": "35mm",
+      "note": "Martin Scorsese Pictures",
+      "source": "bampfa"
+    },
+    {
+      "id": "roxie:2027-01-23:16:00:tmdb:15318",
+      "venueId": "roxie",
+      "filmKey": "tmdb:15318",
+      "date": "2027-01-23",
+      "time": "16:00",
+      "url": "https://roxie.com/film/new-people-the-taste-of-tea/",
+      "source": "roxie"
+    },
+    {
+      "id": "balboa:2027-01-23:16:30:tmdb:4995",
+      "venueId": "balboa",
+      "filmKey": "tmdb:4995",
+      "date": "2027-01-23",
+      "time": "16:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/boogie-nights-january-23",
+      "format": "35mm",
+      "note": "Presented on 35mm by",
+      "source": "balboa"
+    },
+    {
+      "id": "roxie:2027-01-23:19:00:tmdb:21057",
+      "venueId": "roxie",
+      "filmKey": "tmdb:21057",
+      "date": "2027-01-23",
+      "time": "19:00",
+      "url": "https://roxie.com/film/new-people-ocean-waves/",
+      "source": "roxie"
+    },
+    {
+      "id": "bampfa:2027-01-23:19:00:tmdb:85876",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:85876",
+      "date": "2027-01-23",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/student-prince-old-heidelberg",
+      "format": "35mm",
+      "note": "A Touch of Lubitsch: The Hollywood Years",
+      "source": "bampfa"
+    },
+    {
+      "id": "balboa:2027-01-23:20:00:tmdb:994143",
+      "venueId": "balboa",
+      "filmKey": "tmdb:994143",
+      "date": "2027-01-23",
+      "time": "20:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/skinamarink-december-23",
+      "source": "balboa"
+    },
+    {
+      "id": "4star:2027-01-23:20:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2027-01-23",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-mint",
+      "note": "(Record Release)",
+      "source": "4star"
     }
   ],
   "festivals": [
