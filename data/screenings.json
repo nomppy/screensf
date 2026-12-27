@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-26T17:55:21.266Z",
+  "generatedAt": "2026-12-27T18:20:48.996Z",
   "films": {
-    "tmdb:9028": {
-      "key": "tmdb:9028",
-      "title": "The Great Silence",
-      "year": 1968,
-      "director": "Sergio Corbucci",
-      "runtime": 107,
-      "genre": "Western",
-      "poster": "https://image.tmdb.org/t/p/w500/3kpxS7SZMyYSXvhDnmxQXOOxiTM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/85B6S6eV5uF0AyaEQ79BcyLirty.jpg",
-      "tmdbId": 9028,
-      "popularity": 2.7606,
-      "releaseDate": "1968-11-22",
-      "overview": "A mute gunslinger fights in the defense of a group of outlaws and a vengeful young widow, against a group of ruthless bounty hunters."
-    },
     "tmdb:19404": {
       "key": "tmdb:19404",
       "title": "Dilwale Dulhania Le Jayenge",
@@ -211,20 +197,6 @@
       "releaseDate": "1993-10-09",
       "overview": "At Kichijōji Station, Tokyo, Taku Morisaki glimpses a familiar woman on the platform opposite boarding a train. Later, her photo falls from a shelf as he exits his apartment before flying to Kōchi Prefecture. Picking it up, he looks at it briefly before leaving. As the aeroplane takes off, he narrates the events that brought her into his life..."
     },
-    "tmdb:36685": {
-      "key": "tmdb:36685",
-      "title": "The Rocky Horror Picture Show",
-      "year": 1975,
-      "director": "Jim Sharman",
-      "runtime": 100,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
-      "tmdbId": 36685,
-      "popularity": 12.5251,
-      "releaseDate": "1975-08-14",
-      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
-    },
     "tmdb:639": {
       "key": "tmdb:639",
       "title": "When Harry Met Sally...",
@@ -238,6 +210,20 @@
       "popularity": 8.4948,
       "releaseDate": "1989-07-12",
       "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
+    },
+    "tmdb:36685": {
+      "key": "tmdb:36685",
+      "title": "The Rocky Horror Picture Show",
+      "year": 1975,
+      "director": "Jim Sharman",
+      "runtime": 100,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
+      "tmdbId": 36685,
+      "popularity": 12.5251,
+      "releaseDate": "1975-08-14",
+      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
     },
     "tmdb:582913": {
       "key": "tmdb:582913",
@@ -308,6 +294,20 @@
       "popularity": 3.9573,
       "releaseDate": "1987-12-11",
       "overview": "On the planet Gandahar where peace reigns and poverty is unknown, this utopian lifestyle is upset by reports of people at the outlying frontiers being turned to stone. Sylvain is sent to investigate this mysterious threat."
+    },
+    "tmdb:12627": {
+      "key": "tmdb:12627",
+      "title": "La Belle Noiseuse",
+      "year": 1991,
+      "director": "Jacques Rivette",
+      "runtime": 238,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/n6f7I9RUdoDa9AgM9X2oAc3pk4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/bFXrPXV6GjWK5mQZYMncve0bisi.jpg",
+      "tmdbId": 12627,
+      "popularity": 2.7382,
+      "releaseDate": "1991-09-04",
+      "overview": "The former famous painter Frenhofer lives quietly with his wife on a countryside residence in the French Provence. When the young artist Nicolas visits him with his girlfriend Marianne, Frenhofer decides to start again the work on a painting he long ago stopped: La Belle Noiseuse. And he wants Marianne as model."
     },
     "tmdb:793": {
       "key": "tmdb:793",
@@ -449,20 +449,6 @@
       "releaseDate": "1952-04-10",
       "overview": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
     },
-    "tmdb:1091": {
-      "key": "tmdb:1091",
-      "title": "The Thing",
-      "year": 1982,
-      "director": "John Carpenter",
-      "runtime": 109,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
-      "tmdbId": 1091,
-      "popularity": 18.9272,
-      "releaseDate": "1982-06-25",
-      "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
-    },
     "tmdb:907": {
       "key": "tmdb:907",
       "title": "Doctor Zhivago",
@@ -476,6 +462,20 @@
       "popularity": 5.0051,
       "releaseDate": "1965-12-22",
       "overview": "The life of a Russian physician and poet who, although married to another, falls in love with a political activist's wife and experiences hardship during World War I and then the October Revolution."
+    },
+    "tmdb:1091": {
+      "key": "tmdb:1091",
+      "title": "The Thing",
+      "year": 1982,
+      "director": "John Carpenter",
+      "runtime": 109,
+      "genre": "Horror",
+      "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
+      "tmdbId": 1091,
+      "popularity": 18.9272,
+      "releaseDate": "1982-06-25",
+      "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
     },
     "tmdb:275": {
       "key": "tmdb:275",
@@ -600,6 +600,20 @@
       "popularity": 6.9955,
       "releaseDate": "2002-12-10",
       "overview": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago."
+    },
+    "tmdb:559907": {
+      "key": "tmdb:559907",
+      "title": "The Green Knight",
+      "year": 2021,
+      "director": "David Lowery",
+      "runtime": 130,
+      "genre": "Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/if4hw3Ou5Sav9Em7WWHj66mnywp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7WpsIjnr6iErOuLV1uiGeCz1uoD.jpg",
+      "tmdbId": 559907,
+      "popularity": 8.3115,
+      "releaseDate": "2021-07-29",
+      "overview": "An epic fantasy adventure based on the timeless Arthurian legend, The Green Knight tells the story of Sir Gawain, King Arthur's reckless and headstrong nephew, who embarks on a daring quest to confront the eponymous Green Knight, a gigantic emerald-skinned stranger and tester of men."
     },
     "tmdb:13785": {
       "key": "tmdb:13785",
@@ -908,6 +922,20 @@
       "releaseDate": "1960-06-21",
       "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
     },
+    "tmdb:2153": {
+      "key": "tmdb:2153",
+      "title": "The Driver",
+      "year": 1978,
+      "director": "Walter Hill",
+      "runtime": 91,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/zSpk2OH4MCgLGB06XDv4YUfBTv6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/zpEaWvV60jjg58DUx812JItoqfW.jpg",
+      "tmdbId": 2153,
+      "popularity": 3.7023,
+      "releaseDate": "1978-06-08",
+      "overview": "The Driver specializes in driving getaway cars for robberies. His exceptional talent has prevented him from being caught yet. After another successful flight from the police a self-assured detective makes it his primary goal to catch the Driver. He promises pardons to a gang if they help to convict him in a set-up robbery. The Driver seeks help from The Player to mislead the detective."
+    },
     "tmdb:5916": {
       "key": "tmdb:5916",
       "title": "The Getaway",
@@ -1200,19 +1228,33 @@
       "releaseDate": "1928-01-30",
       "overview": "A young prince falls in love with a beautiful barmaid while at university in old Heidelberg."
     },
-    "tmdb:9430": {
-      "key": "tmdb:9430",
-      "title": "Go",
-      "year": 1999,
-      "director": "Doug Liman",
-      "runtime": 102,
-      "genre": "Crime",
-      "poster": "https://image.tmdb.org/t/p/w500/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/6kY0imilYIH7yuxFEQJA7mTlq1H.jpg",
-      "tmdbId": 9430,
-      "popularity": 4.4542,
-      "releaseDate": "1999-04-09",
-      "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events."
+    "tmdb:2973": {
+      "key": "tmdb:2973",
+      "title": "Aelita: Queen of Mars",
+      "year": 1924,
+      "director": "Yakov Protazanov",
+      "runtime": 111,
+      "genre": "Science Fiction",
+      "poster": "https://image.tmdb.org/t/p/w500/u1oLjIPDVNHr5iKDs7tx5YNgv13.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/oJ9vjxwUUCKO3fVIQ0XidTYil3b.jpg",
+      "tmdbId": 2973,
+      "popularity": 2.8873,
+      "releaseDate": "1924-09-24",
+      "overview": "A young man travels to Mars in a rocket ship, where he leads a popular uprising against the ruling group with the support of Queen Aelita, who has fallen in love with him after watching him through a telescope."
+    },
+    "tmdb:56518": {
+      "key": "tmdb:56518",
+      "title": "The Flowers of St. Francis",
+      "year": 1950,
+      "director": "Roberto Rossellini",
+      "runtime": 87,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/4db6zjmJK4D5gEzQ0V5JTkRo0X5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/nkDRQOvrJSkVEo0LSY7RQpCTqSS.jpg",
+      "tmdbId": 56518,
+      "popularity": 1.5354,
+      "releaseDate": "1950-12-15",
+      "overview": "In a series of simple and joyous vignettes, director Roberto Rossellini and co-writer Federico Fellini lovingly convey the universal teachings of the People’s Saint: humility, compassion, faith, and sacrifice. Gorgeously photographed to evoke the medieval paintings of Saint Francis’s time, and cast with monks from the Nocera Inferiore Monastery, The Flowers of St. Francis is a timeless and moving portrait of the search for spiritual enlightenment."
     },
     "tmdb:20770": {
       "key": "tmdb:20770",
@@ -1298,20 +1340,6 @@
       "releaseDate": "1988-04-16",
       "overview": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her."
     },
-    "tmdb:11216": {
-      "key": "tmdb:11216",
-      "title": "Cinema Paradiso",
-      "year": 1988,
-      "director": "Giuseppe Tornatore",
-      "runtime": 124,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/aRgPnx4aPS96f7CnhJH7IG5dN1A.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
-      "tmdbId": 11216,
-      "popularity": 12.5067,
-      "releaseDate": "1988-11-17",
-      "overview": "A filmmaker recalls his childhood, when he fell in love with the movies at his village's theater and formed a deep friendship with the theater's projectionist."
-    },
     "t:filipinana": {
       "key": "t:filipinana",
       "title": "FILIPIÑANA",
@@ -1323,55 +1351,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "rafael:2026-12-26:11:00:tmdb:11216",
-      "venueId": "rafael",
-      "filmKey": "tmdb:11216",
-      "date": "2026-12-26",
-      "time": "11:00",
-      "url": "https://cinema.cafilm.org/film/cinema-paradiso",
-      "note": "Mvff Retrospective",
-      "source": "rafael"
-    },
-    {
-      "id": "4star:2026-12-26:12:30:tmdb:1091",
-      "venueId": "4star",
-      "filmKey": "tmdb:1091",
-      "date": "2026-12-26",
-      "time": "12:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/the-thing-sat",
-      "note": "Shown as part of our SNOWED IN series, highlighting just a few of our favorite frigid flicks!",
-      "source": "4star"
-    },
-    {
-      "id": "4star:2026-12-26:15:15:tmdb:907",
-      "venueId": "4star",
-      "filmKey": "tmdb:907",
-      "date": "2026-12-26",
-      "time": "15:15",
-      "url": "https://www.4-star-movies.com/calendar-of-events/doctor-zhivago-sat",
-      "note": "A Love Caught in the Fire of Revolution",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-26:22:30:tmdb:9028",
-      "venueId": "roxie",
-      "filmKey": "tmdb:9028",
-      "date": "2026-12-26",
-      "time": "22:30",
-      "url": "https://roxie.com/film/almost-midnights-the-great-silence/",
-      "source": "roxie"
-    },
-    {
-      "id": "balboa:2026-12-26:23:00:tmdb:36685",
-      "venueId": "balboa",
-      "filmKey": "tmdb:36685",
-      "date": "2026-12-26",
-      "time": "23:00",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-rocky-horror-picture-show-december-26",
-      "note": "Barry Bostwick",
-      "source": "balboa"
-    },
     {
       "id": "4star:2026-12-27:12:30:tmdb:907",
       "venueId": "4star",
@@ -1478,15 +1457,6 @@
       "url": "https://roxie.com/film/orlando-35mm/",
       "format": "35mm",
       "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-29:18:30:tmdb:9430",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:9430",
-      "date": "2026-12-29",
-      "time": "18:30",
-      "url": "https://thenewparkway.com/movie/go/",
-      "source": "newparkway"
     },
     {
       "id": "alamo:2026-12-30:11:20:tmdb:639",
@@ -2031,6 +2001,16 @@
       "source": "balboa"
     },
     {
+      "id": "balboa:2027-01-12:18:00:tmdb:12627",
+      "venueId": "balboa",
+      "filmKey": "tmdb:12627",
+      "date": "2027-01-12",
+      "time": "18:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/la-belle-noiseuse-january-12",
+      "note": "W/ 5 minute Intermission",
+      "source": "balboa"
+    },
+    {
       "id": "alamo:2027-01-12:18:30:tmdb:22244",
       "venueId": "alamo",
       "filmKey": "tmdb:22244",
@@ -2310,6 +2290,16 @@
       "url": "https://www.balboamovies.com/calendar-of-events/look-back-january-17",
       "note": "Look Back",
       "source": "balboa"
+    },
+    {
+      "id": "roxie:2027-01-17:15:00:tmdb:88811",
+      "venueId": "roxie",
+      "filmKey": "tmdb:88811",
+      "date": "2027-01-17",
+      "time": "15:00",
+      "url": "https://roxie.com/film/goodbye-south-goodbye/",
+      "format": "4K",
+      "source": "roxie"
     },
     {
       "id": "alamo:2027-01-17:16:00:tmdb:14729",
@@ -2623,6 +2613,66 @@
       "time": "20:00",
       "url": "https://www.4-star-movies.com/calendar-of-events/live-music-mint",
       "note": "(Record Release)",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2027-01-24:10:00:tmdb:9502",
+      "venueId": "4star",
+      "filmKey": "tmdb:9502",
+      "date": "2027-01-24",
+      "time": "10:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/kung-fu-panda-sun-2027",
+      "source": "4star"
+    },
+    {
+      "id": "alamo:2027-01-24:12:00:tmdb:2153",
+      "venueId": "alamo",
+      "filmKey": "tmdb:2153",
+      "date": "2027-01-24",
+      "time": "12:00",
+      "url": "https://drafthouse.com/sf/show/the-driver?cinemaId=0801&sessionId=85055",
+      "source": "alamo"
+    },
+    {
+      "id": "bampfa:2027-01-24:16:00:tmdb:2973",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:2973",
+      "date": "2027-01-24",
+      "time": "16:00",
+      "url": "https://bampfa.org/event/aelita-queen-mars",
+      "format": "35mm",
+      "note": "RoboCoup: Cinema Envisions the Future · 35mm Archival Print",
+      "source": "bampfa"
+    },
+    {
+      "id": "alamo:2027-01-24:18:30:tmdb:559907",
+      "venueId": "alamo",
+      "filmKey": "tmdb:559907",
+      "date": "2027-01-24",
+      "time": "18:30",
+      "url": "https://drafthouse.com/sf/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight?cinemaId=0801&sessionId=84658",
+      "note": "Alamo Drafthouse x A24 Cinema Club · Your quest for an exclusive pint glass starts here",
+      "source": "alamo"
+    },
+    {
+      "id": "bampfa:2027-01-24:19:00:tmdb:56518",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:56518",
+      "date": "2027-01-24",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/flowers-st-francis",
+      "format": "4K",
+      "note": "Revelations: Four Films by Roberto Rossellini · 4K Digital Restoration",
+      "source": "bampfa"
+    },
+    {
+      "id": "4star:2027-01-24:20:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2027-01-24",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-angela-autumn",
+      "note": "Throwin’ Bo’s presents:",
       "source": "4star"
     }
   ],
