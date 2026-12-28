@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-27T18:20:48.996Z",
+  "generatedAt": "2026-12-28T23:06:34.012Z",
   "films": {
-    "tmdb:19404": {
-      "key": "tmdb:19404",
-      "title": "Dilwale Dulhania Le Jayenge",
-      "year": 1995,
-      "director": "Aditya Chopra",
-      "runtime": 190,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/lfRkUr7DYdHldAqi3PwdQGBRBPM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/7VDLEHli74eLsYLNcq9djn1Gw76.jpg",
-      "tmdbId": 19404,
-      "popularity": 8.0937,
-      "releaseDate": "1995-10-20",
-      "overview": "Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga."
-    },
     "tmdb:31767": {
       "key": "tmdb:31767",
       "title": "The Devils",
@@ -196,6 +182,20 @@
       "popularity": 5.9816,
       "releaseDate": "1993-10-09",
       "overview": "At Kichijōji Station, Tokyo, Taku Morisaki glimpses a familiar woman on the platform opposite boarding a train. Later, her photo falls from a shelf as he exits his apartment before flying to Kōchi Prefecture. Picking it up, he looks at it briefly before leaving. As the aeroplane takes off, he narrates the events that brought her into his life..."
+    },
+    "tmdb:339877": {
+      "key": "tmdb:339877",
+      "title": "Loving Vincent",
+      "year": 2017,
+      "director": "DK Welchman, Hugh Welchman",
+      "runtime": 95,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/56sq57kDm7XgyXBYrgJLumo0Jac.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/KKrsUGDXZfpeL3ddXTeGibmUHS.jpg",
+      "tmdbId": 339877,
+      "popularity": 5.7769,
+      "releaseDate": "2017-06-22",
+      "overview": "A young man arrives at the last hometown of painter Vincent van Gogh to deliver the troubled artist's final letter and ends up investigating his final days there."
     },
     "tmdb:639": {
       "key": "tmdb:639",
@@ -379,6 +379,20 @@
       "releaseDate": "2023-01-13",
       "overview": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished."
     },
+    "tmdb:333202": {
+      "key": "tmdb:333202",
+      "title": "Spring Night, Summer Night",
+      "year": 1967,
+      "director": "Joseph L. Anderson",
+      "runtime": 82,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/dxBrwqpanMNImAQWFYiSi7vHzli.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2Je4CGG3C4KOnz4WxSGeguT0sW8.jpg",
+      "tmdbId": 333202,
+      "popularity": 0.4627,
+      "releaseDate": "1967-05-28",
+      "overview": "Carl and Jessie are half siblings who feel trapped by the existential and economic pressures of living in the small mining town of Canaan, Ohio. Their shared rebellion soon takes on the form of an illicit love affair depicted in interwoven sequences of lusty poeticism and ethnographic vérité. When Jessie becomes pregnant, the tension between the couple’s youthful vitality and the dire realities of rural society leads to consequences both despairing and hopeful."
+    },
     "tmdb:620350": {
       "key": "tmdb:620350",
       "title": "National Theatre Live: Fleabag",
@@ -449,34 +463,6 @@
       "releaseDate": "1952-04-10",
       "overview": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
     },
-    "tmdb:907": {
-      "key": "tmdb:907",
-      "title": "Doctor Zhivago",
-      "year": 1965,
-      "director": "David Lean",
-      "runtime": 200,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/r0Iv2BiCFYDnzc6uU1q3AJ56igT.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/wUaDgHfW7fViru7IubWa6Nronq9.jpg",
-      "tmdbId": 907,
-      "popularity": 5.0051,
-      "releaseDate": "1965-12-22",
-      "overview": "The life of a Russian physician and poet who, although married to another, falls in love with a political activist's wife and experiences hardship during World War I and then the October Revolution."
-    },
-    "tmdb:1091": {
-      "key": "tmdb:1091",
-      "title": "The Thing",
-      "year": 1982,
-      "director": "John Carpenter",
-      "runtime": 109,
-      "genre": "Horror",
-      "poster": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
-      "tmdbId": 1091,
-      "popularity": 18.9272,
-      "releaseDate": "1982-06-25",
-      "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
-    },
     "tmdb:275": {
       "key": "tmdb:275",
       "title": "Fargo",
@@ -490,6 +476,20 @@
       "popularity": 12.0474,
       "releaseDate": "1996-03-08",
       "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control."
+    },
+    "tmdb:907": {
+      "key": "tmdb:907",
+      "title": "Doctor Zhivago",
+      "year": 1965,
+      "director": "David Lean",
+      "runtime": 200,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/r0Iv2BiCFYDnzc6uU1q3AJ56igT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/wUaDgHfW7fViru7IubWa6Nronq9.jpg",
+      "tmdbId": 907,
+      "popularity": 5.0051,
+      "releaseDate": "1965-12-22",
+      "overview": "The life of a Russian physician and poet who, although married to another, falls in love with a political activist's wife and experiences hardship during World War I and then the October Revolution."
     },
     "tmdb:756267": {
       "key": "tmdb:756267",
@@ -781,6 +781,20 @@
       "popularity": 17.6221,
       "releaseDate": "1998-02-28",
       "overview": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
+    },
+    "tmdb:18329": {
+      "key": "tmdb:18329",
+      "title": "Happy Together",
+      "year": 1997,
+      "director": "Wong Kar-wai",
+      "runtime": 96,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/kO4KjUkQOfWSBw06Bdl7m6AlEP7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2Xkd3WeAx11cHxb4Lr3wnSNDWcd.jpg",
+      "tmdbId": 18329,
+      "popularity": 7.2564,
+      "releaseDate": "1997-05-30",
+      "overview": "A couple travels from Hong Kong to Argentina to revive their relationship but experience turbulence when both men's lives drift in separate directions."
     },
     "tmdb:96724": {
       "key": "tmdb:96724",
@@ -1256,6 +1270,20 @@
       "releaseDate": "1950-12-15",
       "overview": "In a series of simple and joyous vignettes, director Roberto Rossellini and co-writer Federico Fellini lovingly convey the universal teachings of the People’s Saint: humility, compassion, faith, and sacrifice. Gorgeously photographed to evoke the medieval paintings of Saint Francis’s time, and cast with monks from the Nocera Inferiore Monastery, The Flowers of St. Francis is a timeless and moving portrait of the search for spiritual enlightenment."
     },
+    "tmdb:9430": {
+      "key": "tmdb:9430",
+      "title": "Go",
+      "year": 1999,
+      "director": "Doug Liman",
+      "runtime": 102,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/6kY0imilYIH7yuxFEQJA7mTlq1H.jpg",
+      "tmdbId": 9430,
+      "popularity": 4.4542,
+      "releaseDate": "1999-04-09",
+      "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events."
+    },
     "tmdb:20770": {
       "key": "tmdb:20770",
       "title": "But I'm a Cheerleader",
@@ -1352,54 +1380,6 @@
   },
   "screenings": [
     {
-      "id": "4star:2026-12-27:12:30:tmdb:907",
-      "venueId": "4star",
-      "filmKey": "tmdb:907",
-      "date": "2026-12-27",
-      "time": "12:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/doctor-zhivago-sat-leha2",
-      "note": "A Love Caught in the Fire of Revolution",
-      "source": "4star"
-    },
-    {
-      "id": "roxie:2026-12-27:13:00:tmdb:19404",
-      "venueId": "roxie",
-      "filmKey": "tmdb:19404",
-      "date": "2026-12-27",
-      "time": "13:00",
-      "url": "https://roxie.com/film/cinema-masala-dilwale-dulhania-le-jayenge/",
-      "source": "roxie"
-    },
-    {
-      "id": "4star:2026-12-27:16:45:tmdb:1091",
-      "venueId": "4star",
-      "filmKey": "tmdb:1091",
-      "date": "2026-12-27",
-      "time": "16:45",
-      "url": "https://www.4-star-movies.com/calendar-of-events/the-thing-sun",
-      "note": "Shown as part of our SNOWED IN series, highlighting just a few of our favorite frigid flicks!",
-      "source": "4star"
-    },
-    {
-      "id": "4star:2026-12-27:19:30:tmdb:275",
-      "venueId": "4star",
-      "filmKey": "tmdb:275",
-      "date": "2026-12-27",
-      "time": "19:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/fargo-sun",
-      "note": "A homespun murder story.",
-      "source": "4star"
-    },
-    {
-      "id": "alamo:2026-12-28:12:15:tmdb:284",
-      "venueId": "alamo",
-      "filmKey": "tmdb:284",
-      "date": "2026-12-28",
-      "time": "12:15",
-      "url": "https://drafthouse.com/sf/show/the-apartment?cinemaId=0801&sessionId=85197",
-      "source": "alamo"
-    },
-    {
       "id": "4star:2026-12-28:16:30:tmdb:275",
       "venueId": "4star",
       "filmKey": "tmdb:275",
@@ -1457,6 +1437,15 @@
       "url": "https://roxie.com/film/orlando-35mm/",
       "format": "35mm",
       "source": "roxie"
+    },
+    {
+      "id": "newparkway:2026-12-29:18:45:tmdb:9430",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:9430",
+      "date": "2026-12-29",
+      "time": "18:45",
+      "url": "https://thenewparkway.com/movie/go/",
+      "source": "newparkway"
     },
     {
       "id": "alamo:2026-12-30:11:20:tmdb:639",
@@ -1546,6 +1535,15 @@
       "source": "balboa"
     },
     {
+      "id": "alamo:2027-01-01:11:50:tmdb:13785",
+      "venueId": "alamo",
+      "filmKey": "tmdb:13785",
+      "date": "2027-01-01",
+      "time": "11:50",
+      "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85206",
+      "source": "alamo"
+    },
+    {
       "id": "roxie:2027-01-01:15:00:tmdb:106373",
       "venueId": "roxie",
       "filmKey": "tmdb:106373",
@@ -1575,6 +1573,25 @@
       "source": "4star"
     },
     {
+      "id": "alamo:2027-01-02:12:20:tmdb:13785",
+      "venueId": "alamo",
+      "filmKey": "tmdb:13785",
+      "date": "2027-01-02",
+      "time": "12:20",
+      "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85271",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-02:14:50:tmdb:11850",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11850",
+      "date": "2027-01-02",
+      "time": "14:50",
+      "url": "https://drafthouse.com/sf/show/guest-selects-invasion-of-the-body-snatchers-1978?cinemaId=0801&sessionId=85269",
+      "note": "Guest Selects · Selected by filmmaker Luca Guadagnino for his new film, ARTIFICIAL",
+      "source": "alamo"
+    },
+    {
       "id": "alamo:2027-01-02:18:45:tmdb:1410939",
       "venueId": "alamo",
       "filmKey": "tmdb:1410939",
@@ -1592,16 +1609,6 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/live-music-her-devotion",
       "note": "her devotion",
       "source": "4star"
-    },
-    {
-      "id": "alamo:2027-01-02:21:15:tmdb:11850",
-      "venueId": "alamo",
-      "filmKey": "tmdb:11850",
-      "date": "2027-01-02",
-      "time": "21:15",
-      "url": "https://drafthouse.com/sf/show/guest-selects-invasion-of-the-body-snatchers-1978?cinemaId=0801&sessionId=85161",
-      "note": "Guest Selects · Selected by filmmaker Luca Guadagnino for his new film, ARTIFICIAL",
-      "source": "alamo"
     },
     {
       "id": "alamo:2027-01-02:21:30:tmdb:14746",
@@ -1632,6 +1639,15 @@
       "source": "4star"
     },
     {
+      "id": "alamo:2027-01-03:12:45:tmdb:13785",
+      "venueId": "alamo",
+      "filmKey": "tmdb:13785",
+      "date": "2027-01-03",
+      "time": "12:45",
+      "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85264",
+      "source": "alamo"
+    },
+    {
       "id": "alamo:2027-01-03:16:00:tmdb:13785",
       "venueId": "alamo",
       "filmKey": "tmdb:13785",
@@ -1647,6 +1663,16 @@
       "date": "2027-01-03",
       "time": "18:45",
       "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85015",
+      "note": "Subtitled",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-03:22:00:tmdb:10494",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10494",
+      "date": "2027-01-03",
+      "time": "22:00",
+      "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85270",
       "note": "Subtitled",
       "source": "alamo"
     },
@@ -1677,6 +1703,25 @@
       "time": "21:30",
       "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85018",
       "note": "Subtitled",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-05:13:00:tmdb:10494",
+      "venueId": "alamo",
+      "filmKey": "tmdb:10494",
+      "date": "2027-01-05",
+      "time": "13:00",
+      "url": "https://drafthouse.com/sf/show/perfect-blue?cinemaId=0801&sessionId=85293",
+      "note": "Subtitled",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-05:15:30:tmdb:11474",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11474",
+      "date": "2027-01-05",
+      "time": "15:30",
+      "url": "https://drafthouse.com/sf/show/the-warriors?cinemaId=0801&sessionId=85288",
       "source": "alamo"
     },
     {
@@ -1728,6 +1773,24 @@
       "source": "alamo"
     },
     {
+      "id": "alamo:2027-01-06:12:10:tmdb:1410939",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1410939",
+      "date": "2027-01-06",
+      "time": "12:10",
+      "url": "https://drafthouse.com/sf/show/dire-duplicity?cinemaId=0801&sessionId=85311",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-06:16:20:tmdb:1599181",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1599181",
+      "date": "2027-01-06",
+      "time": "16:20",
+      "url": "https://drafthouse.com/sf/show/chronovisor?cinemaId=0801&sessionId=85310",
+      "source": "alamo"
+    },
+    {
       "id": "alamo:2027-01-06:18:45:tmdb:14746",
       "venueId": "alamo",
       "filmKey": "tmdb:14746",
@@ -1754,6 +1817,15 @@
       "time": "21:15",
       "url": "https://drafthouse.com/sf/show/weird-wednesday-bad-lieutenant-port-of-call-new-orleans?cinemaId=0801&sessionId=85021",
       "note": "Weird Wednesday · Nic Cage and Herzog, sitting in a tree…",
+      "source": "alamo"
+    },
+    {
+      "id": "alamo:2027-01-07:11:30:tmdb:1599181",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1599181",
+      "date": "2027-01-07",
+      "time": "11:30",
+      "url": "https://drafthouse.com/sf/show/chronovisor?cinemaId=0801&sessionId=85341",
       "source": "alamo"
     },
     {
@@ -1942,11 +2014,11 @@
       "source": "balboa"
     },
     {
-      "id": "roxie:2027-01-10:15:50:tmdb:935",
+      "id": "roxie:2027-01-10:15:55:tmdb:935",
       "venueId": "roxie",
       "filmKey": "tmdb:935",
       "date": "2027-01-10",
-      "time": "15:50",
+      "time": "15:55",
       "url": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/",
       "format": "35mm",
       "source": "roxie"
@@ -2112,6 +2184,16 @@
       "format": "35mm",
       "note": "Blue Velvet",
       "source": "balboa"
+    },
+    {
+      "id": "roxie:2027-01-14:21:00:tmdb:31767",
+      "venueId": "roxie",
+      "filmKey": "tmdb:31767",
+      "date": "2027-01-14",
+      "time": "21:00",
+      "url": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/",
+      "format": "4K",
+      "source": "roxie"
     },
     {
       "id": "bampfa:2027-01-15:16:30:tmdb:43145",
@@ -2674,6 +2756,45 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/live-music-angela-autumn",
       "note": "Throwin’ Bo’s presents:",
       "source": "4star"
+    },
+    {
+      "id": "roxie:2027-01-25:18:00:tmdb:339877",
+      "venueId": "roxie",
+      "filmKey": "tmdb:339877",
+      "date": "2027-01-25",
+      "time": "18:00",
+      "url": "https://roxie.com/film/loving-vincent/",
+      "source": "roxie"
+    },
+    {
+      "id": "alamo:2027-01-25:18:45:tmdb:18329",
+      "venueId": "alamo",
+      "filmKey": "tmdb:18329",
+      "date": "2027-01-25",
+      "time": "18:45",
+      "url": "https://drafthouse.com/sf/show/queer-film-theory-101-happy-together?cinemaId=0801&sessionId=85056",
+      "note": "Queer Film Theory 101 · Tony Leung and Leslie Cheung break hearts in Kar-Wai’s classic queer romance",
+      "source": "alamo"
+    },
+    {
+      "id": "balboa:2027-01-25:19:00:tmdb:333202",
+      "venueId": "balboa",
+      "filmKey": "tmdb:333202",
+      "date": "2027-01-25",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/spring-night-summer-night-january-25",
+      "note": "Part of San Francisco Film Preserve's Re:Vision screening series. Introduction by film restorer Peter Conheim.",
+      "source": "balboa"
+    },
+    {
+      "id": "4star:2027-01-25:20:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2027-01-25",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-john-roseboro",
+      "note": "Throwin’ Bo’s presents:",
+      "source": "4star"
     }
   ],
   "festivals": [
@@ -2711,7 +2832,8 @@
           "date": "2027-01-04",
           "time": "18:00",
           "title": "Short Film Tour",
-          "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/"
+          "url": "https://roxie.com/film/2026-sundance-film-festival-short-film-tour/",
+          "note": "See venue listing for details"
         },
         {
           "date": "2027-01-08",
