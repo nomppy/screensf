@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-28T23:06:34.012Z",
+  "generatedAt": "2026-12-29T20:32:53.107Z",
   "films": {
-    "tmdb:31767": {
-      "key": "tmdb:31767",
-      "title": "The Devils",
-      "year": 1971,
-      "director": "Ken Russell",
-      "runtime": 112,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
-      "tmdbId": 31767,
-      "popularity": 5.9565,
-      "releaseDate": "1971-07-16",
-      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
-    },
     "tmdb:9300": {
       "key": "tmdb:9300",
       "title": "Orlando",
@@ -56,6 +42,20 @@
       "popularity": 0.9756,
       "releaseDate": "1933-11-20",
       "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
+    },
+    "tmdb:31767": {
+      "key": "tmdb:31767",
+      "title": "The Devils",
+      "year": 1971,
+      "director": "Ken Russell",
+      "runtime": 112,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+      "tmdbId": 31767,
+      "popularity": 5.9565,
+      "releaseDate": "1971-07-16",
+      "overview": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​"
     },
     "tmdb:935": {
       "key": "tmdb:935",
@@ -393,19 +393,19 @@
       "releaseDate": "1967-05-28",
       "overview": "Carl and Jessie are half siblings who feel trapped by the existential and economic pressures of living in the small mining town of Canaan, Ohio. Their shared rebellion soon takes on the form of an illicit love affair depicted in interwoven sequences of lusty poeticism and ethnographic vérité. When Jessie becomes pregnant, the tension between the couple’s youthful vitality and the dire realities of rural society leads to consequences both despairing and hopeful."
     },
-    "tmdb:620350": {
-      "key": "tmdb:620350",
-      "title": "National Theatre Live: Fleabag",
-      "year": 2019,
-      "director": "Tony Grech-Smith, Vicky Jones",
-      "runtime": 81,
+    "tmdb:13818": {
+      "key": "tmdb:13818",
+      "title": "Heartburn",
+      "year": 1986,
+      "director": "Mike Nichols",
+      "runtime": 108,
       "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/oW2pgmj05KsXDNHRpQDm7YZWuEv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/h3StNE0j4jc1qFt88t7IR2w4wVm.jpg",
-      "tmdbId": 620350,
-      "popularity": 1.1816,
-      "releaseDate": "2019-09-12",
-      "overview": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose."
+      "poster": "https://image.tmdb.org/t/p/w500/pF1uPAi9TWRSRLf9SHfIDQle2NK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/f43mO9U6ohYQT8UYsaLUwQ2PT6i.jpg",
+      "tmdbId": 13818,
+      "popularity": 3.3427,
+      "releaseDate": "1986-07-25",
+      "overview": "She's a magazine writer who gives up her career for love and family. He's a playboy newspaper columnist who can't quite give up his old tricks. And if that combination doesn't give a relationship heartburn, nothing will."
     },
     "tmdb:10204": {
       "key": "tmdb:10204",
@@ -463,6 +463,20 @@
       "releaseDate": "1952-04-10",
       "overview": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
     },
+    "tmdb:20271": {
+      "key": "tmdb:20271",
+      "title": "Divorce Italian Style",
+      "year": 1961,
+      "director": "Pietro Germi",
+      "runtime": 104,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/vZbdSpUFyFiDBBTY0AiSrN9f303.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lF4lgrrgK8cyw8jgbeZO9DedjHN.jpg",
+      "tmdbId": 20271,
+      "popularity": 2.1656,
+      "releaseDate": "1961-12-20",
+      "overview": "Ferdinando Cefalù is desperate to marry his cousin, Angela, but he is married to Rosalia and divorce is illegal in Italy. To get around the law, he tries to trick his wife into having an affair so he can catch her and murder her, as he knows he would be given a light sentence for killing an adulterous woman. He persuades a painter to lure his wife into an affair, but Rosalia proves to be more faithful than he expected."
+    },
     "tmdb:275": {
       "key": "tmdb:275",
       "title": "Fargo",
@@ -476,20 +490,6 @@
       "popularity": 12.0474,
       "releaseDate": "1996-03-08",
       "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control."
-    },
-    "tmdb:907": {
-      "key": "tmdb:907",
-      "title": "Doctor Zhivago",
-      "year": 1965,
-      "director": "David Lean",
-      "runtime": 200,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/r0Iv2BiCFYDnzc6uU1q3AJ56igT.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/wUaDgHfW7fViru7IubWa6Nronq9.jpg",
-      "tmdbId": 907,
-      "popularity": 5.0051,
-      "releaseDate": "1965-12-22",
-      "overview": "The life of a Russian physician and poet who, although married to another, falls in love with a political activist's wife and experiences hardship during World War I and then the October Revolution."
     },
     "tmdb:756267": {
       "key": "tmdb:756267",
@@ -921,20 +921,6 @@
       "popularity": 2.4236,
       "releaseDate": "1979-03-14",
       "overview": "After their car breaks down, a group of young travelers find themselves stranded at a roadside museum run by the enigmatic Mr. Slausen and populated by his collection of life-like wax mannequins."
-    },
-    "tmdb:284": {
-      "key": "tmdb:284",
-      "title": "The Apartment",
-      "year": 1960,
-      "director": "Billy Wilder",
-      "runtime": 126,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
-      "tmdbId": 284,
-      "popularity": 8.5628,
-      "releaseDate": "1960-06-21",
-      "overview": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
     },
     "tmdb:2153": {
       "key": "tmdb:2153",
@@ -1368,6 +1354,34 @@
       "releaseDate": "1988-04-16",
       "overview": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her."
     },
+    "tmdb:27069": {
+      "key": "tmdb:27069",
+      "title": "The Raspberry Reich",
+      "year": 2004,
+      "director": "Bruce LaBruce",
+      "runtime": 91,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/jYhY9PaxbUUqgbbLAEHz0G8Vhnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/aDG5Bm9WhH7f0rLBAzy781r64J4.jpg",
+      "tmdbId": 27069,
+      "popularity": 1.4006,
+      "releaseDate": "2004-04-01",
+      "overview": "Gudrun has modeled her amateur German terrorist group after the 1970s Red Army Faction (Baader-Meinhof Gang). She attempts to imitate her heroes by kidnapping the son of a wealthy industrialist and hopes to negotiate leftist demands from the father. When Gudrun’s not spouting leftist verses (including during a hilariously brilliant fuck session), she’s trying to convince her all-male gang to abandon their heterosexuality, which she believes is the result of mass delusion."
+    },
+    "tmdb:695": {
+      "key": "tmdb:695",
+      "title": "Short Cuts",
+      "year": 1993,
+      "director": "Robert Altman",
+      "runtime": 188,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/mbNTvbtWfV4soyErimDTdX67OAr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/j44XhCxpLTi8WnrX52H83Z86ovG.jpg",
+      "tmdbId": 695,
+      "popularity": 4.6355,
+      "releaseDate": "1993-10-01",
+      "overview": "Many loosely connected characters cross paths in this film, based on the stories of Raymond Carver. Waitress Doreen Piggot accidentally runs into a boy with her car. Soon after walking away, the child lapses into a coma. While at the hospital, the boy's grandfather tells his son, Howard, about his past affairs. Meanwhile, a baker starts harassing the family when they fail to pick up the boy's birthday cake."
+    },
     "t:filipinana": {
       "key": "t:filipinana",
       "title": "FILIPIÑANA",
@@ -1379,55 +1393,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "4star:2026-12-28:16:30:tmdb:275",
-      "venueId": "4star",
-      "filmKey": "tmdb:275",
-      "date": "2026-12-28",
-      "time": "16:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/fargo-mon",
-      "note": "A homespun murder story.",
-      "source": "4star"
-    },
-    {
-      "id": "vogue:2026-12-28:19:00:tmdb:620350",
-      "venueId": "vogue",
-      "filmKey": "tmdb:620350",
-      "date": "2026-12-28",
-      "time": "19:00",
-      "url": "https://voguemovies.com/calendar-of-events/national-theatre-live-fleabag-december-28",
-      "note": "Phoebe Waller-Bridge",
-      "source": "vogue"
-    },
-    {
-      "id": "4star:2026-12-28:19:00:tmdb:907",
-      "venueId": "4star",
-      "filmKey": "tmdb:907",
-      "date": "2026-12-28",
-      "time": "19:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/doctor-zhivago-mon",
-      "note": "A Love Caught in the Fire of Revolution",
-      "source": "4star"
-    },
-    {
-      "id": "alamo:2026-12-28:19:00:tmdb:284",
-      "venueId": "alamo",
-      "filmKey": "tmdb:284",
-      "date": "2026-12-28",
-      "time": "19:00",
-      "url": "https://drafthouse.com/sf/show/the-apartment?cinemaId=0801&sessionId=83920",
-      "source": "alamo"
-    },
-    {
-      "id": "roxie:2026-12-28:21:00:tmdb:31767",
-      "venueId": "roxie",
-      "filmKey": "tmdb:31767",
-      "date": "2026-12-28",
-      "time": "21:00",
-      "url": "https://roxie.com/film/ken-russells-the-devils-4k-restoration/",
-      "format": "4K",
-      "source": "roxie"
-    },
     {
       "id": "roxie:2026-12-29:18:00:tmdb:9300",
       "venueId": "roxie",
@@ -1573,22 +1538,22 @@
       "source": "4star"
     },
     {
-      "id": "alamo:2027-01-02:12:20:tmdb:13785",
+      "id": "rafael:2027-01-02:11:00:tmdb:695",
+      "venueId": "rafael",
+      "filmKey": "tmdb:695",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "url": "https://cinema.cafilm.org/film/short-cuts",
+      "note": "Mvff Retrospective",
+      "source": "rafael"
+    },
+    {
+      "id": "alamo:2027-01-02:11:50:tmdb:13785",
       "venueId": "alamo",
       "filmKey": "tmdb:13785",
       "date": "2027-01-02",
-      "time": "12:20",
+      "time": "11:50",
       "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85271",
-      "source": "alamo"
-    },
-    {
-      "id": "alamo:2027-01-02:14:50:tmdb:11850",
-      "venueId": "alamo",
-      "filmKey": "tmdb:11850",
-      "date": "2027-01-02",
-      "time": "14:50",
-      "url": "https://drafthouse.com/sf/show/guest-selects-invasion-of-the-body-snatchers-1978?cinemaId=0801&sessionId=85269",
-      "note": "Guest Selects · Selected by filmmaker Luca Guadagnino for his new film, ARTIFICIAL",
       "source": "alamo"
     },
     {
@@ -1609,6 +1574,16 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/live-music-her-devotion",
       "note": "her devotion",
       "source": "4star"
+    },
+    {
+      "id": "alamo:2027-01-02:21:15:tmdb:11850",
+      "venueId": "alamo",
+      "filmKey": "tmdb:11850",
+      "date": "2027-01-02",
+      "time": "21:15",
+      "url": "https://drafthouse.com/sf/show/guest-selects-invasion-of-the-body-snatchers-1978?cinemaId=0801&sessionId=85161",
+      "note": "Guest Selects · Selected by filmmaker Luca Guadagnino for his new film, ARTIFICIAL",
+      "source": "alamo"
     },
     {
       "id": "alamo:2027-01-02:21:30:tmdb:14746",
@@ -2793,6 +2768,46 @@
       "date": "2027-01-25",
       "time": "20:00",
       "url": "https://www.4-star-movies.com/calendar-of-events/live-music-john-roseboro",
+      "note": "Throwin’ Bo’s presents:",
+      "source": "4star"
+    },
+    {
+      "id": "newparkway:2027-01-26:18:30:tmdb:27069",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:27069",
+      "date": "2027-01-26",
+      "time": "18:30",
+      "url": "https://thenewparkway.com/movie/the-raspberry-reich-weird-queer-movie-night/",
+      "note": "Weird Queer Movie Night",
+      "source": "newparkway"
+    },
+    {
+      "id": "balboa:2027-01-26:19:00:tmdb:13818",
+      "venueId": "balboa",
+      "filmKey": "tmdb:13818",
+      "date": "2027-01-26",
+      "time": "19:00",
+      "url": "https://www.balboamovies.com/calendar-of-events/heartburn-january-26",
+      "note": "SFGATE Screens by Amanda Bartlet tW/ Special Guest Erin Carlson",
+      "source": "balboa"
+    },
+    {
+      "id": "vogue:2027-01-26:19:30:tmdb:20271",
+      "venueId": "vogue",
+      "filmKey": "tmdb:20271",
+      "date": "2027-01-26",
+      "time": "19:30",
+      "url": "https://voguemovies.com/calendar-of-events/divorce-italian-style-january-26",
+      "note": "Tuesday, January 26",
+      "source": "vogue"
+    },
+    {
+      "id": "4star:2027-01-26:20:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2027-01-26",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-morgan-garrett",
       "note": "Throwin’ Bo’s presents:",
       "source": "4star"
     }
