@@ -1,20 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:32:53.107Z",
+  "generatedAt": "2026-12-30T23:51:16.522Z",
   "films": {
-    "tmdb:9300": {
-      "key": "tmdb:9300",
-      "title": "Orlando",
-      "year": 1992,
-      "director": "Sally Potter",
-      "runtime": 94,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/AoMYwa8yRvXcbRKdD5s8VwIN3NA.jpg",
-      "tmdbId": 9300,
-      "popularity": 2.7011,
-      "releaseDate": "1992-12-11",
-      "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request."
-    },
     "tmdb:106373": {
       "key": "tmdb:106373",
       "title": "That Day, on the Beach",
@@ -42,6 +28,20 @@
       "popularity": 0.9756,
       "releaseDate": "1933-11-20",
       "overview": "Bill takes Trina into his depression camp cabin. Later, just as he finds showgirl LaRue who will support him, Trina becomes pregnant."
+    },
+    "tmdb:9300": {
+      "key": "tmdb:9300",
+      "title": "Orlando",
+      "year": 1992,
+      "director": "Sally Potter",
+      "runtime": 94,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/AoMYwa8yRvXcbRKdD5s8VwIN3NA.jpg",
+      "tmdbId": 9300,
+      "popularity": 2.7011,
+      "releaseDate": "1992-12-11",
+      "overview": "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request."
     },
     "tmdb:31767": {
       "key": "tmdb:31767",
@@ -182,6 +182,19 @@
       "popularity": 5.9816,
       "releaseDate": "1993-10-09",
       "overview": "At Kichijōji Station, Tokyo, Taku Morisaki glimpses a familiar woman on the platform opposite boarding a train. Later, her photo falls from a shelf as he exits his apartment before flying to Kōchi Prefecture. Picking it up, he looks at it briefly before leaving. As the aeroplane takes off, he narrates the events that brought her into his life..."
+    },
+    "tmdb:481208": {
+      "key": "tmdb:481208",
+      "title": "North Star: Mark di Suvero",
+      "year": 1978,
+      "director": "François De Menil",
+      "runtime": 54,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/1EaxqKt3BFnkFljvszablI000n1.jpg",
+      "tmdbId": 481208,
+      "popularity": 0.2182,
+      "releaseDate": "1978-04-07",
+      "overview": "North Star: Mark di Suvero is a 1977 documentary film about Mark di Suvero that was produced by François de Menil and Barbara Rose. Born in 1933, di Suvero has become one of the most recognized sculptors of the late 20th and early 21st centuries. From about 1975 to 1977, fairly early in di Suvero's long career, filmmaker de Menil and art historian Rose produced this film, which was characterized at the time as \"a tribute to the extraordinary work and life of the innovative American sculptor of monumental but delicate constructions.\" The film shows di Suvero making and installing several of his very large sculptures, and incorporates informal interviews of di Suvero, his mother, and others involved in his career and life at that time. From 1971 to 1975 di Suvero, an American, lived in a self-imposed exile in France in protest of US involvement in war in Vietnam and Southeast Asia, and the filming spans the end of his exile and his return to New York."
     },
     "tmdb:339877": {
       "key": "tmdb:339877",
@@ -406,6 +419,20 @@
       "popularity": 3.3427,
       "releaseDate": "1986-07-25",
       "overview": "She's a magazine writer who gives up her career for love and family. He's a playboy newspaper columnist who can't quite give up his old tricks. And if that combination doesn't give a relationship heartburn, nothing will."
+    },
+    "tmdb:548": {
+      "key": "tmdb:548",
+      "title": "Rashomon",
+      "year": 1950,
+      "director": "Akira Kurosawa",
+      "runtime": 88,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/vL7Xw04nFMHwnvXRFCmYYAzMUvY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tDn1dA52bQH9B85vilHeU7C83W1.jpg",
+      "tmdbId": 548,
+      "popularity": 8.1962,
+      "releaseDate": "1950-08-26",
+      "overview": "Four people recount different versions of the story of a man's murder and the rape of his wife."
     },
     "tmdb:10204": {
       "key": "tmdb:10204",
@@ -767,6 +794,20 @@
       "popularity": 9.3541,
       "releaseDate": "1996-12-13",
       "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
+    },
+    "tmdb:15196": {
+      "key": "tmdb:15196",
+      "title": "Clue",
+      "year": 1985,
+      "director": "Jonathan Lynn",
+      "runtime": 94,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/aRxbYOYHS8T73nzR8hsLousoplR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rsclb1vtH6IkxmVBuCC37biEBT.jpg",
+      "tmdbId": 15196,
+      "popularity": 9.2786,
+      "releaseDate": "1985-12-13",
+      "overview": "Clue finds six colorful dinner guests gathered at the mansion of their host, Mr. Boddy -- who turns up dead after his secret is exposed: He was blackmailing all of them. With the killer among them, the guests and Boddy's chatty butler must suss out the culprit before the body count rises."
     },
     "tmdb:10494": {
       "key": "tmdb:10494",
@@ -1256,19 +1297,19 @@
       "releaseDate": "1950-12-15",
       "overview": "In a series of simple and joyous vignettes, director Roberto Rossellini and co-writer Federico Fellini lovingly convey the universal teachings of the People’s Saint: humility, compassion, faith, and sacrifice. Gorgeously photographed to evoke the medieval paintings of Saint Francis’s time, and cast with monks from the Nocera Inferiore Monastery, The Flowers of St. Francis is a timeless and moving portrait of the search for spiritual enlightenment."
     },
-    "tmdb:9430": {
-      "key": "tmdb:9430",
-      "title": "Go",
-      "year": 1999,
-      "director": "Doug Liman",
-      "runtime": 102,
-      "genre": "Crime",
-      "poster": "https://image.tmdb.org/t/p/w500/7UzD5Dmu3jqb2ls4Lnb4SYQqbYm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/6kY0imilYIH7yuxFEQJA7mTlq1H.jpg",
-      "tmdbId": 9430,
-      "popularity": 4.4542,
-      "releaseDate": "1999-04-09",
-      "overview": "A supermarket clerk decides to step in for an absent drug dealer, setting off an explosive, comedic chain of events."
+    "tmdb:1019939": {
+      "key": "tmdb:1019939",
+      "title": "Hundreds of Beavers",
+      "year": 2022,
+      "director": "Mike Cheslik",
+      "runtime": 108,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
+      "tmdbId": 1019939,
+      "popularity": 2.3785,
+      "releaseDate": "2024-01-26",
+      "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
     },
     "tmdb:20770": {
       "key": "tmdb:20770",
@@ -1390,37 +1431,23 @@
       "overview": "Amid stifling heat and pervasive drought, Isabel (Jorrybell Agoto), a 17-year-old Ilokana from the rural north, works at a posh country club outside Manila, lining up golf balls for powerful men to drive into the verdant horizon. New to the job, she wanders the immaculate grounds sampling its luxuries as members, including an industrialist and his expatriate niece, the club president and his pampered wife, and a slew of Chinese tourists, engage in a complex dance with the club’s doting and subservient staff. But something is rotting beneath the pristine fairways of the elite resort, as Isabel discovers when she tries to return a mislaid golf club to its patriarchal director, Dr. Palanca (Teroy Guzman). The deeper she journeys into its most exclusive corners, the closer she gets to the violent truths of the club, her native Philippines, and her own past..",
       "runtime": 100,
       "backdrop": "https://cinema.cafilm.org/drive_serve/filipiana/0-600.webp"
+    },
+    "tmdb:110": {
+      "key": "tmdb:110",
+      "title": "Three Colors: Red",
+      "year": 1994,
+      "director": "Krzysztof Kieślowski",
+      "runtime": 100,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/JHmsBiX1tjCKqAul1lzC20WcAW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/xkk7cqXFzY4aCCG5AYWZCFQFbIX.jpg",
+      "tmdbId": 110,
+      "popularity": 5.9021,
+      "releaseDate": "1994-05-18",
+      "overview": "Part-time model Valentine unexpectedly befriends a retired judge after she runs over his dog. At first, the grumpy man shows no concern about the dog, and Valentine decides to keep it. But the two form a bond when she returns to his house and catches him listening to his neighbors’ phone calls."
     }
   },
   "screenings": [
-    {
-      "id": "roxie:2026-12-29:18:00:tmdb:9300",
-      "venueId": "roxie",
-      "filmKey": "tmdb:9300",
-      "date": "2026-12-29",
-      "time": "18:00",
-      "url": "https://roxie.com/film/orlando-35mm/",
-      "format": "35mm",
-      "source": "roxie"
-    },
-    {
-      "id": "newparkway:2026-12-29:18:45:tmdb:9430",
-      "venueId": "newparkway",
-      "filmKey": "tmdb:9430",
-      "date": "2026-12-29",
-      "time": "18:45",
-      "url": "https://thenewparkway.com/movie/go/",
-      "source": "newparkway"
-    },
-    {
-      "id": "alamo:2026-12-30:11:20:tmdb:639",
-      "venueId": "alamo",
-      "filmKey": "tmdb:639",
-      "date": "2026-12-30",
-      "time": "11:20",
-      "url": "https://drafthouse.com/sf/show/when-harry-met-sally?cinemaId=0801&sessionId=85194",
-      "source": "alamo"
-    },
     {
       "id": "4star:2026-12-30:17:00:tmdb:275",
       "venueId": "4star",
@@ -1509,6 +1536,15 @@
       "source": "alamo"
     },
     {
+      "id": "newparkway:2027-01-01:13:55:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2027-01-01",
+      "time": "13:55",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
+    },
+    {
       "id": "roxie:2027-01-01:15:00:tmdb:106373",
       "venueId": "roxie",
       "filmKey": "tmdb:106373",
@@ -1555,6 +1591,15 @@
       "time": "11:50",
       "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85271",
       "source": "alamo"
+    },
+    {
+      "id": "newparkway:2027-01-02:17:25:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2027-01-02",
+      "time": "17:25",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
     },
     {
       "id": "alamo:2027-01-02:18:45:tmdb:1410939",
@@ -1612,6 +1657,15 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/the-goonies-sun",
       "note": "Popcorn Palace - FREE!",
       "source": "4star"
+    },
+    {
+      "id": "newparkway:2027-01-03:11:30:tmdb:1019939",
+      "venueId": "newparkway",
+      "filmKey": "tmdb:1019939",
+      "date": "2027-01-03",
+      "time": "11:30",
+      "url": "https://thenewparkway.com/movie/hundreds-of-beavers/",
+      "source": "newparkway"
     },
     {
       "id": "alamo:2027-01-03:12:45:tmdb:13785",
@@ -1879,6 +1933,16 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/the-muppet-movie-sat",
       "note": "Popcorn Palace - FREE!",
       "source": "4star"
+    },
+    {
+      "id": "rafael:2027-01-09:11:00:tmdb:110",
+      "venueId": "rafael",
+      "filmKey": "tmdb:110",
+      "date": "2027-01-09",
+      "time": "11:00",
+      "url": "https://cinema.cafilm.org/film/three-colors-red",
+      "note": "Mvff Retrospective",
+      "source": "rafael"
     },
     {
       "id": "newparkway:2027-01-09:12:00:tmdb:34584",
@@ -2702,6 +2766,15 @@
       "source": "bampfa"
     },
     {
+      "id": "roxie:2027-01-24:18:00:tmdb:481208",
+      "venueId": "roxie",
+      "filmKey": "tmdb:481208",
+      "date": "2027-01-24",
+      "time": "18:00",
+      "url": "https://roxie.com/film/north-star-mark-di-suvero/",
+      "source": "roxie"
+    },
+    {
       "id": "alamo:2027-01-24:18:30:tmdb:559907",
       "venueId": "alamo",
       "filmKey": "tmdb:559907",
@@ -2808,6 +2881,37 @@
       "date": "2027-01-26",
       "time": "20:00",
       "url": "https://www.4-star-movies.com/calendar-of-events/live-music-morgan-garrett",
+      "note": "Throwin’ Bo’s presents:",
+      "source": "4star"
+    },
+    {
+      "id": "alamo:2027-01-27:18:30:tmdb:15196",
+      "venueId": "alamo",
+      "filmKey": "tmdb:15196",
+      "date": "2027-01-27",
+      "time": "18:30",
+      "url": "https://drafthouse.com/sf/show/movie-party-clue?cinemaId=0801&sessionId=85060",
+      "note": "Movie Parties · Mr. Boddy personally invites you to a killer party",
+      "source": "alamo"
+    },
+    {
+      "id": "balboa:2027-01-27:19:30:tmdb:548",
+      "venueId": "balboa",
+      "filmKey": "tmdb:548",
+      "date": "2027-01-27",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/rashomon-january-27",
+      "format": "16mm",
+      "note": "Rashomon",
+      "source": "balboa"
+    },
+    {
+      "id": "4star:2027-01-27:20:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2027-01-27",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-bb-wisely",
       "note": "Throwin’ Bo’s presents:",
       "source": "4star"
     }
