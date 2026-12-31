@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:51:16.522Z",
+  "generatedAt": "2026-12-31T20:19:53.131Z",
   "films": {
     "tmdb:106373": {
       "key": "tmdb:106373",
@@ -434,6 +434,20 @@
       "releaseDate": "1950-08-26",
       "overview": "Four people recount different versions of the story of a man's murder and the rape of his wife."
     },
+    "tmdb:9655": {
+      "key": "tmdb:9655",
+      "title": "She's the Man",
+      "year": 2006,
+      "director": "Andy Fickman",
+      "runtime": 105,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/gknRX09VnZxnuHrWDCZ2BwKtjLR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9ys3pySjmZiONZWAy8QhOxv5SDH.jpg",
+      "tmdbId": 9655,
+      "popularity": 9.4396,
+      "releaseDate": "2006-03-17",
+      "overview": "Viola Hastings is in a real jam. Complications threaten her scheme to pose as her twin brother, Sebastian, and take his place at a new boarding school. She falls in love with her handsome roommate, Duke, who loves beautiful Olivia, who has fallen for Sebastian! As if that were not enough, Viola's twin returns from London ahead of schedule but has no idea that his sister has already replaced him on campus."
+    },
     "tmdb:10204": {
       "key": "tmdb:10204",
       "title": "Around the World in 80 Days",
@@ -504,33 +518,6 @@
       "releaseDate": "1961-12-20",
       "overview": "Ferdinando Cefalù is desperate to marry his cousin, Angela, but he is married to Rosalia and divorce is illegal in Italy. To get around the law, he tries to trick his wife into having an affair so he can catch her and murder her, as he knows he would be given a light sentence for killing an adulterous woman. He persuades a painter to lure his wife into an affair, but Rosalia proves to be more faithful than he expected."
     },
-    "tmdb:275": {
-      "key": "tmdb:275",
-      "title": "Fargo",
-      "year": 1996,
-      "director": "Joel Coen",
-      "runtime": 98,
-      "genre": "Crime",
-      "poster": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/747dgDfL5d8esobk7h4odaOFhUq.jpg",
-      "tmdbId": 275,
-      "popularity": 12.0474,
-      "releaseDate": "1996-03-08",
-      "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control."
-    },
-    "tmdb:756267": {
-      "key": "tmdb:756267",
-      "title": "Snowed In",
-      "year": 2018,
-      "runtime": 79,
-      "genre": "Crime",
-      "poster": "https://image.tmdb.org/t/p/w500/oQkmMVbgeZZSYBDWMDpkzgPxYOi.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/6e3ZHtFebRT5srbO7ULkXoGGXEM.jpg",
-      "tmdbId": 756267,
-      "popularity": 0.2762,
-      "releaseDate": "2018-12-03",
-      "overview": "Seven snowboarders trek deep into the Cascade Mountains and become desperately lost as they are hunted by a school shooter."
-    },
     "tmdb:98096": {
       "key": "tmdb:98096",
       "title": "Live Music",
@@ -543,6 +530,34 @@
       "popularity": 1.0169,
       "releaseDate": "2009-11-20",
       "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
+    },
+    "tmdb:2757": {
+      "key": "tmdb:2757",
+      "title": "Adaptation.",
+      "year": 2002,
+      "director": "Spike Jonze",
+      "runtime": 115,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/ffEmHQAiD0m5dEQ6rlsuA9vlllW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/mkjdussWOjts0Se6hEwfTQdwCv2.jpg",
+      "tmdbId": 2757,
+      "popularity": 7.6059,
+      "releaseDate": "2002-12-06",
+      "overview": "Charlie Kaufman is a confused L.A. screenwriter overwhelmed by feelings of inadequacy, sexual frustration, self-loathing, and by the screenwriting ambitions of his freeloading twin brother Donald. While struggling to adapt \"The Orchid Thief,\" by Susan Orlean, Kaufman's life spins from pathetic to bizarre. The lives of Kaufman and Orlean's book become strangely intertwined as each one's search for passion collides with the other's."
+    },
+    "tmdb:2039": {
+      "key": "tmdb:2039",
+      "title": "Moonstruck",
+      "year": 1987,
+      "director": "Norman Jewison",
+      "runtime": 102,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/2mnVWpvsHEHHnfvLn1NXYVvBGl5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5RQ5SIcrtKeUYeYeJLRTljR8LcN.jpg",
+      "tmdbId": 2039,
+      "popularity": 6.1886,
+      "releaseDate": "1987-12-16",
+      "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his estranged younger brother Ronny, an emotional and passionate man, she finds herself drawn to him. She tries to resist, but Ronny, who blames his brother for the loss of his hand, has no scruples about aggressively pursuing her while Johnny is out of the country. As Loretta falls for Ronny, she learns that she's not the only one in her family with a secret romance."
     },
     "tmdb:9340": {
       "key": "tmdb:9340",
@@ -558,6 +573,48 @@
       "releaseDate": "1985-06-07",
       "overview": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first."
     },
+    "tmdb:14272": {
+      "key": "tmdb:14272",
+      "title": "Chan Is Missing",
+      "year": 1982,
+      "director": "Wayne Wang",
+      "runtime": 76,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/tox88i0SL3Nv0E7dy5EBboN6j46.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iR97rVOrZSncn678PrF88TEJ01Z.jpg",
+      "tmdbId": 14272,
+      "popularity": 1.0389,
+      "releaseDate": "1982-04-24",
+      "overview": "Two cabbies search San Francisco's Chinatown for a mysterious character who has disappeared with their $4000. Their quest leads them on a humorous, if mundane, journey which illuminates the many problems experienced by Chinese-Americans trying to assimilate into contemporary American society."
+    },
+    "tmdb:11699": {
+      "key": "tmdb:11699",
+      "title": "The Bad Lieutenant - Port of Call: New Orleans",
+      "year": 2009,
+      "director": "Werner Herzog",
+      "runtime": 122,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/zRULXsd0rb1lVfnSyQkYPi2nLcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/abF5X1C7KMJEJnbB7KidfHOIszj.jpg",
+      "tmdbId": 11699,
+      "popularity": 7.2556,
+      "releaseDate": "2009-09-11",
+      "overview": "Terrence McDonagh is a New Orleans Police sergeant, who receives a medal and a promotion to lieutenant for heroism during Hurricane Katrina. Due to his heroic act, McDonagh injures his back and becomes addicted to prescription pain medication. He then finds himself involved with a drug dealer who is suspected of murdering a family of African immigrants."
+    },
+    "tmdb:1052": {
+      "key": "tmdb:1052",
+      "title": "Blow-Up",
+      "year": 1966,
+      "director": "Michelangelo Antonioni",
+      "runtime": 111,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rWtRkNGkg05rET8taCA96c7heLb.jpg",
+      "tmdbId": 1052,
+      "popularity": 4.9488,
+      "releaseDate": "1966-12-18",
+      "overview": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film."
+    },
     "tmdb:11176": {
       "key": "tmdb:11176",
       "title": "The Muppet Movie",
@@ -571,6 +628,20 @@
       "popularity": 3.978,
       "releaseDate": "1979-06-22",
       "overview": "The Muppets gather to watch their newly-finished big-budget rich-and-famous feature film: a talent agent persuades Kermit the Frog to leave the swamp to pursue a career in Hollywood. On his way there, he meets a bear, a pig, a whatever (his future Muppet crew), and some special celebrity guest stars, while being chased by the desperate owner of a frog-leg restaurant!"
+    },
+    "tmdb:8222": {
+      "key": "tmdb:8222",
+      "title": "High Heels",
+      "year": 1991,
+      "director": "Pedro Almodóvar",
+      "runtime": 114,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/xUpMr3ma8XMpdDhM27s4EuFxdyC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/cVydU2eqkZeQxGTn4KORxknecE.jpg",
+      "tmdbId": 8222,
+      "popularity": 2.4576,
+      "releaseDate": "1991-10-23",
+      "overview": "After being estranged for 15 years, flamboyant actress Becky del Paramo re-enters her daughter Rebeca's life when she comes to perform a concert.  Rebeca, she finds, is now married to one of Becky's ex-lovers, Manuel. The mother and daughter begin making up for lost time, when suddenly, a murder occurs..."
     },
     "tmdb:9502": {
       "key": "tmdb:9502",
@@ -669,6 +740,20 @@
       "popularity": 2.4414,
       "releaseDate": "2014-04-25",
       "overview": "When the quiet life of a beach bum is upended by dreadful news, he sets off for his childhood home to carry out an act of vengeance. However, he proves an inept assassin and finds himself in a brutal fight to protect his estranged family."
+    },
+    "tmdb:1597242": {
+      "key": "tmdb:1597242",
+      "title": "Cameron Winter at Carnegie Hall",
+      "year": 2026,
+      "director": "Paul Thomas Anderson",
+      "runtime": 75,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/sQt2KQWkpGb79UKlCJNJ2BKobjo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7wwJh55u7y5YoUJaABy5o47d14z.jpg",
+      "tmdbId": 1597242,
+      "popularity": 2.5046,
+      "releaseDate": "2026-11-20",
+      "overview": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall."
     },
     "tmdb:1599181": {
       "key": "tmdb:1599181",
@@ -1033,20 +1118,6 @@
       "releaseDate": "1971-03-11",
       "overview": "People in the future live in a totalitarian society. A technician named THX 1138 lives a mundane life between work and taking a controlled consumption of drugs that the government uses to make puppets out of people. As THX is without drugs for the first time he has feelings for a woman and they start a secret relationship."
     },
-    "tmdb:11699": {
-      "key": "tmdb:11699",
-      "title": "The Bad Lieutenant - Port of Call: New Orleans",
-      "year": 2009,
-      "director": "Werner Herzog",
-      "runtime": 122,
-      "genre": "Drama",
-      "poster": "https://image.tmdb.org/t/p/w500/zRULXsd0rb1lVfnSyQkYPi2nLcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/abF5X1C7KMJEJnbB7KidfHOIszj.jpg",
-      "tmdbId": 11699,
-      "popularity": 7.2556,
-      "releaseDate": "2009-09-11",
-      "overview": "Terrence McDonagh is a New Orleans Police sergeant, who receives a medal and a promotion to lieutenant for heroism during Hurricane Katrina. Due to his heroic act, McDonagh injures his back and becomes addicted to prescription pain medication. He then finds himself involved with a drug dealer who is suspected of murdering a family of African immigrants."
-    },
     "tmdb:1108949": {
       "key": "tmdb:1108949",
       "title": "This Isn't What It Appears",
@@ -1297,6 +1368,20 @@
       "releaseDate": "1950-12-15",
       "overview": "In a series of simple and joyous vignettes, director Roberto Rossellini and co-writer Federico Fellini lovingly convey the universal teachings of the People’s Saint: humility, compassion, faith, and sacrifice. Gorgeously photographed to evoke the medieval paintings of Saint Francis’s time, and cast with monks from the Nocera Inferiore Monastery, The Flowers of St. Francis is a timeless and moving portrait of the search for spiritual enlightenment."
     },
+    "tmdb:91735": {
+      "key": "tmdb:91735",
+      "title": "My Brother's Wedding",
+      "year": 1983,
+      "director": "Charles Burnett",
+      "runtime": 81,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/zNTkmyNtdncmMFHOavpgevwsh6o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/w9clWe4Ymb7Kt7SB36V7PitVBry.jpg",
+      "tmdbId": 91735,
+      "popularity": 1.3864,
+      "releaseDate": "1985-03-01",
+      "overview": "A young African-American man, living in Los Angeles without direction in his life, reluctantly agrees to be the best man for his brother, an upwardly mobile lawyer."
+    },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
       "title": "Hundreds of Beavers",
@@ -1449,35 +1534,6 @@
   },
   "screenings": [
     {
-      "id": "4star:2026-12-30:17:00:tmdb:275",
-      "venueId": "4star",
-      "filmKey": "tmdb:275",
-      "date": "2026-12-30",
-      "time": "17:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/fargo-wed",
-      "note": "A homespun murder story.",
-      "source": "4star"
-    },
-    {
-      "id": "alamo:2026-12-30:19:00:tmdb:639",
-      "venueId": "alamo",
-      "filmKey": "tmdb:639",
-      "date": "2026-12-30",
-      "time": "19:00",
-      "url": "https://drafthouse.com/sf/show/when-harry-met-sally?cinemaId=0801&sessionId=83922",
-      "source": "alamo"
-    },
-    {
-      "id": "4star:2026-12-30:19:30:tmdb:756267",
-      "venueId": "4star",
-      "filmKey": "tmdb:756267",
-      "date": "2026-12-30",
-      "time": "19:30",
-      "url": "https://www.4-star-movies.com/calendar-of-events/dead-mountaineers-hotel",
-      "note": "TRASH & TREASURES presents:",
-      "source": "4star"
-    },
-    {
       "id": "alamo:2026-12-31:12:30:tmdb:75",
       "venueId": "alamo",
       "filmKey": "tmdb:75",
@@ -1553,6 +1609,26 @@
       "url": "https://roxie.com/film/that-day-on-the-beach/",
       "note": "New Restoration",
       "source": "roxie"
+    },
+    {
+      "id": "4star:2027-01-01:16:45:tmdb:2757",
+      "venueId": "4star",
+      "filmKey": "tmdb:2757",
+      "date": "2027-01-01",
+      "time": "16:45",
+      "url": "https://www.4-star-movies.com/calendar-of-events/adaptation-fri",
+      "note": "From the creator of Being John Malkovich, comes the story about the creator of Being John Malkovich.",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2027-01-01:19:30:tmdb:2039",
+      "venueId": "4star",
+      "filmKey": "tmdb:2039",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/moonstruck-2027-fri",
+      "note": "Adaptation at 4:45 PM!",
+      "source": "4star"
     },
     {
       "id": "alamo:2027-01-01:21:45:tmdb:11474",
@@ -1677,6 +1753,16 @@
       "source": "alamo"
     },
     {
+      "id": "4star:2027-01-03:15:30:tmdb:2039",
+      "venueId": "4star",
+      "filmKey": "tmdb:2039",
+      "date": "2027-01-03",
+      "time": "15:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/moonstruck-2027-sun",
+      "note": "Adaptation at 6:00 PM!",
+      "source": "4star"
+    },
+    {
       "id": "alamo:2027-01-03:16:00:tmdb:13785",
       "venueId": "alamo",
       "filmKey": "tmdb:13785",
@@ -1684,6 +1770,16 @@
       "time": "16:00",
       "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85014",
       "source": "alamo"
+    },
+    {
+      "id": "4star:2027-01-03:18:00:tmdb:2757",
+      "venueId": "4star",
+      "filmKey": "tmdb:2757",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/adaptation-sun",
+      "note": "From the creator of Being John Malkovich, comes the story about the creator of Being John Malkovich.",
+      "source": "4star"
     },
     {
       "id": "alamo:2027-01-03:18:45:tmdb:10494",
@@ -1839,6 +1935,16 @@
       "source": "rafael"
     },
     {
+      "id": "4star:2027-01-06:19:30:tmdb:14272",
+      "venueId": "4star",
+      "filmKey": "tmdb:14272",
+      "date": "2027-01-06",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/chan-is-missing-hi-nrg",
+      "note": "HI NRG presents:",
+      "source": "4star"
+    },
+    {
       "id": "alamo:2027-01-06:21:15:tmdb:11699",
       "venueId": "alamo",
       "filmKey": "tmdb:11699",
@@ -1887,6 +1993,16 @@
       "source": "alamo"
     },
     {
+      "id": "4star:2027-01-07:19:30:tmdb:11699",
+      "venueId": "4star",
+      "filmKey": "tmdb:11699",
+      "date": "2027-01-07",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/bad-lieutenant-thu",
+      "note": "The only criminal he can’t catch is himself.",
+      "source": "4star"
+    },
+    {
       "id": "castro:2027-01-07:19:30:tmdb:13567",
       "venueId": "castro",
       "filmKey": "tmdb:13567",
@@ -1914,6 +2030,16 @@
       "url": "https://www.balboamovies.com/calendar-of-events/fast-times-at-ridgemont-high-january-8",
       "note": "Fast Times at Ridgemont High",
       "source": "balboa"
+    },
+    {
+      "id": "4star:2027-01-08:19:30:tmdb:1052",
+      "venueId": "4star",
+      "filmKey": "tmdb:1052",
+      "date": "2027-01-08",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/blow-up-nuite-moderne",
+      "note": "NUITE MODERNE presents:",
+      "source": "4star"
     },
     {
       "id": "castro:2027-01-08:20:00:tmdb:62",
@@ -1952,6 +2078,16 @@
       "time": "12:00",
       "url": "https://thenewparkway.com/movie/the-neverending-story/",
       "source": "newparkway"
+    },
+    {
+      "id": "4star:2027-01-09:12:30:tmdb:11699",
+      "venueId": "4star",
+      "filmKey": "tmdb:11699",
+      "date": "2027-01-09",
+      "time": "12:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/bad-lieutenant-sat",
+      "note": "The only criminal he can’t catch is himself.",
+      "source": "4star"
     },
     {
       "id": "alamo:2027-01-09:12:30:tmdb:5916",
@@ -2061,6 +2197,16 @@
       "url": "https://roxie.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-35mm/",
       "format": "35mm",
       "source": "roxie"
+    },
+    {
+      "id": "4star:2027-01-10:16:15:tmdb:11699",
+      "venueId": "4star",
+      "filmKey": "tmdb:11699",
+      "date": "2027-01-10",
+      "time": "16:15",
+      "url": "https://www.4-star-movies.com/calendar-of-events/bad-lieutenant-sun",
+      "note": "The only criminal he can’t catch is himself.",
+      "source": "4star"
     },
     {
       "id": "bampfa:2027-01-10:17:00:tmdb:19",
@@ -2223,6 +2369,16 @@
       "format": "35mm",
       "note": "Blue Velvet",
       "source": "balboa"
+    },
+    {
+      "id": "4star:2027-01-14:19:30:tmdb:8222",
+      "venueId": "4star",
+      "filmKey": "tmdb:8222",
+      "date": "2027-01-14",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/high-heels-thu",
+      "note": "A mother, a daughter, a lover. Relationships can be murder.",
+      "source": "4star"
     },
     {
       "id": "roxie:2027-01-14:21:00:tmdb:31767",
@@ -2420,6 +2576,15 @@
       "time": "15:00",
       "url": "https://roxie.com/film/goodbye-south-goodbye/",
       "format": "4K",
+      "source": "roxie"
+    },
+    {
+      "id": "roxie:2027-01-17:15:20:tmdb:16664",
+      "venueId": "roxie",
+      "filmKey": "tmdb:16664",
+      "date": "2027-01-17",
+      "time": "15:20",
+      "url": "https://roxie.com/film/new-people-all-about-lily-chou-chou/",
       "source": "roxie"
     },
     {
@@ -2914,6 +3079,37 @@
       "url": "https://www.4-star-movies.com/calendar-of-events/live-music-bb-wisely",
       "note": "Throwin’ Bo’s presents:",
       "source": "4star"
+    },
+    {
+      "id": "alamo:2027-01-28:19:00:tmdb:1597242",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1597242",
+      "date": "2027-01-28",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/cameron-winter-at-carnegie-hall?cinemaId=0801&sessionId=83164",
+      "format": "35mm",
+      "source": "alamo"
+    },
+    {
+      "id": "bampfa:2027-01-28:19:00:tmdb:91735",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:91735",
+      "date": "2027-01-28",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/my-brothers-wedding",
+      "format": "4K",
+      "note": "Catching Up with Charles Burnett · 4K Digital Restoration · In Conversation: Charles Burnett, Rizvana Bradley",
+      "source": "bampfa"
+    },
+    {
+      "id": "balboa:2027-01-28:19:30:tmdb:9655",
+      "venueId": "balboa",
+      "filmKey": "tmdb:9655",
+      "date": "2027-01-28",
+      "time": "19:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/shes-the-man-january-28",
+      "note": "Presented as part of",
+      "source": "balboa"
     }
   ],
   "festivals": [
