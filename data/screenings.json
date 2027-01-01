@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:19:53.131Z",
+  "generatedAt": "2027-01-01T20:38:50.821Z",
   "films": {
     "tmdb:106373": {
       "key": "tmdb:106373",
@@ -210,33 +210,19 @@
       "releaseDate": "2017-06-22",
       "overview": "A young man arrives at the last hometown of painter Vincent van Gogh to deliver the troubled artist's final letter and ends up investigating his final days there."
     },
-    "tmdb:639": {
-      "key": "tmdb:639",
-      "title": "When Harry Met Sally...",
-      "year": 1989,
-      "director": "Rob Reiner",
-      "runtime": 96,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
-      "tmdbId": 639,
-      "popularity": 8.4948,
-      "releaseDate": "1989-07-12",
-      "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
-    },
-    "tmdb:36685": {
-      "key": "tmdb:36685",
-      "title": "The Rocky Horror Picture Show",
-      "year": 1975,
-      "director": "Jim Sharman",
-      "runtime": 100,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
-      "tmdbId": 36685,
-      "popularity": 12.5251,
-      "releaseDate": "1975-08-14",
-      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man."
+    "tmdb:25538": {
+      "key": "tmdb:25538",
+      "title": "Yi Yi",
+      "year": 2000,
+      "director": "Edward Yang",
+      "runtime": 174,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/mR8dSQZI8X6Z1NClJhFrtJp636z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tAwgmXKnQ6WVczwcIq5LKFr0LDb.jpg",
+      "tmdbId": 25538,
+      "popularity": 9.8834,
+      "releaseDate": "2000-09-20",
+      "overview": "Each member of a family in Taipei asks hard questions about life's meaning as they live through everyday quandaries. NJ is morose: his brother owes him money, his mother is in a coma, his wife suffers a spiritual crisis when she finds her life a blank and his business partners make bad decisions."
     },
     "tmdb:582913": {
       "key": "tmdb:582913",
@@ -448,6 +434,34 @@
       "releaseDate": "2006-03-17",
       "overview": "Viola Hastings is in a real jam. Complications threaten her scheme to pose as her twin brother, Sebastian, and take his place at a new boarding school. She falls in love with her handsome roommate, Duke, who loves beautiful Olivia, who has fallen for Sebastian! As if that were not enough, Viola's twin returns from London ahead of schedule but has no idea that his sister has already replaced him on campus."
     },
+    "tmdb:1597242": {
+      "key": "tmdb:1597242",
+      "title": "Cameron Winter at Carnegie Hall",
+      "year": 2026,
+      "director": "Paul Thomas Anderson",
+      "runtime": 75,
+      "genre": "Documentary",
+      "poster": "https://image.tmdb.org/t/p/w500/sQt2KQWkpGb79UKlCJNJ2BKobjo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7wwJh55u7y5YoUJaABy5o47d14z.jpg",
+      "tmdbId": 1597242,
+      "popularity": 2.5046,
+      "releaseDate": "2026-11-20",
+      "overview": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall."
+    },
+    "tmdb:13820": {
+      "key": "tmdb:13820",
+      "title": "Repo Man",
+      "year": 1984,
+      "director": "Alex Cox",
+      "runtime": 92,
+      "genre": "Comedy",
+      "poster": "https://image.tmdb.org/t/p/w500/bjuu5UceuVUNUjnOC2fBzL3hZKC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5K5oPo1NJrAVUeaPzcXFH13Xplo.jpg",
+      "tmdbId": 13820,
+      "popularity": 2.3095,
+      "releaseDate": "1984-03-02",
+      "overview": "A down and out young punk gets a job working with a seasoned repo man, but what awaits him in his new career is a series of outlandish adventures revolving around aliens, the CIA, and a most wanted '64 Chevy."
+    },
     "tmdb:10204": {
       "key": "tmdb:10204",
       "title": "Around the World in 80 Days",
@@ -518,19 +532,6 @@
       "releaseDate": "1961-12-20",
       "overview": "Ferdinando Cefalù is desperate to marry his cousin, Angela, but he is married to Rosalia and divorce is illegal in Italy. To get around the law, he tries to trick his wife into having an affair so he can catch her and murder her, as he knows he would be given a light sentence for killing an adulterous woman. He persuades a painter to lure his wife into an affair, but Rosalia proves to be more faithful than he expected."
     },
-    "tmdb:98096": {
-      "key": "tmdb:98096",
-      "title": "Live Music",
-      "year": 2009,
-      "director": "Yair Landau",
-      "runtime": 6,
-      "genre": "Animation",
-      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
-      "tmdbId": 98096,
-      "popularity": 1.0169,
-      "releaseDate": "2009-11-20",
-      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
-    },
     "tmdb:2757": {
       "key": "tmdb:2757",
       "title": "Adaptation.",
@@ -572,6 +573,19 @@
       "popularity": 9.0279,
       "releaseDate": "1985-06-07",
       "overview": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first."
+    },
+    "tmdb:98096": {
+      "key": "tmdb:98096",
+      "title": "Live Music",
+      "year": 2009,
+      "director": "Yair Landau",
+      "runtime": 6,
+      "genre": "Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
+      "tmdbId": 98096,
+      "popularity": 1.0169,
+      "releaseDate": "2009-11-20",
+      "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams."
     },
     "tmdb:14272": {
       "key": "tmdb:14272",
@@ -643,6 +657,74 @@
       "releaseDate": "1991-10-23",
       "overview": "After being estranged for 15 years, flamboyant actress Becky del Paramo re-enters her daughter Rebeca's life when she comes to perform a concert.  Rebeca, she finds, is now married to one of Becky's ex-lovers, Manuel. The mother and daughter begin making up for lost time, when suddenly, a murder occurs..."
     },
+    "tmdb:8688": {
+      "key": "tmdb:8688",
+      "title": "Snake Eyes",
+      "year": 1998,
+      "director": "Brian De Palma",
+      "runtime": 98,
+      "genre": "Crime",
+      "poster": "https://image.tmdb.org/t/p/w500/brZWaM3lXPz3zXxNigsAybthftk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2MvYDk1CzVOffa6IoFjVrTR3Ow4.jpg",
+      "tmdbId": 8688,
+      "popularity": 4.0178,
+      "releaseDate": "1998-08-07",
+      "overview": "All bets are off when shady homicide cop Rick Santoro witnesses a murder during a boxing match. Determined to solve the crime, he quickly learns that his search for answers will only uncover yet more questions in an ever-widening web of conspiracy, intrigue, and danger."
+    },
+    "tmdb:657735": {
+      "key": "tmdb:657735",
+      "title": "Starmaker",
+      "year": 1974,
+      "director": "Peter Plummer",
+      "runtime": 37,
+      "poster": "https://image.tmdb.org/t/p/w500/y5v3oXrLBH3slWxokvTEej7tV30.jpg",
+      "tmdbId": 657735,
+      "popularity": 0.7514,
+      "releaseDate": "1974-09-04",
+      "overview": "In Granada TV’s 1974’s Starmaker, head Kink Ray Davies proved once again that he’s not like everybody else, producing a rock opera for television that tells the story of an insufferable, vain, egotistical rock star (played by Davies, naturally) who switches places with an “ordinary person” named Norman, working in Norman’s crappy job and living Norman’s crappy life to find inspiration for his next album. (Well, it’s a little more complicated than that…)  Davies’ play reveled in breaking the fourth wall: cameras and microphones are visible throughout and the play’s author/star himself even ends up a member of the audience.  Starmaker was a dry run for the themes of the Kinks’ 1975 album, The Kinks Present a Soap Opera."
+    },
+    "tmdb:110402": {
+      "key": "tmdb:110402",
+      "title": "Hard to Be a God",
+      "year": 2013,
+      "director": "Aleksei German",
+      "runtime": 178,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/4lITcslPpm8NjTJyuVGMEwKvHcM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/iEOKiQs1Exyuu5eNK3MT8pyen0e.jpg",
+      "tmdbId": 110402,
+      "popularity": 4.1173,
+      "releaseDate": "2014-02-27",
+      "overview": "A group of scientists is sent to the planet Arkanar to help the local civilization, which is in the Medieval phase of its own history, to find the right path to progress. Their task is a difficult one: they cannot interfere violently and in no case can they kill. The scientist Rumata tries to save the local intellectuals from their punishment and cannot avoid taking a position."
+    },
+    "tmdb:32042": {
+      "key": "tmdb:32042",
+      "title": "Night Moves",
+      "year": 1975,
+      "director": "Arthur Penn",
+      "runtime": 100,
+      "genre": "Thriller",
+      "poster": "https://image.tmdb.org/t/p/w500/j3zMCyvhGlpw31BAWLVMEZNPfOX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/bXZhQAI5Gm06QtN7Kj6JHIuSzc5.jpg",
+      "tmdbId": 32042,
+      "popularity": 2.3658,
+      "releaseDate": "1975-06-11",
+      "overview": "Private detective and former football player Harry Moseby gets hired on to what seems a standard missing person case - a former Hollywood actress wants Moseby to find and return her daughter. Harry travels to Florida to find her, but he begins to see a connection between the runaway girl, the world of Hollywood stuntmen, and a suspicious mechanic when an unsolved murder comes to light."
+    },
+    "tmdb:1051": {
+      "key": "tmdb:1051",
+      "title": "The French Connection",
+      "year": 1971,
+      "director": "William Friedkin",
+      "runtime": 104,
+      "genre": "Action",
+      "poster": "https://image.tmdb.org/t/p/w500/pH4saPwMjhnVGwmSH6RkMaHrt3s.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/AsaW2VwcArvQmYjf2wsDjqWEn6f.jpg",
+      "tmdbId": 1051,
+      "popularity": 4.2874,
+      "releaseDate": "1971-10-09",
+      "overview": "Tough narcotics detective 'Popeye' Doyle is in hot pursuit of a suave French drug dealer who may be the key to a huge heroin-smuggling operation."
+    },
     "tmdb:9502": {
       "key": "tmdb:9502",
       "title": "Kung Fu Panda",
@@ -656,6 +738,20 @@
       "popularity": 17.3852,
       "releaseDate": "2008-06-04",
       "overview": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach."
+    },
+    "tmdb:1607": {
+      "key": "tmdb:1607",
+      "title": "A Bronx Tale",
+      "year": 1993,
+      "director": "Robert De Niro",
+      "runtime": 121,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/7Obzc6svsHSR1za0LqzkpwFsEhw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ggzzn1Hf4zBz1VVywpQhGtDxKtA.jpg",
+      "tmdbId": 1607,
+      "popularity": 8.4948,
+      "releaseDate": "1993-10-01",
+      "overview": "Set in the Bronx during the tumultuous 1960s, an adolescent boy is torn between his honest, working-class father and a violent yet charismatic crime boss. Complicating matters is the youngster's growing attraction - forbidden in his neighborhood - for a beautiful black girl."
     },
     "tmdb:62": {
       "key": "tmdb:62",
@@ -740,20 +836,6 @@
       "popularity": 2.4414,
       "releaseDate": "2014-04-25",
       "overview": "When the quiet life of a beach bum is upended by dreadful news, he sets off for his childhood home to carry out an act of vengeance. However, he proves an inept assassin and finds himself in a brutal fight to protect his estranged family."
-    },
-    "tmdb:1597242": {
-      "key": "tmdb:1597242",
-      "title": "Cameron Winter at Carnegie Hall",
-      "year": 2026,
-      "director": "Paul Thomas Anderson",
-      "runtime": 75,
-      "genre": "Documentary",
-      "poster": "https://image.tmdb.org/t/p/w500/sQt2KQWkpGb79UKlCJNJ2BKobjo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/7wwJh55u7y5YoUJaABy5o47d14z.jpg",
-      "tmdbId": 1597242,
-      "popularity": 2.5046,
-      "releaseDate": "2026-11-20",
-      "overview": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall."
     },
     "tmdb:1599181": {
       "key": "tmdb:1599181",
@@ -865,20 +947,6 @@
       "popularity": 11.7047,
       "releaseDate": "1993-06-11",
       "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape."
-    },
-    "tmdb:75": {
-      "key": "tmdb:75",
-      "title": "Mars Attacks!",
-      "year": 1996,
-      "director": "Tim Burton",
-      "runtime": 106,
-      "genre": "Comedy",
-      "poster": "https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/ELsTifJ2lu4vsMhoHeZ5EnncHw.jpg",
-      "tmdbId": 75,
-      "popularity": 9.3541,
-      "releaseDate": "1996-12-13",
-      "overview": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale receives assurance from science professor Donald Kessler that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation."
     },
     "tmdb:15196": {
       "key": "tmdb:15196",
@@ -1382,6 +1450,34 @@
       "releaseDate": "1985-03-01",
       "overview": "A young African-American man, living in Los Angeles without direction in his life, reluctantly agrees to be the best man for his brother, an upwardly mobile lawyer."
     },
+    "tmdb:41464": {
+      "key": "tmdb:41464",
+      "title": "Europa '51",
+      "year": 1952,
+      "director": "Roberto Rossellini",
+      "runtime": 118,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/hw9MEW5kslyRwpJp8AgpIlBxtmr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/yo48a0FPvHwMDLKsnhQAIbkWVpH.jpg",
+      "tmdbId": 41464,
+      "popularity": 1.4914,
+      "releaseDate": "1952-12-04",
+      "overview": "A wealthy, self-absorbed Rome socialite is racked by guilt over the death of her young son. As a way of dealing with her grief and finding meaning in her life, she decides to devote her time and money to the city’s poor and sick. Her newfound, single-minded activism leads to conflicts with her husband and questions about her sanity."
+    },
+    "tmdb:27432": {
+      "key": "tmdb:27432",
+      "title": "Killer of Sheep",
+      "year": 1978,
+      "director": "Charles Burnett",
+      "runtime": 80,
+      "genre": "Drama",
+      "poster": "https://image.tmdb.org/t/p/w500/z1CqJKI6gmdAMprD1NOYSCHVXEv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/r763vsubExGcDJypctYuLLJmhB.jpg",
+      "tmdbId": 27432,
+      "popularity": 1.7788,
+      "releaseDate": "1978-11-14",
+      "overview": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence."
+    },
     "tmdb:1019939": {
       "key": "tmdb:1019939",
       "title": "Hundreds of Beavers",
@@ -1533,64 +1629,6 @@
     }
   },
   "screenings": [
-    {
-      "id": "alamo:2026-12-31:12:30:tmdb:75",
-      "venueId": "alamo",
-      "filmKey": "tmdb:75",
-      "date": "2026-12-31",
-      "time": "12:30",
-      "url": "https://drafthouse.com/sf/show/mars-attacks?cinemaId=0801&sessionId=85199",
-      "source": "alamo"
-    },
-    {
-      "id": "alamo:2026-12-31:16:00:tmdb:75",
-      "venueId": "alamo",
-      "filmKey": "tmdb:75",
-      "date": "2026-12-31",
-      "time": "16:00",
-      "url": "https://drafthouse.com/sf/show/mars-attacks?cinemaId=0801&sessionId=83923",
-      "source": "alamo"
-    },
-    {
-      "id": "balboa:2026-12-31:17:30:tmdb:639",
-      "venueId": "balboa",
-      "filmKey": "tmdb:639",
-      "date": "2026-12-31",
-      "time": "17:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/when-harry-met-sally-december-31-2026",
-      "format": "35mm",
-      "note": "Presented on 35mm by",
-      "source": "balboa"
-    },
-    {
-      "id": "4star:2026-12-31:21:00:tmdb:98096",
-      "venueId": "4star",
-      "filmKey": "tmdb:98096",
-      "date": "2026-12-31",
-      "time": "21:00",
-      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-dead-set-805-nye",
-      "note": "Dead Set 805",
-      "source": "4star"
-    },
-    {
-      "id": "balboa:2026-12-31:23:30:tmdb:36685",
-      "venueId": "balboa",
-      "filmKey": "tmdb:36685",
-      "date": "2026-12-31",
-      "time": "23:30",
-      "url": "https://www.balboamovies.com/calendar-of-events/the-rocky-horror-picture-show-nye-2026",
-      "note": "Barry Bostwick",
-      "source": "balboa"
-    },
-    {
-      "id": "alamo:2027-01-01:11:50:tmdb:13785",
-      "venueId": "alamo",
-      "filmKey": "tmdb:13785",
-      "date": "2027-01-01",
-      "time": "11:50",
-      "url": "https://drafthouse.com/sf/show/best-in-show?cinemaId=0801&sessionId=85206",
-      "source": "alamo"
-    },
     {
       "id": "newparkway:2027-01-01:13:55:tmdb:1019939",
       "venueId": "newparkway",
@@ -2443,6 +2481,16 @@
       "source": "balboa"
     },
     {
+      "id": "4star:2027-01-15:20:00:tmdb:98096",
+      "venueId": "4star",
+      "filmKey": "tmdb:98096",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/live-music-ski-team",
+      "note": "Ski Team",
+      "source": "4star"
+    },
+    {
       "id": "alamo:2027-01-15:21:30:tmdb:188166",
       "venueId": "alamo",
       "filmKey": "tmdb:188166",
@@ -2539,6 +2587,16 @@
       "source": "bampfa"
     },
     {
+      "id": "4star:2027-01-17:12:45:tmdb:8222",
+      "venueId": "4star",
+      "filmKey": "tmdb:8222",
+      "date": "2027-01-17",
+      "time": "12:45",
+      "url": "https://www.4-star-movies.com/calendar-of-events/high-heels-sun",
+      "note": "A mother, a daughter, a lover. Relationships can be murder.",
+      "source": "4star"
+    },
+    {
       "id": "roxie:2027-01-17:13:00:tmdb:37797",
       "venueId": "roxie",
       "filmKey": "tmdb:37797",
@@ -2586,6 +2644,16 @@
       "time": "15:20",
       "url": "https://roxie.com/film/new-people-all-about-lily-chou-chou/",
       "source": "roxie"
+    },
+    {
+      "id": "4star:2027-01-17:15:30:tmdb:8688",
+      "venueId": "4star",
+      "filmKey": "tmdb:8688",
+      "date": "2027-01-17",
+      "time": "15:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/snake-eyes-sun",
+      "note": "Believe everything except your eyes.",
+      "source": "4star"
     },
     {
       "id": "alamo:2027-01-17:16:00:tmdb:14729",
@@ -2689,6 +2757,16 @@
       "source": "balboa"
     },
     {
+      "id": "4star:2027-01-19:19:00:tmdb:657735",
+      "venueId": "4star",
+      "filmKey": "tmdb:657735",
+      "date": "2027-01-19",
+      "time": "19:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/chuck-kinks",
+      "note": "Chuck Prophet’s Cinema Discoteque presents:",
+      "source": "4star"
+    },
+    {
       "id": "vogue:2027-01-19:19:30:tmdb:872",
       "venueId": "vogue",
       "filmKey": "tmdb:872",
@@ -2738,6 +2816,16 @@
       "source": "roxie"
     },
     {
+      "id": "4star:2027-01-20:19:00:tmdb:110402",
+      "venueId": "4star",
+      "filmKey": "tmdb:110402",
+      "date": "2027-01-20",
+      "time": "19:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/hard-to-be-a-god",
+      "note": "TRASH & TREASURES presents:",
+      "source": "4star"
+    },
+    {
       "id": "bampfa:2027-01-20:19:00:tmdb:307",
       "venueId": "bampfa",
       "filmKey": "tmdb:307",
@@ -2780,6 +2868,16 @@
       "source": "balboa"
     },
     {
+      "id": "4star:2027-01-21:19:30:tmdb:32042",
+      "venueId": "4star",
+      "filmKey": "tmdb:32042",
+      "date": "2027-01-21",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/night-moves-thu",
+      "note": "Maybe he would find the girl… maybe he would find himself.",
+      "source": "4star"
+    },
+    {
       "id": "balboa:2027-01-22:19:00:tmdb:4995",
       "venueId": "balboa",
       "filmKey": "tmdb:4995",
@@ -2800,6 +2898,16 @@
       "format": "DCP",
       "note": "RoboCoup: Cinema Envisions the Future · The Complete Version Also screens on Sunday, January 10 (without an introduction).",
       "source": "bampfa"
+    },
+    {
+      "id": "4star:2027-01-22:19:30:tmdb:1051",
+      "venueId": "4star",
+      "filmKey": "tmdb:1051",
+      "date": "2027-01-22",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/french-connection-fri",
+      "note": "Doyle is bad news—but a good cop.",
+      "source": "4star"
     },
     {
       "id": "alamo:2027-01-22:21:45:tmdb:313922",
@@ -2832,6 +2940,16 @@
       "source": "roxie"
     },
     {
+      "id": "4star:2027-01-23:12:30:tmdb:32042",
+      "venueId": "4star",
+      "filmKey": "tmdb:32042",
+      "date": "2027-01-23",
+      "time": "12:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/night-moves-sat",
+      "note": "Maybe he would find the girl… maybe he would find himself.",
+      "source": "4star"
+    },
+    {
       "id": "bampfa:2027-01-23:13:00:tmdb:9746",
       "venueId": "bampfa",
       "filmKey": "tmdb:9746",
@@ -2841,6 +2959,16 @@
       "format": "35mm",
       "note": "Martin Scorsese Pictures",
       "source": "bampfa"
+    },
+    {
+      "id": "4star:2027-01-23:15:00:tmdb:1051",
+      "venueId": "4star",
+      "filmKey": "tmdb:1051",
+      "date": "2027-01-23",
+      "time": "15:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/french-connection-sat",
+      "note": "Doyle is bad news—but a good cop.",
+      "source": "4star"
     },
     {
       "id": "roxie:2027-01-23:16:00:tmdb:15318",
@@ -2918,6 +3046,26 @@
       "time": "12:00",
       "url": "https://drafthouse.com/sf/show/the-driver?cinemaId=0801&sessionId=85055",
       "source": "alamo"
+    },
+    {
+      "id": "4star:2027-01-24:12:30:tmdb:1051",
+      "venueId": "4star",
+      "filmKey": "tmdb:1051",
+      "date": "2027-01-24",
+      "time": "12:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/french-connection-sun",
+      "note": "Doyle is bad news—but a good cop.",
+      "source": "4star"
+    },
+    {
+      "id": "4star:2027-01-24:15:00:tmdb:32042",
+      "venueId": "4star",
+      "filmKey": "tmdb:32042",
+      "date": "2027-01-24",
+      "time": "15:00",
+      "url": "https://www.4-star-movies.com/calendar-of-events/night-moves-sun",
+      "note": "Maybe he would find the girl… maybe he would find himself.",
+      "source": "4star"
     },
     {
       "id": "bampfa:2027-01-24:16:00:tmdb:2973",
@@ -3109,6 +3257,75 @@
       "time": "19:30",
       "url": "https://www.balboamovies.com/calendar-of-events/shes-the-man-january-28",
       "note": "Presented as part of",
+      "source": "balboa"
+    },
+    {
+      "id": "bampfa:2027-01-29:16:00:tmdb:41464",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:41464",
+      "date": "2027-01-29",
+      "time": "16:00",
+      "url": "https://bampfa.org/event/europa-51",
+      "format": "DCP",
+      "note": "Revelations: Four Films by Roberto Rossellini",
+      "source": "bampfa"
+    },
+    {
+      "id": "roxie:2027-01-29:18:30:tmdb:25538",
+      "venueId": "roxie",
+      "filmKey": "tmdb:25538",
+      "date": "2027-01-29",
+      "time": "18:30",
+      "url": "https://roxie.com/film/new-people-yi-yi/",
+      "source": "roxie"
+    },
+    {
+      "id": "balboa:2027-01-29:18:30:tmdb:1597242",
+      "venueId": "balboa",
+      "filmKey": "tmdb:1597242",
+      "date": "2027-01-29",
+      "time": "18:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/cameron-winter-at-carnegie-hall-january-29",
+      "source": "balboa"
+    },
+    {
+      "id": "alamo:2027-01-29:19:00:tmdb:1597242",
+      "venueId": "alamo",
+      "filmKey": "tmdb:1597242",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "url": "https://drafthouse.com/sf/show/cameron-winter-at-carnegie-hall?cinemaId=0801&sessionId=83319",
+      "format": "35mm",
+      "source": "alamo"
+    },
+    {
+      "id": "bampfa:2027-01-29:19:00:tmdb:27432",
+      "venueId": "bampfa",
+      "filmKey": "tmdb:27432",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "url": "https://bampfa.org/event/killer-sheep",
+      "format": "35mm",
+      "note": "Catching Up with Charles Burnett · BAMPFA Collection · In Conversation: Charles Burnett, Leigh Raiford",
+      "source": "bampfa"
+    },
+    {
+      "id": "4star:2027-01-29:19:30:tmdb:1607",
+      "venueId": "4star",
+      "filmKey": "tmdb:1607",
+      "date": "2027-01-29",
+      "time": "19:30",
+      "url": "https://www.4-star-movies.com/calendar-of-events/a-bronx-tale",
+      "note": "BIBO Events presents:",
+      "source": "4star"
+    },
+    {
+      "id": "balboa:2027-01-29:20:30:tmdb:13820",
+      "venueId": "balboa",
+      "filmKey": "tmdb:13820",
+      "date": "2027-01-29",
+      "time": "20:30",
+      "url": "https://www.balboamovies.com/calendar-of-events/repo-man-january-29",
       "source": "balboa"
     }
   ],
